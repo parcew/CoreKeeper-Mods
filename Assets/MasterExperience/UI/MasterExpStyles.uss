@@ -1,0 +1,409 @@
+* {
+    -unity-font-definition: url("project://database/Assets/MasterExperience/Art/pixelify.ttf?fileID=12800000&guid=18ac5a5a4bff27c44aa3bc76a3a4ca75&type=3#pixelify");
+}
+
+.hidden {
+    display: none;
+}
+
+.MainContainer {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.82);
+}
+
+.WindowFrame {
+    background-image: url("project://database/Assets/MasterExperience/Art/crafting_ui_hand.png?fileID=-813841680&guid=7796027ed6f49354eafd2d4aee45a873&type=3#crafting_ui_hand_0");
+    -unity-background-scale-mode: stretch-to-fill;
+    -unity-slice-scale: 0.3px;
+    width: 560px;
+    padding: 12px;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.Title {
+    font-size: 17px;
+    color: rgb(255, 235, 190);
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin-bottom: 7px;
+    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.6);
+}
+
+.SettingsRow {
+    flex-direction: row;
+    align-items: center;
+    padding: 5px 8px;
+    border-radius: 4px;
+    background-color: rgba(20, 12, 6, 0.45);
+    border-width: 1px;
+    border-color: rgba(60, 40, 25, 0.5);
+    margin-bottom: 7px;
+}
+
+.GlobalRow {
+    margin-left: 0.9%;
+    margin-right: 0.9%;
+}
+
+.GlobalLeftGroup {
+    flex-direction: row;
+    align-items: center;
+}
+
+.SettingsLabel {
+    font-size: 14px;
+    color: rgb(235, 210, 175);
+    margin-left: 8px;
+}
+
+.GlobalStepper {
+    margin-left: 12px;
+}
+
+.SettingsToggle {
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.SettingsToggle .unity-toggle__input {
+    width: 30px;
+    height: 15px;
+    background-color: rgba(90, 65, 45, 0.6);
+    border-width: 2px;
+    border-color: rgba(60, 40, 25, 0.4);
+    border-radius: 8px;
+    margin: 0;
+    transition-property: background-color, border-color;
+    transition-duration: 0.15s;
+}
+
+.SettingsToggle .unity-toggle__input:hover {
+    border-color: rgb(168, 119, 84);
+}
+
+.SettingsToggle .unity-toggle__input:checked {
+    background-color: rgb(215, 175, 105);
+    border-color: rgb(215, 175, 105);
+}
+
+.SettingsToggle .unity-toggle__checkmark {
+    width: 9px;
+    height: 9px;
+    background-color: rgb(230, 220, 205);
+    background-image: none;
+    border-radius: 5px;
+    margin: 1px;
+    transition-property: translate, background-color;
+    transition-duration: 0.15s;
+    transition-timing-function: ease-out;
+}
+
+.SettingsToggle .unity-toggle__input:checked .unity-toggle__checkmark {
+    background-color: rgb(255, 250, 240);
+    translate: 15px 0;
+}
+
+.SettingsToggle:disabled {
+    opacity: 0.45;
+}
+
+.Stepper {
+    flex-direction: row;
+    align-items: center;
+    background-color: rgb(60, 38, 22);
+    border-width: 1px;
+    border-color: rgb(120, 82, 48);
+    border-radius: 4px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.Stepper:disabled {
+    opacity: 0.45;
+}
+
+.StepperBtn {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    padding: 0;
+    background-color: rgba(90, 65, 45, 0.7);
+    border-width: 0;
+    border-radius: 0;
+    color: rgb(255, 245, 220);
+    font-size: 11px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    transition-property: background-color, color;
+    transition-duration: 0.1s;
+}
+
+.StepperBtn:hover {
+    background-color: rgb(168, 119, 84);
+}
+
+.StepperBtn:active {
+    background-color: rgb(255, 220, 140);
+    color: rgb(60, 38, 22);
+}
+
+.StepperBtn:disabled {
+    opacity: 1;
+}
+
+.StepperValue {
+    min-width: 20px;
+    -unity-text-align: middle-center;
+    font-size: 13px;
+    -unity-font-style: bold;
+    color: rgb(255, 245, 220);
+    -unity-font-definition: url("project://database/Assets/MasterExperience/Art/Inter.ttf?fileID=12800000&guid=f0e8bd807fbecf64fbbd456b8732d737&type=3#Inter");
+}
+
+.SkillsGrid {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-content: flex-start;
+    padding-left: 0.4%;
+    padding-right: 0.4%;
+    margin-bottom: 2px;
+}
+
+.SkillCard {
+    width: 32.5%;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 0 4px 0;
+    padding: 6px 6px 7px;
+    background-color: rgba(20, 12, 6, 0.4);
+    border-width: 1px;
+    border-color: rgba(60, 40, 25, 0.35);
+    border-radius: 4px;
+    transition-property: background-color, border-color;
+    transition-duration: 0.15s;
+}
+
+.SkillCard:hover {
+    border-color: rgb(168, 119, 84);
+    background-color: rgba(30, 17, 8, 0.55);
+}
+
+.SkillCard.IsMaxLevel {
+    border-color: rgba(215, 175, 105, 0.6);
+}
+
+.SkillCard.IsMaxLevel:hover {
+    border-color: rgb(255, 221, 120);
+}
+
+.SkillCard.IsMaxLevel .SkillIcon {
+    -unity-background-image-tint-color: transparent;
+}
+
+.SkillSlot {
+    position: relative;
+    width: 64px;
+    height: 40px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_window_ui.png?fileID=-1904713766&guid=9777d929a4030454383d629dbb079a6c&type=3#skill_window_ui_1");
+    -unity-background-scale-mode: stretch-to-fill;
+    -unity-slice-scale: 0.3px;
+    overflow: visible;
+    margin-bottom: 2px;
+    flex-shrink: 0;
+}
+
+.SlotHighlight {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+.SkillIcon {
+    width: 22px;
+    height: 22px;
+    margin-left: 6px;
+    margin-right: 4px;
+    -unity-background-scale-mode: scale-to-fit;
+    flex-shrink: 0;
+}
+
+.SkillLevelBadge {
+    font-size: 14px;
+    -unity-font-style: bold;
+    color: rgb(255, 255, 255);
+    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.8);
+    flex-shrink: 0;
+    margin-right: 6px;
+    -unity-font-definition: url("project://database/Assets/MasterExperience/Art/Inter.ttf?fileID=12800000&guid=f0e8bd807fbecf64fbbd456b8732d737&type=3#Inter");
+}
+
+.SkillMaxStar {
+    width: 18px;
+    height: 18px;
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_window_ui.png?fileID=-499943845&guid=9777d929a4030454383d629dbb079a6c&type=3#skill_window_ui_2");
+    -unity-background-scale-mode: scale-to-fit;
+    flex-shrink: 0;
+    margin-right: 6px;
+    display: none;
+}
+
+.SkillCard.IsMaxLevel .SkillMaxStar {
+    display: flex;
+}
+
+.SkillName {
+    font-size: 13px;
+    color: rgb(235, 210, 175);
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin-bottom: 2px;
+    white-space: nowrap;
+}
+
+.SkillControls {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.SkillToggle {
+    margin-right: 5px;
+}
+
+.SkillCard.mining .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=1557379970&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#miningBase");
+    -unity-background-image-tint-color: rgb(224, 175, 60);
+}
+
+.SkillCard.mining.IsMaxLevel .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=666016259&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#miningHover");
+    -unity-background-image-tint-color: white;
+}
+
+.SkillCard.running .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=-1001536012&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#runningBase");
+    -unity-background-image-tint-color: rgb(235, 140, 185);
+}
+
+.SkillCard.running.IsMaxLevel .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=786352508&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#runningHover");
+    -unity-background-image-tint-color: white;
+}
+
+.SkillCard.melee .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=-479274202&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#meleeBase");
+    -unity-background-image-tint-color: rgb(230, 140, 60);
+}
+
+.SkillCard.melee.IsMaxLevel .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=1833253359&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#meleeHover");
+    -unity-background-image-tint-color: white;
+}
+
+.SkillCard.vitality .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=1343962115&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#vitalityBase");
+    -unity-background-image-tint-color: rgb(225, 95, 105);
+}
+
+.SkillCard.vitality.IsMaxLevel .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=1051289020&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#vitalityHover");
+    -unity-background-image-tint-color: white;
+}
+
+.SkillCard.crafting .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=-1102175054&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#craftingBase");
+    -unity-background-image-tint-color: rgb(225, 225, 225);
+}
+
+.SkillCard.crafting.IsMaxLevel .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=-239337358&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#craftingHover");
+    -unity-background-image-tint-color: white;
+}
+
+.SkillCard.range .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=957249533&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#rangeBase");
+    -unity-background-image-tint-color: rgb(110, 205, 95);
+}
+
+.SkillCard.range.IsMaxLevel .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=161993691&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#rangeHover");
+    -unity-background-image-tint-color: white;
+}
+
+.SkillCard.gardening .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=1097137676&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#gardeningBase");
+    -unity-background-image-tint-color: rgb(130, 215, 100);
+}
+
+.SkillCard.gardening.IsMaxLevel .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=-391293729&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#gardeningHover");
+    -unity-background-image-tint-color: white;
+}
+
+.SkillCard.fishing .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=-701146107&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#fishingBase");
+    -unity-background-image-tint-color: rgb(95, 205, 225);
+}
+
+.SkillCard.fishing.IsMaxLevel .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=1302594979&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#fishingHover");
+    -unity-background-image-tint-color: white;
+}
+
+.SkillCard.cooking .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=1707356224&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#cookingBase");
+    -unity-background-image-tint-color: rgb(190, 150, 100);
+}
+
+.SkillCard.cooking.IsMaxLevel .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=1921679170&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#cookingHover");
+    -unity-background-image-tint-color: white;
+}
+
+.SkillCard.magic .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=-455725006&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#magicBase");
+    -unity-background-image-tint-color: rgb(95, 155, 225);
+}
+
+.SkillCard.magic.IsMaxLevel .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=-150564752&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#magicHover");
+    -unity-background-image-tint-color: white;
+}
+
+.SkillCard.summoning .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=-1825970440&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#summoningBase");
+    -unity-background-image-tint-color: rgb(175, 115, 205);
+}
+
+.SkillCard.summoning.IsMaxLevel .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=1318935816&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#summoningHover");
+    -unity-background-image-tint-color: white;
+}
+
+.SkillCard.explosives .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=131449532&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#explosionsBase");
+    -unity-background-image-tint-color: rgb(145, 135, 155);
+}
+
+.SkillCard.explosives.IsMaxLevel .SkillIcon {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_icons.png?fileID=-321500934&guid=8ef6e52f7c7b0254bb5ca59adef7e859&type=3#explosionsHover");
+    -unity-background-image-tint-color: white;
+}
+
+.SkillCard.IsMaxLevel .SkillSlot {
+    background-image: url("project://database/Assets/MasterExperience/Art/skill_window_ui.png?fileID=-1049388533&guid=9777d929a4030454383d629dbb079a6c&type=3#skill_window_ui_0");
+}

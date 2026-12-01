@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: Vein Miner
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 06ab81c5ed4b46dd8983195b10b5cff0
+    name: Vein Miner
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/VeinMinerMod.cs
+      guid: 6118e7282e6c6a943a94589155727040
+    - path: Scripts/Systems/Server/VeinHighlightToggleSystem.cs
+      guid: c2288b8b639507b4ba2fa49d17f3d2d4
+    - path: Scripts/Systems/Server/VeinHighlightConditionSystem.cs
+      guid: e915b31c36c8df94c846cd97f746cce5
+    - path: Scripts/Systems/Server/VeinChainReceiverSystem.cs
+      guid: 7650046d188b3cb4691370bf71809ec8
+    - path: Scripts/Systems/Client/VeinMineSenderSystem.cs
+      guid: 8f07ac0fc186dfa4884ff39ec3fc1ee1
+    - path: Scripts/Components/VeinHighlightToggleRpc.cs
+      guid: 5c32ebde15a2bf94cb1ffc9a8c0e8205
+    - path: Scripts/Components/VeinHighlightAppliedCD.cs
+      guid: 548675af6caae4e4b813e759c17160b1
+    - path: Scripts/Components/VeinChainRpc.cs
+      guid: 0d0b66db6d33a4c41aedfe7647670df5
+    - path: Scripts/Commands/VeinMinerCommands.cs
+      guid: 8af28eb6950f4f6449240625fc30423a
+    - path: Scripts/Generated/VeinChainReceiverSystem__System_11208970390.g.cs
+      guid: 
+    - path: Scripts/Generated/VeinHighlightConditionSystem__System_3675090760.g.cs
+      guid: 
+    - path: Scripts/Generated/VeinHighlightToggleSystem__System_7182802410.g.cs
+      guid: 
+    - path: Scripts/Generated/VeinMineSenderSystem__System_2076504430.g.cs
+      guid: 
+    - path: Scripts/Generated/VeinMiner.Components_VeinChainRpcCommandSerializer.cs
+      guid: 
+    - path: Scripts/Generated/VeinMiner.Components_VeinHighlightToggleRpcCommandSerializer.cs
+      guid: 
+    - path: Bundles/Vein Miner_Windows.assetbundle
+      guid: 
+    - path: Bundles/Vein Miner_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/Vein Miner_Linux.assetbundle
+      guid: 
+    - path: Bundles/Vein Miner_Linux.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\Vein Miner
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/Vein Miner/Data/Vein Miner.asset
+    hash: B60FBD8773BB1C71DDFB8379C823BE619ED1CA1BA880A05581D5820EFAD36954
+  lastBuildLinux: 1

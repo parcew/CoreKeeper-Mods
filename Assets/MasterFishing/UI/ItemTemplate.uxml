@@ -1,0 +1,11 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement class="Encyclopedia-Item-Row">
+        <ui:VisualElement name="IconContainer" class="Enc-Cell-Icon">
+            <ui:VisualElement name="ItemIcon" class="Enc-Item-Icon" />
+        </ui:VisualElement>
+        
+        <ui:Label name="ItemName" text="Fish" class="Enc-Item-Name Enc-Cell-Name" />
+        
+        <ui:Label name="ItemChance" text="0.0%" class="Enc-Item-Chance Enc-Cell-Chance" />
+    </ui:VisualElement>
+</ui:UXML>

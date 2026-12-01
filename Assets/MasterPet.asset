@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: MasterPet
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: ed424feb19aa4608963efe9cc8f88275
+    name: MasterPet
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/UI/TalentSlot.cs
+      guid: 4117a9dba89b92a4d904a7026cfc866b
+    - path: Scripts/UI/TalentSelectorButton.cs
+      guid: c9ce543988dfb1647a7e52930a883f84
+    - path: Scripts/UI/OpenMasterPetButton.cs
+      guid: f23d7a44462b1da40b59f5ae75c6961b
+    - path: Scripts/UI/MasterPetUI.cs
+      guid: 0a1cf009a734cb043911574e9b6cc44b
+    - path: Scripts/UI/LevelButton.cs
+      guid: ef25e107e08a39d4bad2d2681f69b7b4
+    - path: Scripts/UI/ColorSwatch.cs
+      guid: 5950c58cf9850764d8b4c6622ebcd2e5
+    - path: Scripts/UI/BackButton.cs
+      guid: 59fdb2856cc0ef44c9dc677f3c06a94f
+    - path: Scripts/UI/ApplyButton.cs
+      guid: b67b75b39c2b3ce4b986a546265fc031
+    - path: Scripts/Systems/SetPetTalentIDSystem.cs
+      guid: 17fc4e34474f89d48bee4f8a2ca09c5d
+    - path: Scripts/Patches/MasterPetUIPatches.cs
+      guid: 1d2d080d3d32d744a8b59f56ad6a1863
+    - path: Scripts/MasterPetMod.cs
+      guid: fb61a7b3705cdc04687ab188bd85c623
+    - path: Scripts/Helpers/UIHelper.cs
+      guid: 1216bdb7347846d43afdd94b944ef172
+    - path: Scripts/Helpers/MasterPetSounds.cs
+      guid: 3c2e87195c72ecf4a885695f3a7dc7b9
+    - path: Scripts/Handlers/PetDataHandler.cs
+      guid: 700497fadb24cf549b08446a697f8bfd
+    - path: Scripts/Handlers/PetActionHandler.cs
+      guid: 9a92f463ab1c4a54dba015020839d206
+    - path: Scripts/Components/SetPetTalentIDRPC.cs
+      guid: f4ea8a06f4ddc2642bc50bb43f44c337
+    - path: Scripts/Generated/SetPetTalentIDSystem__System_19995521690.g.cs
+      guid: 
+    - path: Scripts/Generated/MasterPet_SetPetTalentIDRPCCommandSerializer.cs
+      guid: 
+    - path: Bundles/MasterPet_Windows.assetbundle
+      guid: 
+    - path: Bundles/MasterPet_Windows.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\MasterPet
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/MasterPet/Art/bone.png
+    hash: 51DF52D8DD832A3718A08A3736849C968B4F6E4BE6AE9AC627C8CBFDC9D157E4:a6b5393cb301e3569f50a169e37c2dcc
+  - path: Assets/MasterPet/Art/creative_ui.png
+    hash: A75887643896FA8B884D81154F356BE12BB24010C22D51D6821E94CD417ACA96:e639b3778ac75df952e4ee5bf52dc1c5
+  - path: Assets/MasterPet/Art/pet_ui.png
+    hash: 9341789BAECE1469B340AE54D9C51C6A7EE1F4C72F353A04CEBC23D049ED91CF:0be4c0896654ea8fc58813fa2f9915c3
+  - path: Assets/MasterPet/Art/ui_classic.png
+    hash: 1FB503AC56571F61D815910E4185F274E468AAD3FAA4DD528EF224A0FD644EB0:7ba2a880fa97c0dbb39e484a0cca749d
+  - path: Assets/MasterPet/Art/WhitePixel.png
+    hash: 8D6A5297038C59E6E1243A7F7614A6BEE5EF2D3525775761DACBFDE3F39BD4DB:22a08cd16fb91d4ba70f982561a35c95
+  - path: Assets/MasterPet/Art/WhitePixelLeft.png
+    hash: 8D6A5297038C59E6E1243A7F7614A6BEE5EF2D3525775761DACBFDE3F39BD4DB:8ed85b58a8a39a951544c7835568b0f9
+  - path: Assets/MasterPet/Data/MasterPet.asset
+    hash: 7CE8E71676245D93F42F91CD4B58D8B27509696E3475216BDE7B2BEE7FA71EAB:26d4349296940a2358c5c41f6306a6d3
+  - path: Assets/MasterPet/Data/TextDataBlock/MasterPet/Apply.asset
+    hash: 61601751E4F60CA0732088169A4ECF5F488AA6C3BF1AA8A15A15CEFE5F3F5086:accc21f18f104db8dd96efd7f42c330b
+  - path: Assets/MasterPet/Data/TextDataBlock/MasterPet/Level.asset
+    hash: 38BC08DBFBDD09D34EAA67BCD6C4B09472FAE174DD3BB1EE390FDC3CEAA7663D:4e78b02ac504105c2485262ea24342c4
+  - path: Assets/MasterPet/Data/TextDataBlock/MasterPet/Points.asset
+    hash: 392D4E657609F27A6600C757EAA4C8CFBF20BB815CEACC2C348395ECA31ADE8A:f2cb0ece2590faf502511c1d61b4475c
+  - path: Assets/MasterPet/Data/TextDataBlock/MasterPet/Select.asset
+    hash: 42BAEF9D3891E463C093DF4EC26682AA7C3E5B27C4BB5120AFA3C121F1B83AF3:877f16d86ad0b68f9a487c06a7657f32
+  - path: Assets/MasterPet/description.txt
+    hash: 2BA80FCFAB56A1AF40DB70C30898A6612C1424D12751383BAD0D7FE9A2CBFF6C:2238b1b7953738606698de5b3f5f6def
+  - path: Assets/MasterPet/UI/MasterPetWindow.prefab
+    hash: 7A4C3EEA1AEF4E0D199C262D7747A0135D485FEF424770037385EF22DD9363EE:2df73846522417ca541b8027c9b4ce3b
+  - path: Assets/MasterPet/UI/OpenMasterPetButton.prefab
+    hash: 888ABEBD482A23A75AD52FB9BEF585C6E0690FE4548CF665802560F2FC9E78FC:7466e1993840775bb7a119fb336a18b8
+  lastBuildLinux: 0

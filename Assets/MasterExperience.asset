@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: MasterExperience
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: f8d89d01c8134500814133edcc09d1f0
+    name: MasterExperience
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/UI/MasterExpUI.cs
+      guid: 69d3ff6b4649fa640aa11ac55eaaa58d
+    - path: Scripts/Systems/MasterExpSkillSystem.cs
+      guid: fa723cd8f8d81344684d885539c9f7be
+    - path: Scripts/Systems/MasterExpCancelAttackSystem.cs
+      guid: dd8f445f4935a814aa1dcbd342727364
+    - path: Scripts/SharedUI/ModUICoordinator.cs
+      guid: 1b33231f7fcba1e47a1f0a06a736da64
+    - path: Scripts/SharedUI/MasterExpUIListener.cs
+      guid: 24ffb0178a7a0a8419852c44df57d625
+    - path: Scripts/Patches/MasterExpUIPatches.cs
+      guid: bf4e9a1c6ef61c94992d3ead3db6fe81
+    - path: Scripts/MasterExperienceMod.cs
+      guid: 0c1555d0877325d4989029e86406637f
+    - path: Scripts/Definitions/SkillDatabase.cs
+      guid: a6e8843722417d24b826e7fed6ed5839
+    - path: Scripts/Config/Sounds.cs
+      guid: 6e354db6b1d75ba42ab3f248faa2d291
+    - path: Scripts/Config/MasterExpConfig.cs
+      guid: eeb2cb3d6786fd9418412135f38aec6b
+    - path: Scripts/Commands/MasterExpCommand.cs
+      guid: dab0e8bef4477394dace9d1289bb7233
+    - path: Scripts/Generated/MasterExpCancelAttackSystem__System_11853779450.g.cs
+      guid: 
+    - path: Scripts/Generated/MasterExpSkillSystem__System_7639395200.g.cs
+      guid: 
+    - path: Bundles/MasterExperience_Windows.assetbundle
+      guid: 
+    - path: Bundles/MasterExperience_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/MasterExperience_Linux.assetbundle
+      guid: 
+    - path: Bundles/MasterExperience_Linux.assetbundle.manifest
+      guid: 
+    dependencies:
+    - modName: CoreLib
+      required: 1
+  modPath: Assets\MasterExperience
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/MasterExperience/Art/crafting_ui_hand.png
+    hash: CAB2C21112F90DEDFF8A89E5D296C7BA08EB312C9994A49716D93178EB3546FC
+  - path: Assets/MasterExperience/Art/cursor.png
+    hash: DECFBF438E07F3186C04A5B7A115D55334EA395EE17CA4B236F48A0A30B4F9B4
+  - path: Assets/MasterExperience/Art/Inter.ttf
+    hash: 30A5C45EC23A594AF2EFFE8D3B589AD22C2DEDE27441050A1604D00FF82FD0DC
+  - path: Assets/MasterExperience/Art/pixelify.ttf
+    hash: 3B672324DDBA058F20875081E1134197462F547557114809D94839CAFF99B7F8
+  - path: Assets/MasterExperience/Art/skill_icons.png
+    hash: 410821248A66BBC17D6A72E7A485975F6A0B59ED972FB8E8E5504512762362D4
+  - path: Assets/MasterExperience/Art/skill_window_ui.png
+    hash: B66C6D0F4101F527487E63699E24A15ECB25D73E24D692C541E74AD9B57DF5EA
+  - path: Assets/MasterExperience/Data/MasterExperience.asset
+    hash: A75949F53A956F327790CA2A777C4A4213E6C795278A677A73957D86031EA2BF
+  - path: Assets/MasterExperience/Data/TextDataBlock/CloseModMasterExpPC.asset
+    hash: B2ADE6718937C3524C2E0E10B2F21844D5E33CD4D306EF74FB129CEBCFC9811D
+  - path: Assets/MasterExperience/Data/TextDataBlock/ControlMapper/MasterExperienceCategory.asset
+    hash: F7714A2790F5774F1D16473EDAEB90869DA4B4B62F99230697470A00B48BA9BF
+  - path: Assets/MasterExperience/Data/TextDataBlock/ControlMapper/MasterExperienceDescription.asset
+    hash: 0E353C53F7D88398B9920A80AB9C7885204B81779628575C3DFED65DAA722A5D
+  - path: Assets/MasterExperience/Data/TextDataBlock/MasterExp/ApplyToAllSkills.asset
+    hash: 30C9B293CD980D3758DA54B35FD65C58904C7A0D10EA84F2E2CE5BE6B5BA0346
+  - path: Assets/MasterExperience/Data/TextDataBlock/OpenModMasterExpPC.asset
+    hash: 446258AA2B9E037427FC05C581998AAFB61D9F79A1D7AB7D83086852C754BEC5
+  - path: Assets/MasterExperience/MasterExperience_Steam.asset
+    hash: A3015CEB6AAC1A4330C997E4FE1F997398B10B8F9518DAB50686727AA5D166CE
+  - path: Assets/MasterExperience/UI/MasterExp.prefab
+    hash: 452C10B2ADA2E4730A7D66E047E6E9D1134001F6074D09693DE84EBDDB73733D
+  - path: Assets/MasterExperience/UI/MasterExpSettings.asset
+    hash: 83C1CA043EA56FDA9F57894A41276271190B33E866129EE7861622E6F6E6636C
+  - path: Assets/MasterExperience/UI/MasterExpStyles.uss
+    hash: AE37991F80F709800BFC6DF78987FF1CAFC76F7546F0A078F6950861DB123A0E
+  - path: Assets/MasterExperience/UI/MasterExpUI.uxml
+    hash: D8A996D8B0E8F9351D79CB50DDC2CF9DD8FED794473D8A0633642F864C381AB0
+  - path: Assets/MasterExperience/UI/UnityDefaultRuntimeTheme.tss
+    hash: E9DC481617C80EC10805DBE4EA8859B321A75A6A7B7E738874B843CD2F843B63
+  lastBuildLinux: 1

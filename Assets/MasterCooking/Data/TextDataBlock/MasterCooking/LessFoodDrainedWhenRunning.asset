@@ -1,0 +1,147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2108018792, guid: e853a5af7d19630282ad0af7b5dabadc, type: 3}
+  m_Name: LessFoodDrainedWhenRunning
+  m_EditorClassIdentifier: 
+  m_overload:
+    m_address:
+      m_low: 0
+      m_high: 0
+  m_address:
+    m_low: 4446231209533765538
+    m_high: 6340367532356198234
+  m_dynamicCollections:
+    m_list: []
+  m_localizedTexts:
+    keys:
+    - m_low: 8319415704751845611
+      m_high: -6023042414290333943
+    - m_low: -2957573344710624914
+      m_high: 6297677370195620808
+    - m_low: 681352171529052915
+      m_high: 2314507893210082619
+    - m_low: 6040640903323332866
+      m_high: 4472318406855671320
+    - m_low: 5554070574462901973
+      m_high: -3923471906115629047
+    - m_low: 4644340974835219079
+      m_high: -8672482724880852038
+    - m_low: -7722434995445778156
+      m_high: 2655981564484923289
+    - m_low: -2052239290651699458
+      m_high: -8389256263833660117
+    - m_low: 7851011593462244222
+      m_high: 4794823751170882376
+    - m_low: -998452581336238672
+      m_high: -1236628366252422438
+    - m_low: 555117963105384372
+      m_high: 3194402766475108890
+    - m_low: 7837645069971566515
+      m_high: 4238944138262099067
+    - m_low: 7031320391619404414
+      m_high: 5017443214120506826
+    values:
+    - m_language:
+        m_address:
+          m_low: 8319415704751845611
+          m_high: -6023042414290333943
+      title: "\u5954\u8DD1\u65F6\u98DF\u7269\u6D88\u8017\u51CF\u5C11"
+      description: "\u5954\u8DD1\u65F6\u98DF\u7269\u6D88\u8017\u51CF\u5C11"
+    - m_language:
+        m_address:
+          m_low: -2957573344710624914
+          m_high: 6297677370195620808
+      title: "\u5954\u8DD1\u6642\u98DF\u7269\u6D88\u8017\u6E1B\u5C11"
+      description: "\u5954\u8DD1\u6642\u98DF\u7269\u6D88\u8017\u6E1B\u5C11"
+    - m_language:
+        m_address:
+          m_low: 681352171529052915
+          m_high: 2314507893210082619
+      title: Less Food Drained When Running
+      description: Less Food Drained When Running
+    - m_language:
+        m_address:
+          m_low: 6040640903323332866
+          m_high: 4472318406855671320
+      title: Moins de Nourriture en Courant
+      description: Moins de Nourriture en Courant
+    - m_language:
+        m_address:
+          m_low: 5554070574462901973
+          m_high: -3923471906115629047
+      title: Weniger Essen beim Rennen
+      description: Weniger Essen beim Rennen
+    - m_language:
+        m_address:
+          m_low: 4644340974835219079
+          m_high: -8672482724880852038
+      title: Meno Cibo Consumato Correndo
+      description: Meno Cibo Consumato Correndo
+    - m_language:
+        m_address:
+          m_low: -7722434995445778156
+          m_high: 2655981564484923289
+      title: "\u8D70\u884C\u6642\u306E\u98DF\u6599\u6D88\u8CBB\u6E1B\u5C11"
+      description: "\u8D70\u884C\u6642\u306E\u98DF\u6599\u6D88\u8CBB\u6E1B\u5C11"
+    - m_language:
+        m_address:
+          m_low: -2052239290651699458
+          m_high: -8389256263833660117
+      title: "\uB2EC\uB9AC\uAE30 \uC2DD\uB7C9 \uC18C\uBAA8 \uAC10\uC18C"
+      description: "\uB2EC\uB9AC\uAE30 \uC2DD\uB7C9 \uC18C\uBAA8 \uAC10\uC18C"
+    - m_language:
+        m_address:
+          m_low: 7851011593462244222
+          m_high: 4794823751170882376
+      title: Menos Comida ao Correr
+      description: Menos Comida ao Correr
+    - m_language:
+        m_address:
+          m_low: -998452581336238672
+          m_high: -1236628366252422438
+      title: "\u041C\u0435\u043D\u044C\u0448\u0435 \u0435\u0434\u044B \u043F\u0440\u0438
+        \u0431\u0435\u0433\u0435"
+      description: "\u041C\u0435\u043D\u044C\u0448\u0435 \u0435\u0434\u044B \u043F\u0440\u0438
+        \u0431\u0435\u0433\u0435"
+    - m_language:
+        m_address:
+          m_low: 555117963105384372
+          m_high: 3194402766475108890
+      title: Menos Comida al Correr
+      description: Menos Comida al Correr
+    - m_language:
+        m_address:
+          m_low: 7837645069971566515
+          m_high: 4238944138262099067
+      title: "\u0E25\u0E14\u0E2D\u0E32\u0E2B\u0E32\u0E23\u0E40\u0E21\u0E37\u0E48\u0E2D\u0E27\u0E34\u0E48\u0E07"
+      description: "\u0E25\u0E14\u0E2D\u0E32\u0E2B\u0E32\u0E23\u0E40\u0E21\u0E37\u0E48\u0E2D\u0E27\u0E34\u0E48\u0E07"
+    - m_language:
+        m_address:
+          m_low: 7031320391619404414
+          m_high: 5017443214120506826
+      title: "\u041C\u0435\u043D\u0448\u0435 \u0457\u0436\u0456 \u043F\u0440\u0438
+        \u0431\u0456\u0433\u0443"
+      description: "\u041C\u0435\u043D\u0448\u0435 \u0457\u0436\u0456 \u043F\u0440\u0438
+        \u0431\u0456\u0433\u0443"
+  m_localizationHint: 
+  m_prevImportPrimaryEntry:
+    m_language:
+      m_address:
+        m_low: 0
+        m_high: 0
+    title: Less Food Drained When Running
+    description: Less Food Drained When Running
+  m_shouldBeLocalized: 1
+  m_header: MasterCooking 
+  references:
+    version: 2
+    RefIds: []

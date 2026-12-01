@@ -1,0 +1,147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2108018792, guid: e853a5af7d19630282ad0af7b5dabadc, type: 3}
+  m_Name: DamageFromBosses
+  m_EditorClassIdentifier: 
+  m_overload:
+    m_address:
+      m_low: 0
+      m_high: 0
+  m_address:
+    m_low: -5033888928724396870
+    m_high: 171257533209164009
+  m_dynamicCollections:
+    m_list: []
+  m_localizedTexts:
+    keys:
+    - m_low: 8319415704751845611
+      m_high: -6023042414290333943
+    - m_low: -2957573344710624914
+      m_high: 6297677370195620808
+    - m_low: 681352171529052915
+      m_high: 2314507893210082619
+    - m_low: 6040640903323332866
+      m_high: 4472318406855671320
+    - m_low: 5554070574462901973
+      m_high: -3923471906115629047
+    - m_low: 4644340974835219079
+      m_high: -8672482724880852038
+    - m_low: -7722434995445778156
+      m_high: 2655981564484923289
+    - m_low: -2052239290651699458
+      m_high: -8389256263833660117
+    - m_low: 7851011593462244222
+      m_high: 4794823751170882376
+    - m_low: -998452581336238672
+      m_high: -1236628366252422438
+    - m_low: 555117963105384372
+      m_high: 3194402766475108890
+    - m_low: 7837645069971566515
+      m_high: 4238944138262099067
+    - m_low: 7031320391619404414
+      m_high: 5017443214120506826
+    values:
+    - m_language:
+        m_address:
+          m_low: 8319415704751845611
+          m_high: -6023042414290333943
+      title: "Boss\u4F24\u5BB3\u51CF\u514D"
+      description: "Boss\u4F24\u5BB3\u51CF\u514D"
+    - m_language:
+        m_address:
+          m_low: -2957573344710624914
+          m_high: 6297677370195620808
+      title: "Boss\u50B7\u5BB3\u6E1B\u514D"
+      description: "Boss\u50B7\u5BB3\u6E1B\u514D"
+    - m_language:
+        m_address:
+          m_low: 681352171529052915
+          m_high: 2314507893210082619
+      title: Boss Damage Reduction
+      description: Boss Damage Reduction
+    - m_language:
+        m_address:
+          m_low: 6040640903323332866
+          m_high: 4472318406855671320
+      title: "R\xE9duction D\xE9g\xE2ts de Boss"
+      description: "R\xE9duction D\xE9g\xE2ts de Boss"
+    - m_language:
+        m_address:
+          m_low: 5554070574462901973
+          m_high: -3923471906115629047
+      title: Boss-Schadensreduzierung
+      description: Boss-Schadensreduzierung
+    - m_language:
+        m_address:
+          m_low: 4644340974835219079
+          m_high: -8672482724880852038
+      title: Riduzione Danno da Boss
+      description: Riduzione Danno da Boss
+    - m_language:
+        m_address:
+          m_low: -7722434995445778156
+          m_high: 2655981564484923289
+      title: "\u30DC\u30B9\u30C0\u30E1\u30FC\u30B8\u8EFD\u6E1B"
+      description: "\u30DC\u30B9\u30C0\u30E1\u30FC\u30B8\u8EFD\u6E1B"
+    - m_language:
+        m_address:
+          m_low: -2052239290651699458
+          m_high: -8389256263833660117
+      title: "\uBCF4\uC2A4 \uD53C\uD574 \uAC10\uC18C"
+      description: "\uBCF4\uC2A4 \uD53C\uD574 \uAC10\uC18C"
+    - m_language:
+        m_address:
+          m_low: 7851011593462244222
+          m_high: 4794823751170882376
+      title: "Redu\xE7\xE3o de Dano de Chefe"
+      description: "Redu\xE7\xE3o de Dano de Chefe"
+    - m_language:
+        m_address:
+          m_low: -998452581336238672
+          m_high: -1236628366252422438
+      title: "\u0421\u043D\u0438\u0436\u0435\u043D\u0438\u0435 \u0443\u0440\u043E\u043D\u0430
+        \u043E\u0442 \u0431\u043E\u0441\u0441\u043E\u0432"
+      description: "\u0421\u043D\u0438\u0436\u0435\u043D\u0438\u0435 \u0443\u0440\u043E\u043D\u0430
+        \u043E\u0442 \u0431\u043E\u0441\u0441\u043E\u0432"
+    - m_language:
+        m_address:
+          m_low: 555117963105384372
+          m_high: 3194402766475108890
+      title: "Reducci\xF3n de Da\xF1o de Jefes"
+      description: "Reducci\xF3n de Da\xF1o de Jefes"
+    - m_language:
+        m_address:
+          m_low: 7837645069971566515
+          m_high: 4238944138262099067
+      title: "\u0E25\u0E14\u0E14\u0E32\u0E40\u0E21\u0E08\u0E08\u0E32\u0E01\u0E1A\u0E2D\u0E2A"
+      description: "\u0E25\u0E14\u0E14\u0E32\u0E40\u0E21\u0E08\u0E08\u0E32\u0E01\u0E1A\u0E2D\u0E2A"
+    - m_language:
+        m_address:
+          m_low: 7031320391619404414
+          m_high: 5017443214120506826
+      title: "\u0417\u043D\u0438\u0436\u0435\u043D\u043D\u044F \u0448\u043A\u043E\u0434\u0438
+        \u0432\u0456\u0434 \u0431\u043E\u0441\u0456\u0432"
+      description: "\u0417\u043D\u0438\u0436\u0435\u043D\u043D\u044F \u0448\u043A\u043E\u0434\u0438
+        \u0432\u0456\u0434 \u0431\u043E\u0441\u0456\u0432"
+  m_localizationHint: 
+  m_prevImportPrimaryEntry:
+    m_language:
+      m_address:
+        m_low: 0
+        m_high: 0
+    title: Boss Damage Reduction
+    description: Boss Damage Reduction
+  m_shouldBeLocalized: 1
+  m_header: MasterCooking 
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: BetterMinimap
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 9eaaee445e254f899a460f6fef5c8b52
+    name: BetterMinimap
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 0
+    files:
+    - path: Scripts/Utilities/ReflectionExtensions.cs
+      guid: 1e1dfa8133a691d418995249f11a583c
+    - path: Scripts/Utilities/MinimapZoomController.cs
+      guid: 4943ce8f5bc15964cb73ac8b037e3ca8
+    - path: Scripts/UI/MinimapZoomOutButton.cs
+      guid: 1b9623edada8e8e4ca09e8c655a32355
+    - path: Scripts/UI/MinimapZoomInButton.cs
+      guid: 230abb5db780c5a4a891b32be8211df3
+    - path: Scripts/UI/MinimapSizeButton.cs
+      guid: c180a5e6e83a7ac40b5af3629429f5af
+    - path: Scripts/UI/MinimapResetButton.cs
+      guid: f76352077c32d304bbd13f4522ee554f
+    - path: Scripts/UI/MinimapHoldButton.cs
+      guid: 57816ff6b6688604c9c34e6c08d1d46e
+    - path: Scripts/UI/MinimapCoordinatesDisplay.cs
+      guid: 067b2f119dd1c0242a2c8797953c5e05
+    - path: Scripts/UI/MinimapCoordinatesButton.cs
+      guid: b50eb8ce9c48e014391fde5c1638fbe5
+    - path: Scripts/UI/IMinimapButton.cs
+      guid: 51fef41925b10fb4ebf01829b8869b52
+    - path: Scripts/UI/ControlBarBMM.cs
+      guid: 3ce742b0c984dfa4399a4223b2b5bc76
+    - path: Scripts/Patches/MapUIUpdateZoomPatch.cs
+      guid: e9d5a7d30c5108243ad8ae9a70a4cd21
+    - path: Scripts/Patches/MapUILateUpdatePatch.cs
+      guid: 799fdcd17de29ad42a382bb096326cf6
+    - path: Scripts/Config/MinimapConfig.cs
+      guid: 005a97a25a739be41b2f379a72536434
+    - path: Scripts/BetterMinimapMod.cs
+      guid: 3dc3c9c7127f4c74ca92abb13263df51
+    - path: Bundles/BetterMinimap_Windows.assetbundle
+      guid: 
+    - path: Bundles/BetterMinimap_Windows.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\BetterMinimap
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/BetterMinimap/Art/creative_ui.png
+    hash: A75887643896FA8B884D81154F356BE12BB24010C22D51D6821E94CD417ACA96
+  - path: Assets/BetterMinimap/Data/BetterMinimap.asset
+    hash: F60A8738751FD8D8E79E500062CE2C2DFEE16C03285037B603EE953775872DA0
+  - path: Assets/BetterMinimap/UI/ControlBarBMM.prefab
+    hash: 007D1CECE1AB9A88F5885B7DF673C55C43C888936F6324120A75B990173A5C76
+  lastBuildLinux: 0

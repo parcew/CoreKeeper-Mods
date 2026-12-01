@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: MasterMount
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 683db7ef75494343958ca6622c54226b
+    name: MasterMount
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Utilities/NavHelper.cs
+      guid: 89e1e65d5ab280d4bbe5eae569e086f7
+    - path: Scripts/UI/MountColorButton.cs
+      guid: 02ff8715661f8114d9de8dcff6c4df0f
+    - path: Scripts/Patches/MountUIPatch.cs
+      guid: 9681d613df55cbf4d8b641ec5754feab
+    - path: Scripts/MasterMountMod.cs
+      guid: fc0c22c5bd48ec94a93b7aa50e71e9b3
+    - path: Scripts/Core/MountVariationApplier.cs
+      guid: a51d52b830ee39c439eeb6fa022b4c46
+    - path: Bundles/MasterMount_Windows.assetbundle
+      guid: 
+    - path: Bundles/MasterMount_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/MasterMount_Linux.assetbundle
+      guid: 
+    - path: Bundles/MasterMount_Linux.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\MasterMount
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/MasterMount/Data/MasterMount.asset
+    hash: D66C08EE8F72C1A8A45967E4526F94519A9230AE4F5E47DBBC655E3BD3993C85:49c42432b86a56fc9e1931fd81ec37ee
+  - path: Assets/MasterMount/Data/TextDataBlock/MasterMount/ChangeColor.asset
+    hash: C006BF92DF35C8D7150D1CC258AA3256B363DEAD19665C7DA172BDF5FA136FEA:c06a8cdaeeb140c2ac5cdbea0952efab
+  - path: Assets/MasterMount/Data/TextDataBlock/MasterMount/Color.asset
+    hash: B3B5436382535A000D946965D282472A6944395C32AA7012747B354A10C80DC6:ab6018331941884d5161f2c723df6d16
+  - path: Assets/MasterMount/UI/MasterMountUI.prefab
+    hash: 19B1A478E4FAE75F1C2F3A9A43944269E5DBBD5D8F947279883A9F3BE1766507:5a709b46c1af1a13aa35cc72daff0421
+  lastBuildLinux: 1

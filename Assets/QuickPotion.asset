@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: QuickPotion
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: b14882fbcf294fd5b471f25b64493f1b
+    name: QuickPotion
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Utilities/VisualCooldownTimer.cs
+      guid: 3d000e027acd3854191a0067c76efc0f
+    - path: Scripts/Systems/Server/PotionServerProcessor.cs
+      guid: 841137e6eb05b8d4f82207d0399783ce
+    - path: Scripts/Systems/Client/PotionInputHandler.cs
+      guid: 61a92a6787d2e874d9e9de569e3ff584
+    - path: Scripts/QuickPotionMod.cs
+      guid: 2ec3f0c1f87532b499db202adef06042
+    - path: Scripts/Patches/HotbarCooldownPatch.cs
+      guid: 7157fbd260395494bb2bb57075a1df7e
+    - path: Scripts/Components/PotionRpcComponents.cs
+      guid: 96996ea1cee25a74b8d2eefb4513cb52
+    - path: Scripts/Generated/PotionInputHandler__System_5377355300.g.cs
+      guid: 
+    - path: Scripts/Generated/PotionServerProcessor__System_6252426930.g.cs
+      guid: 
+    - path: Scripts/Generated/QuickPotionMod.Components_DrinkPotionRpcCommandSerializer.cs
+      guid: 
+    - path: Bundles/QuickPotion_Windows.assetbundle
+      guid: 
+    - path: Bundles/QuickPotion_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/QuickPotion_Linux.assetbundle
+      guid: 
+    - path: Bundles/QuickPotion_Linux.assetbundle.manifest
+      guid: 
+    dependencies:
+    - modName: CoreLib
+      required: 1
+  modPath: Assets\QuickPotion
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/QuickPotion/Data/QuickPotion.asset
+    hash: BD5B6FD3DD98B48602A870CC912041A454357DC2F3721B5A80BD5A02928A465C:c7f7d300fbad1848bd23391b34a4e384
+  - path: Assets/QuickPotion/Data/TextDataBlock/ControlMapper/QuickPotionBuff.asset
+    hash: 7EDE6779F83261D701F593AFA9B1DC751E12F5093337B69FD396A6D4D70D9FBF:84508181cebe9671ee07b51d23a23e57
+  - path: Assets/QuickPotion/Data/TextDataBlock/ControlMapper/QuickPotionEat.asset
+    hash: 1A614D11C735ECDC97C560F64E49E4F1A9AF4BF55BE0099C0141EA148C672471:0b2794c32e76ccc142be9aa7ce4dc299
+  - path: Assets/QuickPotion/Data/TextDataBlock/ControlMapper/QuickPotionHeal.asset
+    hash: 53E5DE796DF3A15DD350050E2A6E1AE5C9765C75330E29A96F93172BC23A9BF5:ea884f254f8fc3aabe7c40c7c71c94d4
+  - path: Assets/QuickPotion/Data/TextDataBlock/ControlMapper/QuickPotionMana.asset
+    hash: 4F05A404F8603FA6409C9E532B03ED5061420423150F8CE0D0BB8C98F42A07D2:6e11152b3b7edea54ad6792ce16d82de
+  - path: Assets/QuickPotion/Data/TextDataBlock/ControlMapper/QuickPotionsCategory.asset
+    hash: C6792B6A5B6B929B74587A6A3AFECBED417772380822723694A84D26459136A0:e407ba84995f814ea6a7c85ef07340bc
+  - path: Assets/QuickPotion/Data/TextDataBlock/ControlMapper/QuickPotionsDescription.asset
+    hash: 62C229ACC7AE4C9E624186C86466AD22B90E1904925CBA5A7A2E1A18BC09B265:1403e37be94c7d6c1aad779faaa347a8
+  lastBuildLinux: 1

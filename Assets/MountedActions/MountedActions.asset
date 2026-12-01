@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: MountedActions
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: d8ce99b0c02c4f74b02a3f074c940d92
+    name: MountedActions
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Systems/Mountriderfactionshieldsystem.cs
+      guid: 3549ad2bb11240f4f8307132ebcfe34a
+    - path: Scripts/Systems/MountedSummonDirectSystem.cs
+      guid: a20b1d3c47983484bb00a65238fdc39f
+    - path: Scripts/Systems/MountedMeleeSpecialSystem.cs
+      guid: af2ea63c2be1a714fac60d26ff73b708
+    - path: Scripts/Systems/MountedCommandMinionSystem.cs
+      guid: e1f6f20f1c5c0474f9b697dfd17855e9
+    - path: Scripts/Systems/MountedBeamYStripSystem.cs
+      guid: cdb492a5ff6b19e42a78bfc829162930
+    - path: Scripts/Systems/MountedBeamYRestoreSystem.cs
+      guid: c2ca7d2c2bed877479109c0d35faa533
+    - path: Scripts/Systems/MountedBeamStripSystem.cs
+      guid: c11ca275855aa7b468c73416a66011d7
+    - path: Scripts/Systems/MountedBeamRestoreSystem.cs
+      guid: e73177f51cd799e4d89b840c3177fc21
+    - path: Scripts/Systems/MountedAttackForceTagSystem.cs
+      guid: 84d834efa5b6d314daa5822e6699a9ba
+    - path: Scripts/Systems/MountedAimIndicatorFixSystem.cs
+      guid: 9047fea728b86104ebe5c8b19143fea0
+    - path: Scripts/Patches/MountedAllowInteractionsPatch.cs
+      guid: 75a572c3cb1ad184d9768b1890e6871b
+    - path: Scripts/MountedActionsMod.cs
+      guid: 617e1254c8829dc4580a8019a73a35b4
+    - path: Scripts/Generated/MountedAttackForceTagSystem__System_14272842160.g.cs
+      guid: 
+    - path: Scripts/Generated/MountedBeamRestoreSystem__System_12127042940.g.cs
+      guid: 
+    - path: Scripts/Generated/MountedBeamStripSystem__System_12323175380.g.cs
+      guid: 
+    - path: Scripts/Generated/MountedBeamYRestoreSystem__System_354535590.g.cs
+      guid: 
+    - path: Scripts/Generated/MountedBeamYStripSystem__System_10897346830.g.cs
+      guid: 
+    - path: Scripts/Generated/MountedCommandMinionSystem__System_8493524100.g.cs
+      guid: 
+    - path: Scripts/Generated/MountedMeleeSpecialSystem__System_537111300.g.cs
+      guid: 
+    - path: Scripts/Generated/MountedSummonDirectSystem__System_13857556910.g.cs
+      guid: 
+    - path: Scripts/Generated/Mountriderfactionshieldsystem__System_4737383550.g.cs
+      guid: 
+    - path: Bundles/MountedActions_Windows.assetbundle
+      guid: 
+    - path: Bundles/MountedActions_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/MountedActions_Linux.assetbundle
+      guid: 
+    - path: Bundles/MountedActions_Linux.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\MountedActions
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/MountedActions/Data/MountedActions.asset
+    hash: 626620D76F0717C54E6F36B1094B383C02008BA675B397EC6141124CE21ADE5A:94f70b034fb5532008725d9729e72cf9
+  lastBuildLinux: 1

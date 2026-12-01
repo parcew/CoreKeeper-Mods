@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: HorizonCraft
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 7112249c70214e67a176252aa046a134
+    name: HorizonCraft
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Systems/TemporarySlotCleanupSystem.cs
+      guid: d30c2bee95b848f4ba63489792144129
+    - path: Scripts/Systems/PreCraftMaterialStagingSystem.cs
+      guid: d6f8e176a8689c240b4b0a3f196b1692
+    - path: Scripts/Systems/ChestRelevancyExtenderSystem.cs
+      guid: f4d21a72a2f59534c86e51f44e48ed1a
+    - path: Scripts/Patches/UpgradePatch.cs
+      guid: 9415d49905867334eac5a6bcc2b7b709
+    - path: Scripts/Patches/UpgradeForgeButtonPatch.cs
+      guid: 7886cadc4280c0a4884e31dc873eb3ff
+    - path: Scripts/Patches/RepairPatch.cs
+      guid: e66ced3574ef9ee46939e0db81a12332
+    - path: Scripts/Patches/HorizonCraftPatch.cs
+      guid: f4cfb640d8e824d479a7c025de56d2f9
+    - path: Scripts/Patches/ActivateRecipeSlotPatch.cs
+      guid: 27358efdae10d8649a7513a1dc21e04a
+    - path: Scripts/HorizonCraftMod.cs
+      guid: edfe10beec2dac4438fda85ec12407ae
+    - path: Scripts/Components/TemporaryCraftSlotsCD.cs
+      guid: e2db212fffbfc444c9ca0930e14d3339
+    - path: Scripts/Generated/ChestRelevancyExtenderSystem__System_6508697460.g.cs
+      guid: 
+    - path: Scripts/Generated/PreCraftMaterialStagingSystem__System_11336044000.g.cs
+      guid: 
+    - path: Scripts/Generated/TemporarySlotCleanupSystem__System_12242070000.g.cs
+      guid: 
+    - path: Bundles/HorizonCraft_Windows.assetbundle
+      guid: 
+    - path: Bundles/HorizonCraft_Windows.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\HorizonCraft
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/HorizonCraft/Data/HorizonCraft.asset
+    hash: 02F9831239AE4D646E436BF7503B54563D5A2B658E06CEA27D11E386507F33C2:92a112184f12da82a65d229b8680f2f0
+  lastBuildLinux: 0

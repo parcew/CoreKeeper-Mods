@@ -1,0 +1,374 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: DecoHall
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 30675e6ffe974a81a5c5419115028e75
+    name: DecoHall
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Workbench/StoneTable/StoneTableGraphical.cs
+      guid: a3f06d0c9e631c043927d8121c66260b
+    - path: Scripts/Workbench/ShimmeringTable/ShimmeringTableGraphical.cs
+      guid: cf062f36bef827e4888e36d7040a66ec
+    - path: Scripts/Workbench/SeaTable/SeaTableGraphical.cs
+      guid: ede30d3f8f2c6934c98a72c2e86650d8
+    - path: Scripts/Workbench/OasisTable/OasisTableGraphical.cs
+      guid: 1c7e83afebcedcf44af3638ecae87dfe
+    - path: Scripts/Workbench/MoltenTable/MoltenTableGraphical.cs
+      guid: 3fcf3e7aa6ea40745adbf39512a3f0e8
+    - path: Scripts/Workbench/MoldTable/MoldTableGraphical.cs
+      guid: b6c8aa0df289c064f8c8e82ef43fe7a7
+    - path: Scripts/Workbench/ForlornTable/ForlornTableGraphical.cs
+      guid: b570c69f4d4592a468efd476a14b367a
+    - path: Scripts/Workbench/DirtTable/DirtTableGraphical.cs
+      guid: b5322aa2aad30374c9235dd5f598d556
+    - path: Scripts/Workbench/DesertTable/DesertTableGraphical.cs
+      guid: 94323a9681261a14d9ab48e67391692e
+    - path: Scripts/Workbench/DecorTable/DecorTableGraphical.cs
+      guid: 995e9da031fcf784cb9997b54c807341
+    - path: Scripts/Workbench/BreakerTable/BreakerTableGraphical.cs
+      guid: 144aa405f392e5944919f6f7fd9510ae
+    - path: Scripts/Workbench/AzeosTable/AzeosTableGraphical.cs
+      guid: d59622b04ccb480439c28a57197a3822
+    - path: Scripts/Workbench/AbioticTable/AbioticTableGraphical.cs
+      guid: 6ea19c0d47d27824984bccd26402f311
+    - path: Scripts/Modifiers/RecipeModifier.cs
+      guid: d6e8c527065006543bc9364cdc1592b8
+    - path: Scripts/DecorHallMod.cs
+      guid: 27a1ab89fc6c8714b8eba695bd944bdb
+    - path: Scripts/Authoring/CraftingMergeConverter.cs
+      guid: d659492cce00a034889a98de2a52e7de
+    - path: Scripts/Authoring/CraftingMergeAuthoring.cs
+      guid: d0baffa432ca47941ae946d03081d44c
+    - path: Bundles/DecoHall_Windows.assetbundle
+      guid: 
+    - path: Bundles/DecoHall_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/DecoHall_Linux.assetbundle
+      guid: 
+    - path: Bundles/DecoHall_Linux.assetbundle.manifest
+      guid: 
+    dependencies:
+    - modName: CoreLib
+      required: 1
+  modPath: Assets\DecoHall
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 1
+  buildLinux: 1
+  assets:
+  - path: Assets/DecoHall/Art/Parcew.png
+    hash: DF30842B6E11BFE3D8F22B968D0F21CF04DF0E21871BE9B9D4FCDE57562450C0:bbe23170e5d0c3847660b18674724193
+  - path: Assets/DecoHall/Art/Parcew_small.png
+    hash: 8404C935ED709912EF4250A11917CA2D7EEF9A0D80BDA18E0E0C57E5F1AE6992:77543a8736391054f1d43115c295fa00
+  - path: Assets/DecoHall/Data/DecoHall.asset
+    hash: 0037C3DB9D09FE4B6AA5E8B28A1F3D51F677CEE2F1E92E54BAE69D7C279865A3:99f570765190f50721ef73272aef9099
+  - path: Assets/DecoHall/Data/EntityAuthoringDataBlock/AbioticTableLogic.asset
+    hash: AEAB3601CE336B4693C6451E731CE312D8515D63BFE69DB3803B4A63688842EB:96d42fbeac3128192ef89a5aadde5aaa
+  - path: Assets/DecoHall/Data/EntityAuthoringDataBlock/AzeosTableLogic.asset
+    hash: E5CDD8727C3DFAC82AD31DDF163E387AFBD48675C236BC334A63DEE9E896F321:258b7dfeb5662c61ea34b55e88b69e36
+  - path: Assets/DecoHall/Data/EntityAuthoringDataBlock/BreakerTableLogic.asset
+    hash: 8F81CE29574FEF3561BC5922392E738982B7BAB77007676EC14B2B458C8133AB:3a2c31d54ef77e36eea9fe5b6210929e
+  - path: Assets/DecoHall/Data/EntityAuthoringDataBlock/DecorTableLogic.asset
+    hash: A82D74CFB578672AD6665554BCBBE62E7DD8D7954A37079649EE25964D43D0FD:144a1fdb1e0537dd6ad4c60cfb179fd7
+  - path: Assets/DecoHall/Data/EntityAuthoringDataBlock/DesertTableLogic.asset
+    hash: 312CC42061A1FC22A6193489EE2EDA1105F043D33C970DFF42AD0DB698013E4A:fa0fead7ad28c88c6645cd56982d0eb1
+  - path: Assets/DecoHall/Data/EntityAuthoringDataBlock/DirtTableLogic.asset
+    hash: 24EA8380ABE13E8149A45C658DCB6150D624676ECE0F5C50ADDF96E45C5F26A1:f4491510ca81369728f86aa1f3470318
+  - path: Assets/DecoHall/Data/EntityAuthoringDataBlock/ForlornTableLogic.asset
+    hash: 98B131FBA193C2577C8693F914E49B5E63085D19FAFBB3682159C550EE8B4DB6:c426d566974801c269a4daf415be4e16
+  - path: Assets/DecoHall/Data/EntityAuthoringDataBlock/MoldTableLogic.asset
+    hash: 4C202EF02ECBD837FECCC1325FE5EBE63B28BAFA43D3BCD75C1436739394B898:f0e18e7d6e665ef4eda7a3ae873dd711
+  - path: Assets/DecoHall/Data/EntityAuthoringDataBlock/MoltenTableLogic.asset
+    hash: 14B949AA8436DC5646180178E9F1BAC2B913345FA3FBAE5CACF8FF3B904E40A8:02dca829c6a4a9331a4fe6cd7ce7f75c
+  - path: Assets/DecoHall/Data/EntityAuthoringDataBlock/OasisTableLogic.asset
+    hash: 49CB474182FDD10FE15E6E4AA7BB69089E1E8F870E1E71E087641D7D89CBBFE1:97d7ae79a79fcb9411c6bba5a3548d13
+  - path: Assets/DecoHall/Data/EntityAuthoringDataBlock/SeaTableLogic.asset
+    hash: 6F3C5C9555DF134D909E91B6D1866DA0B09DD5BE6763AF1BE5E3CB4948456FB5:98c1606ec6daa816223efe925c6a2927
+  - path: Assets/DecoHall/Data/EntityAuthoringDataBlock/ShimmeringTableLogic.asset
+    hash: 8B0D0D99E6B0FF492F6E5DFA68BAE940F11453E506891DB96C37947066DC9EA8:4ea711870df21cf736379ac3ee2e9b16
+  - path: Assets/DecoHall/Data/EntityAuthoringDataBlock/StoneTableLogic.asset
+    hash: 481F775B0464C16D04DB23D9FCB8AD36265A09C86D6114124ED5925A8FBCA0E2:013497b8fcf858b0738ef6152485fce5
+  - path: Assets/DecoHall/Data/GraphicalObjectDataBlock/AbioticTableGraphics.asset
+    hash: 5D2823436C22835C4C89A5945650D489F6C2552AC8344C07DE7AB196926F27E1:483a91ddbc57f3eb8071793448f6f777
+  - path: Assets/DecoHall/Data/GraphicalObjectDataBlock/AzeosTableGraphics.asset
+    hash: 1B9DEF80FC705F88C142CE7FFAC0D66589302F65F8A7D2A442DD989932AB4CA2:c843fcf83805f913709d2aece3a64b59
+  - path: Assets/DecoHall/Data/GraphicalObjectDataBlock/BreakerTableGraphics.asset
+    hash: 0F65E35E53E43A91A8645A17EC17B08C4D302BFD85BB770E3265CE273ED668CF:6cd248216df91bed7c0f0d935550444b
+  - path: Assets/DecoHall/Data/GraphicalObjectDataBlock/DecorTableGraphics.asset
+    hash: 17A5A155225350B7CE52AF81FE5F6C25A65C681D72FB620FEB9DF85A115CCBCF:c70ae5928885eb84d80ede7492a0a669
+  - path: Assets/DecoHall/Data/GraphicalObjectDataBlock/DesertTableGraphics.asset
+    hash: 43278889DE72A5B2ACB02C252552C0A0A454A52CE72CC7535BA9EA181763B1A6:9b116aa91a96dd57f4eceb7f576f3f13
+  - path: Assets/DecoHall/Data/GraphicalObjectDataBlock/DirtTableGraphics.asset
+    hash: 8D1EBEB5C1DA76488C9B80349EA2EFB12AC77CD69824ABB5E3027386F1E94598:426c0fb992d1713e4fc284b4bf1156df
+  - path: Assets/DecoHall/Data/GraphicalObjectDataBlock/ForlornTableGraphics.asset
+    hash: D3C5BBBFDF728AE0C01B21AC2302AAFBC36263FD89D6C491FE0C4D4DE4A8B2FA:c2ebf119511794a25c4181a68d4ff78d
+  - path: Assets/DecoHall/Data/GraphicalObjectDataBlock/MoldTableGraphics.asset
+    hash: 7959CE79C08C7DD6E2B2EDF722C9CFB40FCD683CF1CD443BB718FBA431E4F32C:2e50ce01c56e6b75fb08a3a8879fb02a
+  - path: Assets/DecoHall/Data/GraphicalObjectDataBlock/MoltenTableGraphics.asset
+    hash: 883ADC2F9CB288788C04E10CC34883D06AD770CB9002480B340FA3A304819C8D:9543bd4f0f20a0fcf125ceee9b439522
+  - path: Assets/DecoHall/Data/GraphicalObjectDataBlock/OasisTableGraphics.asset
+    hash: 8338645CF22463F94C2B29A77594BC386F4C259048800FBB5BFAB87414793BA3:db7089f4ddd2db57e09dc71f6e38ad52
+  - path: Assets/DecoHall/Data/GraphicalObjectDataBlock/SeaTableGraphics.asset
+    hash: F68C968A774F72E1A8BE42DE7B156F7A235347DCA91F0A953521D45BA6C995EE:f625d09affdcd2e45fca60a764e6ec9f
+  - path: Assets/DecoHall/Data/GraphicalObjectDataBlock/ShimmeringTableGraphics.asset
+    hash: 1E2E95758F2396704241FED764EAE79CF70757B1C83D0A9D7FE3B13BDB92AAAA:69c08869f54a4a2278720be4772a9f87
+  - path: Assets/DecoHall/Data/GraphicalObjectDataBlock/StoneTableGraphics.asset
+    hash: A16C6881F66606282A44D881B2F1803171555920BC1F3017938345E8B5BBDDE7:61acd4fe136722483ad9ca670f85ce7c
+  - path: Assets/DecoHall/Data/SpriteAsset/AbioticTable.asset
+    hash: 8E1D85E54A5E7AA460702F45A3F57F3C3B5D9B9C21F0AD01084A6730A7ADBBF1:a71df001099983465e77b8064262e9fa
+  - path: Assets/DecoHall/Data/SpriteAsset/AzeosTable.asset
+    hash: 9D6C1DDAB6782EBA93226BF37C47B4307CB761320B8AFE2C8A8EB1A0CD55B4A8:e5364b0dec5d6b2a1b2adaa733c68037
+  - path: Assets/DecoHall/Data/SpriteAsset/BreakerTable.asset
+    hash: 747DC50ECD49516E98BC2E80684C0331D7BABE0E94559F05B26FED9902207946:7a6e515074b84ea39a81d7eccab1ecc7
+  - path: Assets/DecoHall/Data/SpriteAsset/DecorTable.asset
+    hash: 466DF35C172AADCFB8E75470D7C65DE5D42F757E3996CA4F2E0E83E1E13A1FA5:9829354425e8d66bdc7f96af53ca3f78
+  - path: Assets/DecoHall/Data/SpriteAsset/DesertTable.asset
+    hash: 0D0FA5B8EAF38AFDDE85BAC860CBA217321C4A8E6BB52A640E2C52B360C34800:ab624ebc2138e6bb8ab409d81af95ef4
+  - path: Assets/DecoHall/Data/SpriteAsset/DirtTable.asset
+    hash: D5C6600FC473BD13C7344C5071808084BFD41EF34D38A80FE49F5A2E6F73F16D:d8711d50d6d9a2d96ae0be9ac7e977a2
+  - path: Assets/DecoHall/Data/SpriteAsset/ForlornTable.asset
+    hash: E84DD85FD9C9CCAE9F2955DFCDCFA5AB0648FA8C53F9D387D6364C7B47ACFCF8:4a585afb2e58f2912b23612bb72bd6da
+  - path: Assets/DecoHall/Data/SpriteAsset/MoldTable.asset
+    hash: FE2231D033A29C9F96196572E81CE050B2AB1D23A765DCF50009E7F83052867C:75fe8182b3bdd1a3294b0ffc22d25461
+  - path: Assets/DecoHall/Data/SpriteAsset/MoltenTable.asset
+    hash: A980062359DA3B703A703B416252D75286ADF89D7DCB46EE143390A9E6438949:fa32b50fa88306461b9b4047ea50b7a5
+  - path: Assets/DecoHall/Data/SpriteAsset/OasisTable.asset
+    hash: 82D601E140E9D789F680E8FFED372F21847E8BCE8830B63D6E5668E7EEC1C20F:f701cdc203cf3fce00990129a33a7d17
+  - path: Assets/DecoHall/Data/SpriteAsset/SeaTable.asset
+    hash: 9E6FEFB8A0B09C80518134ADF2A49A61F65510BB712A13BF8C5ADCEC6F3C2E9A:2c8dfdc943761687d93faa3432ee92a8
+  - path: Assets/DecoHall/Data/SpriteAsset/ShimmeringTable.asset
+    hash: 8DAC3164C8E8AE6EC78B4E8EC8C402D46E932A8AC0015647AB7D577764846BD1:47a4397b05d3c139a9c652ba85804bbb
+  - path: Assets/DecoHall/Data/SpriteAsset/StoneTable.asset
+    hash: 0EC541726203C6BEF42DA6BCCBBADBBC24D96AD545174F4F9E6DCF5356C148F0:a05793478d9d9d2dcc851783e991ed29
+  - path: Assets/DecoHall/Data/TextDataBlock/Deco.asset
+    hash: AFFE16957CF28D1CB697462F13040955AFA1E15E2906A2AFE4871623D2539E80:cc920db4d526803989583896440956b4
+  - path: Assets/DecoHall/Data/TextDataBlock/Hall.asset
+    hash: 09E2794BEFF60228B2DFFBA83AA879A688876EC557C2211F334A4B8321D14AE9:58d915f45c2482808ca701ed4e80d1b8
+  - path: Assets/DecoHall/Data/TextDataBlock/Items/DecoHallAbioticTable.asset
+    hash: 2DBC7C124938D374283239C62EC3A4A9256F2F26BB5D3238E051B25EA65FF1C6:5d48abfd19982eef629f46979573313d
+  - path: Assets/DecoHall/Data/TextDataBlock/Items/DecoHallAzeosTable.asset
+    hash: E890CED9C398130E26BD9FCBBD36850158DCCDCC754DE2DC8E67F0A0C49893A9:a729d57374f90d8505c03d3d4de7d489
+  - path: Assets/DecoHall/Data/TextDataBlock/Items/DecoHallBreakerTable.asset
+    hash: 5818F297566E442919999761AA6E95A292B8E8AB9BED89D1ACE75D124A9B8182:009032e0a5bda7627bd81e92f9f839a5
+  - path: Assets/DecoHall/Data/TextDataBlock/Items/DecoHallDecorTable.asset
+    hash: BAD0EF463F2C5F202726E1B56BC4C9A267BAA00FBEEF75FE781FB25CFF6624FB:57de6c0167b94201f6f987744a325cc0
+  - path: Assets/DecoHall/Data/TextDataBlock/Items/DecoHallDesertTable.asset
+    hash: DA21DA03E198FFBE6CBE4EF08D690DE298425EA51CCF48993883175AFF58B975:45716b671e773dbd648f542a28b036e1
+  - path: Assets/DecoHall/Data/TextDataBlock/Items/DecoHallDirtTable.asset
+    hash: F2961179D13E7712867F1F5F9D06D761008F629BF4B5FDE70BCD34A4906FE380:4666a8f0aa9019dcef216fe032366520
+  - path: Assets/DecoHall/Data/TextDataBlock/Items/DecoHallForlornTable.asset
+    hash: 7975311FC6134DD387150457D3922111BFEAC6C7DAF9EB43E503572BAF948564:f008e0ecd09af4434dd99343d2c4f576
+  - path: Assets/DecoHall/Data/TextDataBlock/Items/DecoHallMoldTable.asset
+    hash: 98272ED784EC87DDD1F4896A8F7DFF172EAE9DE8982F0DCC522DCCB2C54FC0DE:f24e55b55f12d9038eaa6dec725b9d50
+  - path: Assets/DecoHall/Data/TextDataBlock/Items/DecoHallMoltenTable.asset
+    hash: DF61879CD84B7D6E05A744CA349509A96FF8D3CC732A24B1ED88E14E92623DA1:41d093f962a5d43d60e26a8ce459508b
+  - path: Assets/DecoHall/Data/TextDataBlock/Items/DecoHallOasisTable.asset
+    hash: CFEE5F7DE4E57F2DB632C131C73700BE2C6134BD78C05DD18B8952A472CA5BE7:815bc78ce250c3241f6d29d81399c3f0
+  - path: Assets/DecoHall/Data/TextDataBlock/Items/DecoHallSeaTable.asset
+    hash: CA69298EC5783650633250B1D6BA6FA1018BA7F8619E976A53AB2874DDAC1AE2:466df096f0c1da395f0b251d0ce73b27
+  - path: Assets/DecoHall/Data/TextDataBlock/Items/DecoHallShimmeringTable.asset
+    hash: AE6494683EF8520B4C315F1A94716F87818DE1999C649322F755A9497006CC51:aab7867ed7754e89c6943adc28a98d7e
+  - path: Assets/DecoHall/Data/TextDataBlock/Items/DecoHallStoneTable.asset
+    hash: 17BC874A8C793C036E4D605EC15B79B4F616F193A5FE168855FC85CCB4CF66BC:c6cb83455e41feb0f4f7eb0a85189c6b
+  - path: Assets/DecoHall/Data/TextDataBlock/Mods/DecoHallDecorTable.asset
+    hash: 0721FB39BB7506657A0FE14E1D88F22D10D49E0B6825293B9625A202532225C7:0b48c7f087b66776d73798d457c592ae
+  - path: Assets/DecoHall/Workbench/AbioticTable/AbioticTable_down.png
+    hash: 2AE7C8B0A5FC0B48CC05AC75E01EFEDDFFAE2BE41DCE0F898BD0FC7103DD0E87:737ecfbd408f4dceb9695695541302ba
+  - path: Assets/DecoHall/Workbench/AbioticTable/AbioticTable_side.png
+    hash: D6036D9CF2C594C35679A9958DDFAFB3BBB59C86C27BA6931208580FD08A6229:5c3c29b1db62f069df8a2aa86c4ed0cb
+  - path: Assets/DecoHall/Workbench/AbioticTable/AbioticTable_side2.png
+    hash: 5D6EDF0C507394AEFD3B11F570D5E458C531839B7EE81C9B0842F89E0376E1D3:0bcbd5283a652181eddfb3d755431c87
+  - path: Assets/DecoHall/Workbench/AbioticTable/AbioticTable_small.png
+    hash: 0C46078693C1EF1DEB46523D87585019636D15169DD5A75C5855A7A76ED41812:962f8f83a7eb4fd520a68b16ee5445a6
+  - path: Assets/DecoHall/Workbench/AbioticTable/AbioticTable_up.png
+    hash: 652E001B390B92ABD3918AC59761AF7C240BF141324B67B64BE7B07AFDEC2BBC:9ea82bb541ed43041045a9c33e303b4b
+  - path: Assets/DecoHall/Workbench/AbioticTable/AbioticTableGraphics.prefab
+    hash: 2EAE5220942FFDED2E973E515AD99241A71623DAD0559DE3B6E0E9DD6117DD99:1c29edbf63e80badeb89a5cec9b6947e
+  - path: Assets/DecoHall/Workbench/AbioticTable/AbioticTableLogic.prefab
+    hash: 2C29229BEEBF6F875272561B467CBCCA1263805C5111B3C4A47E7BEA432169A5:22cafae329a541838bff8e01aac1feda
+  - path: Assets/DecoHall/Workbench/AzeosTable/AzeosTable_down.png
+    hash: 9DBFA1A4DC7C3FCBE439D2E3A883086C766A9C5DAE79B023A5B8F3C98E9615DA:e2ed03c54d943dc4264fe444ded4cc14
+  - path: Assets/DecoHall/Workbench/AzeosTable/AzeosTable_side.png
+    hash: 318BC5F029B14B4C61DBB53476CAFC8087E92F9926C04893B8C4930E52A5A855:2990332ffb505027f9785270e0e8b9f3
+  - path: Assets/DecoHall/Workbench/AzeosTable/AzeosTable_side2.png
+    hash: E82D072EE0C6B467A32183164E58C03AD42ABCFACFAE9B1B6CC36824D632CA97:5ed6bba23b85009fd57d4ec9f75967e0
+  - path: Assets/DecoHall/Workbench/AzeosTable/AzeosTable_small.png
+    hash: 53085717F96BB55ED57FF5D9C49B0D40BA5617DB83CDABCB70438D7C803BC7FD:28ddc171638b457e35f8e312f0bd5e76
+  - path: Assets/DecoHall/Workbench/AzeosTable/AzeosTable_up.png
+    hash: F3FFF993C226BCA127560F43C88EE9A70BCEFB6F50D4BB6D026DB9B0B907BCFD:4e1c0ae068bb4a8196e76fdf66538f0d
+  - path: Assets/DecoHall/Workbench/AzeosTable/AzeosTableGraphics.prefab
+    hash: 8369C1AAE942E29CEDA494F4E0177A6CB585755E6FF468BCA4819FC4E52B4588:060b71096cb4914437dff4244bde5859
+  - path: Assets/DecoHall/Workbench/AzeosTable/AzeosTableLogic.prefab
+    hash: 1811CBAB77E28038047283F838DC142BEE3626185AB6F7F005DBDD071EDBEC98:e312e836e1adc27ceb116498360edf83
+  - path: Assets/DecoHall/Workbench/BreakerTable/BreakerTable_down.png
+    hash: FE529847B35D892F0D16CE12CE8A14DDAF28CF8588630763BCADD4AD0D580237:b174a9c86f86b538b5c1aa17730449bd
+  - path: Assets/DecoHall/Workbench/BreakerTable/BreakerTable_side.png
+    hash: CC2E4956CAA314FAAE5E742525E33019FC91FA7504C8376BCD3518E8F545EFF8:5bc3ed493b24ab855e6d065aa5feb492
+  - path: Assets/DecoHall/Workbench/BreakerTable/BreakerTable_side2.png
+    hash: F78AD8659B01153C932A04814D851EE19BAE36D3C49FFF6CF7BEA144CAE2DAE1:c484de3caa2d9556f8624a5fdcfab135
+  - path: Assets/DecoHall/Workbench/BreakerTable/BreakerTable_small.png
+    hash: 6AE50F872ADAB92FBFFE51859491FD8A0835C91D50BA61601B898926DAC92E57:2b67a971e15455aeaa741b7fa3ff0913
+  - path: Assets/DecoHall/Workbench/BreakerTable/BreakerTable_up.png
+    hash: AAE449D4FFD8BAC427C4E928E8656CB82E4CD462179FF1DF708DA6066C7F44B8:4d9f4602883faf291ed5afc69c873e42
+  - path: Assets/DecoHall/Workbench/BreakerTable/BreakerTableGraphics.prefab
+    hash: 500D85BD88D1B5304FEBB8CCDEED716A65717C6E03A4DF3659F73AAB4E81F5FE:8da48f7a345a7b686ad1df02d9d66edf
+  - path: Assets/DecoHall/Workbench/BreakerTable/BreakerTableLogic.prefab
+    hash: DE1EEAD929794A93F9E345AF5410BB4F004BFF095F5628F921D7AEBC10BFB64A:9650a0e2724e06b47a9a312b01c427cc
+  - path: Assets/DecoHall/Workbench/DecorTable/DecorTable_down.png
+    hash: 5E4FC22EC3053549D4D4C45B06452C55A61D47BA6970EB5CC8FCE342E5AA4D2B:ecc1eebb270cd0cad77bca081fe9d007
+  - path: Assets/DecoHall/Workbench/DecorTable/DecorTable_side.png
+    hash: 6D2E730CD0960879AE60FD9C61FFB63CF152A611A7609DF2C07EAF6E50FABED2:ef4440743b40195caa8d79cb21a438fd
+  - path: Assets/DecoHall/Workbench/DecorTable/DecorTable_side2.png
+    hash: 2D5477B98EF5E0D04E1B8B1DE4627706A884001918EB0EE16741BA2286AEDF95:8493aaf66dad35f6e535b7eea7a3390c
+  - path: Assets/DecoHall/Workbench/DecorTable/DecorTable_small.png
+    hash: 9B4557732837FBF460552BAFAF41219AB0A800B1CCD5CFCC7548E60612269F7C:6ebcddb5b1b825e59c0960ef438bacb0
+  - path: Assets/DecoHall/Workbench/DecorTable/DecorTable_up.png
+    hash: 1CD827FAA44D394E1557BAA4E56640CE07FA7F1D045F86B9380B34C6B081359B:b6376fa2368c06d63e29527ecc73b3c6
+  - path: Assets/DecoHall/Workbench/DecorTable/DecorTableGraphics.prefab
+    hash: AD18673ECCBB76D855E432510DC153CA8735167406CCEDA0C0A5E0686ADF5D18:e3c4cecc3f8c57d2c71a39efad1c5c5d
+  - path: Assets/DecoHall/Workbench/DecorTable/DecorTableLogic.prefab
+    hash: F65F053F713E8DE3C5D421983960B85B17F35260F4C91C1490CE989A873E6A56:b82f5dcf4a13a4f70bf7c7e03ea911ef
+  - path: Assets/DecoHall/Workbench/DesertTable/DesertTable_down.png
+    hash: 91F5F5C9D736E58461AD090CA5D0ECD26E43EFC0288C8482154D577F8098F2FF:a519eda4d5cdc071cb3c92e7a49afbc6
+  - path: Assets/DecoHall/Workbench/DesertTable/DesertTable_side.png
+    hash: 5DE39B9240E69BBFCBAC9FD73E71860778746BA69C2410F97C41D489927CCD29:15c1d4e71562e89cca0ccba97a94d2ab
+  - path: Assets/DecoHall/Workbench/DesertTable/DesertTable_side2.png
+    hash: D66FAF012FA734A342FB9C626BE01D5703907CA8C8ADB559C820F4B7A153081C:bb0eb1dc7190efd2088dfc7949cce4af
+  - path: Assets/DecoHall/Workbench/DesertTable/DesertTable_small.png
+    hash: 39242B48E4CE003F53D3BEA80B5F0BD3F998D3DCEB2024AD8065687FC1E50F6C:89f2b37b3a1a76f0f4918aa0cc50fda8
+  - path: Assets/DecoHall/Workbench/DesertTable/DesertTable_up.png
+    hash: D17810E58D4AFE99C7075C630850E033DDEB4BC2A738A4DB2B3817240CD1F80E:78705deb60efaa300832e81b6792af61
+  - path: Assets/DecoHall/Workbench/DesertTable/DesertTableGraphics.prefab
+    hash: FD25D4CC61FD6030C8BF291BD88FFD7B003BA8444E0F6F5C6E6B2AF76559E60C:18733c278192b4a3e2c7c7dc2e9971a5
+  - path: Assets/DecoHall/Workbench/DesertTable/DesertTableLogic.prefab
+    hash: 8D175404B34650D315BC6085097B9D98CD7C5095DA6F82CD1348E0BABDF7A9B1:feb5f0883609c1a274406ec07d6b292a
+  - path: Assets/DecoHall/Workbench/DirtTable/DirtTable_down.png
+    hash: 5F6CC3FFA9FD6A07ECEEC8E0E80D9FB10115A8C7F4DD01A790D24BA6977D2DD9:346fea3fd98c1c48794eac981222a8d6
+  - path: Assets/DecoHall/Workbench/DirtTable/DirtTable_side.png
+    hash: 017B418866E002972364583BC38862DCE85A1208B79EA48CD81BAB101CF99223:a013fab3355b70faa6c8208eacaf41e9
+  - path: Assets/DecoHall/Workbench/DirtTable/DirtTable_side2.png
+    hash: 37F8E2B1BD2D46A8E7AB7E1E603C63C51249D3079A5509F0557D6A287FA094BE:24068d0a97f504149109d234bf3dd9a0
+  - path: Assets/DecoHall/Workbench/DirtTable/DirtTable_small.png
+    hash: 89F436001738D7ED5541C44578DC5F578303EB6B7A4B1383EF4FDA91D0256B56:39a0d1f440c00901c6812dc29e314317
+  - path: Assets/DecoHall/Workbench/DirtTable/DirtTable_up.png
+    hash: 7F026EC01C0625575C54D0D0E09D8F97E9B199CDAE728F6886E4D167E71D939A:0ba03aaca99509058b07782a82613234
+  - path: Assets/DecoHall/Workbench/DirtTable/DirtTableGraphics.prefab
+    hash: 8CF8FECD203B1959453869293828520E476E766E208C58477BF76C24CE645D3D:fdff6fc09a14be68c5213a81aee15f07
+  - path: Assets/DecoHall/Workbench/DirtTable/DirtTableLogic.prefab
+    hash: 4375597F6342392FBEBDDC2998F818CBF5E85083BFC2F7C0CAC6ABDB1A141A8F:bb2e4b65658f4cd2a8f30ffc829e9f93
+  - path: Assets/DecoHall/Workbench/ForlornTable/ForlornTable_down.png
+    hash: 3E7F9BA6E85F53560AE3A0B16B4F686098A05840BFD87551176F4EA92784B647:0952f3aa154aa39752a8d7bfdacc93b8
+  - path: Assets/DecoHall/Workbench/ForlornTable/ForlornTable_side.png
+    hash: A5C027FB20DFBF86A2B075003BA8695D21E54E77E9D14B776A5316885CF20651:a31ee05d307c409a392a357814699608
+  - path: Assets/DecoHall/Workbench/ForlornTable/ForlornTable_side2.png
+    hash: 2944FF66772741A5331584ADF7465F048174DA7CEDE07726A1E69FC8E53BAB2A:fe8a3695401a5a99114b9ea4fee98b5c
+  - path: Assets/DecoHall/Workbench/ForlornTable/ForlornTable_small.png
+    hash: 6AF86F0026E1E896C0F22626C19D660780681E10B242BDDA24B4CD38631FACFA:cbe1ea9a19d24e9900f7cf69390520c0
+  - path: Assets/DecoHall/Workbench/ForlornTable/ForlornTable_up.png
+    hash: 94C36AAFD68CA8E0446292D6075F94E792B7EE4C7FE1353DA9081D793660C6E4:308521c4ae4099b937cff1ed450fa9b3
+  - path: Assets/DecoHall/Workbench/ForlornTable/ForlornTableGraphics.prefab
+    hash: F07D48D5A06CD3D7DFFB4A5B57021CDC22A8C7449C0B6BC02534BE5D817539F8:8d1c48586d7bec27f0f726f12c97a822
+  - path: Assets/DecoHall/Workbench/ForlornTable/ForlornTableLogic.prefab
+    hash: 06C9B6E82B42D03679F3BE4536CA48D55659E9DD43EE6A0BBDDF8EA05EC45526:dbf556df2eee9a0333d842365e7744a9
+  - path: Assets/DecoHall/Workbench/MoldTable/MoldTable_down.png
+    hash: 0EFF5C948AAF345A9D0EF2D9BBC9BDE79B392CEE970B5922C84AE420763588BE:dfcdc0fb6af0d7330afec947a2afff4d
+  - path: Assets/DecoHall/Workbench/MoldTable/MoldTable_side.png
+    hash: 8B52303AEFAACE5DA338700356406A66F7D27D833FF6430EA0FD1FE1AA7D8520:eef9ef3803aeb570c41f2529529e1bcf
+  - path: Assets/DecoHall/Workbench/MoldTable/MoldTable_side2.png
+    hash: 13E3956984545FE7322A73E94D70526916D6B5F9D8BEAC1F77989E077FAC1732:08ed3f6a57a02c9f2dbdc37795f46d63
+  - path: Assets/DecoHall/Workbench/MoldTable/MoldTable_small.png
+    hash: BF9F6F8CB3F8AC54E8BFD7A7A4F81C592CCF2AB299A83857F1EA2AC78B82D2ED:f6b67783974c96befd75c69ba56972f1
+  - path: Assets/DecoHall/Workbench/MoldTable/MoldTable_up.png
+    hash: CCBA00B6C41BA2FBD7E4CB9FB8FBEB2210C01341919FFE0511405C7951534ACB:1fc4c141ce6c7a6ce9f906eb7bfdafa6
+  - path: Assets/DecoHall/Workbench/MoldTable/MoldTableGraphics.prefab
+    hash: FE8BE180109191E52C9CAD6635F915317A8D3B167945F14C5A5848B2EE2D267C:72118010fa59456bcbba7bdb3fe696a3
+  - path: Assets/DecoHall/Workbench/MoldTable/MoldTableLogic.prefab
+    hash: 67926C378DA9BE2FAE9737BBE2D24595D0F533A491024B987D5E918947AE1288:4426f440ec516e992a83956187d5a522
+  - path: Assets/DecoHall/Workbench/MoltenTable/MoltenTable_down.png
+    hash: 5A2730E49FF895D159625422AF46082C955A2719A1156BA6BADE5A53CF1DE52F:ca466be8de3c4a81f38b464da9d2139b
+  - path: Assets/DecoHall/Workbench/MoltenTable/MoltenTable_side.png
+    hash: 57F08B0DAAFDA3E82E1D0D492249D86B312908AE8178ADFCCD39866A9547E7F8:1673b149d05be3a8d6f46d8415bebdc1
+  - path: Assets/DecoHall/Workbench/MoltenTable/MoltenTable_side2.png
+    hash: 16B99AD9FE69278135E69D01A87214CCD91134B5A2C32B5C863095538AFCBDDD:7e7e8c497bf1a6ff158a3e7347d11c4f
+  - path: Assets/DecoHall/Workbench/MoltenTable/MoltenTable_small.png
+    hash: 3F0D05DB7F37E59F8E6D2D9025F6980968A46989513F476951B4602B3FB26136:f8e3b8c57af6ad8a3c1f6214918b5bee
+  - path: Assets/DecoHall/Workbench/MoltenTable/MoltenTable_up.png
+    hash: 416C6DED20099431320EB41A788CA52EDA616911D9D43C2B0EA76CB76568EB8D:fd7dede21a045b33538196da67dab7f2
+  - path: Assets/DecoHall/Workbench/MoltenTable/MoltenTableGraphics.prefab
+    hash: 68F750057C7E1CB5653F68F3D392DC9F38025B2FFBA66C59538C9A5D0E6B1DDF:67db6021e91da0c9acbd72f6add5173c
+  - path: Assets/DecoHall/Workbench/MoltenTable/MoltenTableLogic.prefab
+    hash: A40A32C6D921FA88F967458AA4F9FE68594E40B8D2B870C15B1E21D3763F6A85:6e4b7664094ecd403e4d0b650926da82
+  - path: Assets/DecoHall/Workbench/OasisTable/OasisTable_down.png
+    hash: 018FE6589E2A9DAFE64C141FAA555DF032D1B3A69E13AD124C1391AF0B635DEA:4f80a04ed886185877b5da67ba08db77
+  - path: Assets/DecoHall/Workbench/OasisTable/OasisTable_side.png
+    hash: 4C99FD3A9DC1EAB602AA0C2F2B8F55C3B2A7AC089ED9849B0C13A8CAA1F2437A:85de77099d9b177bfe8f2e5a32e20c34
+  - path: Assets/DecoHall/Workbench/OasisTable/OasisTable_side2.png
+    hash: 774C020EF8B2C98919D78173C69BB3EF7F7F6AAF378BC5FF48A607E697D80892:791622c73db0733ecb7775e50f280338
+  - path: Assets/DecoHall/Workbench/OasisTable/OasisTable_small.png
+    hash: D05A9717D72BC0B60265C1397D3F182CB832F49A040FD18A936AAEEC42D2F461:f69feae1d1b96374dc1681fd84489135
+  - path: Assets/DecoHall/Workbench/OasisTable/OasisTable_up.png
+    hash: B328C85FFDB83BE1A85846787D37C025EC75A01C7E31D8E3533D07C33B086321:9501fc09e2f4a222662db7142865427c
+  - path: Assets/DecoHall/Workbench/OasisTable/OasisTableGraphics.prefab
+    hash: AE0674C53D6D14784F28CFDCAD05990861C0CA8DE93DB8628A4854A9471D6E38:6442dc2f17739b89cd61bcde5359cf44
+  - path: Assets/DecoHall/Workbench/OasisTable/OasisTableLogic.prefab
+    hash: CCE6D5DB0AB1F70E91F24705FE1D293ABB9C5F4867938BEBE823F5EE917CD69A:66a6a6d119887cb66152db5cd8eea0d3
+  - path: Assets/DecoHall/Workbench/SeaTable/SeaTable_down.png
+    hash: 8E7FAFB08EB3AE44E29BE90DF841E7BC16F03DFD1B0678372A1136B531E1973F:0cc3f1ce8dcb7e1015f5b40f6f77a645
+  - path: Assets/DecoHall/Workbench/SeaTable/SeaTable_side.png
+    hash: 941683D0DD474064795DFF409D374F31CCD413DF150FB37B42E45C50E4DCD849:97172bb540d08cc49c0a9a0442942594
+  - path: Assets/DecoHall/Workbench/SeaTable/SeaTable_side2.png
+    hash: 37C79A6D8BD035C5F07A2F605EAB723531994C976109333B8B6A5FA55BC21BF3:83c2fdb1863d72af88e6daf31886ad24
+  - path: Assets/DecoHall/Workbench/SeaTable/SeaTable_small.png
+    hash: BEC3F305E751D3DA45E7C8EB84D20EB6B8C7E1063CD406A5622057F5958ADCD0:0e71d11d377b10478d4f1804e1c8ad20
+  - path: Assets/DecoHall/Workbench/SeaTable/SeaTable_up.png
+    hash: F5DE84779652C6BF20B4FADC0D127DFE42308819485024E3CC426971B51C3AEE:40e53bef56eb6e5baaf94fea3f282d41
+  - path: Assets/DecoHall/Workbench/SeaTable/SeaTableGraphics.prefab
+    hash: 2CA0DFC110D4A22855AFDF5B0403D7F621B6DE6569B2845EF8D844ABC52880B7:b58d410d7a4eef3621d5d409a4bd97b3
+  - path: Assets/DecoHall/Workbench/SeaTable/SeaTableLogic.prefab
+    hash: FF6A1A7E55814ABD5A464500C1BEB4B8FC1692A714B9F1124A40D8894EB1E3BC:5d862ee933baa1a15c38f2c329aa3916
+  - path: Assets/DecoHall/Workbench/ShimmeringTable/ShimmeringTable_down.png
+    hash: 08D31371CEA0ABAECA44A37A0DA3581D187CD5A19C3B98B787698C9189BC1CD6:452b187c165e1d58798002d9cd11c17c
+  - path: Assets/DecoHall/Workbench/ShimmeringTable/ShimmeringTable_up.png
+    hash: AE097FF1DB7FE03F11585742A901B86FF1E650DC2281177E0C97827E886E4983:f0fe8e9ba9d15890c78d8741a5bf1fb1
+  - path: Assets/DecoHall/Workbench/ShimmeringTable/ShimmeringTableGraphics.prefab
+    hash: 2053F110F603783BBA84B905E5279536C302C21C95398E71F0D078BB49BE65FF:d1c16013a17acff555fb0eb682f878e5
+  - path: Assets/DecoHall/Workbench/ShimmeringTable/ShimmeringTableLogic.prefab
+    hash: 13314F7727B423FD8878A5C9E68519829B8A4AAD8F82767581A3B301CF59005D:df8ba589c28d87e6e731701e9ba38f4c
+  - path: Assets/DecoHall/Workbench/ShimmeringTable/ShrimmeringTable_side.png
+    hash: D89A85D66EA6859102F94C0CE3C713790CB56FFC488A45A83BED058B62150997:ddfdf3b82b44cc12d912e6558345a376
+  - path: Assets/DecoHall/Workbench/ShimmeringTable/ShrimmeringTable_side2.png
+    hash: 55093E3B4A8540FED9828E1C64183348A7607E5AF85A1E74F0A4B3A4BFD88B82:e2b5acb9e34363c41a8123104448cac8
+  - path: Assets/DecoHall/Workbench/ShimmeringTable/ShrimmeringTable_small.png
+    hash: C85FBE356E927799F0473A38437C04BDD6BF1ED576204F63C5D1AD596BC6FEFE:ed09fb016efd0d13ed060fba286bdc20
+  - path: Assets/DecoHall/Workbench/StoneTable/StoneTable_down.png
+    hash: 677FCAF1B15C4B72B27BC2CE3B6C78D158FFBEFB64C858B1BB5B123846419D33:2419f1412729247abb78794831b0ac89
+  - path: Assets/DecoHall/Workbench/StoneTable/StoneTable_side.png
+    hash: 30DC5A024D90F0BE1BABF7563CC0E68F8AC06E9FAE1628EE9F7B461FA4E5B172:2f211a8ef2c8f938d9cd9cec9d083567
+  - path: Assets/DecoHall/Workbench/StoneTable/StoneTable_side2.png
+    hash: A90C8E711D70B90900D299B06FC66AF71325076E942D7B1F7E2B81B5EECEE2F2:ff43bf73b04074dcf85c2beedfba6919
+  - path: Assets/DecoHall/Workbench/StoneTable/StoneTable_small.png
+    hash: ECAA39AB82D945E9E4DE15B94DD0BD4A40D7974BC30D50528DC7819A433AC008:96fa69f67a6d1cd61df0adba5692794d
+  - path: Assets/DecoHall/Workbench/StoneTable/StoneTable_up.png
+    hash: F62B766333851C711159112AA178B775FCB6F8F1587229CC05A44F3E70B44C09:0af17930d80a4aa63075fdfc43ee3e30
+  - path: Assets/DecoHall/Workbench/StoneTable/StoneTableGraphics.prefab
+    hash: B1286D9D078DA5E8B6B6A6FEECCCA0799ABBA72492816F06B67E919794392EB8:4c8e7165fe03d66c65f07f0ed97666a2
+  - path: Assets/DecoHall/Workbench/StoneTable/StoneTableLogic.prefab
+    hash: E2D8085FFD2F0457E98D60A47E607D6F7CC700348546654F2C55813270373A11:48f18798158d1de27bb4403460d4b389
+  lastBuildLinux: 1

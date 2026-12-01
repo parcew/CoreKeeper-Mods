@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: BuffRemover
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: e7a1927212374a0fb24dc79674600362
+    name: BuffRemover
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Systems/RemoveConditionServerSystem.cs
+      guid: 7c49adf084e4abe4094f5c288e6c83d2
+    - path: Scripts/Patches/InteractionBlockPatch.cs
+      guid: 6759cff7262d2a74da0f716088670184
+    - path: Scripts/Patches/ConditionUIRightClickPatch.cs
+      guid: 89762b96d57edea4db29686cc5d98753
+    - path: Scripts/Extensions/ReflectionExtensions.cs
+      guid: 4cfb15609f958c040976dc7ace8ce596
+    - path: Scripts/Components/RemoveConditionRpc.cs
+      guid: 5965001ded828ab439f7a20896e6feb0
+    - path: Scripts/BuffRemoverMod.cs
+      guid: 05cf5f1c47fa9ae409fa1de23463d0fc
+    - path: Scripts/Generated/RemoveConditionServerSystem__System_15709757230.g.cs
+      guid: 
+    - path: Scripts/Generated/BuffRemover.Components_RemoveConditionRpcCommandSerializer.cs
+      guid: 
+    - path: Bundles/BuffRemover_Linux.assetbundle
+      guid: 
+    - path: Bundles/BuffRemover_Linux.assetbundle.manifest
+      guid: 
+    - path: Bundles/BuffRemover_Windows.assetbundle
+      guid: 
+    - path: Bundles/BuffRemover_Windows.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\BuffRemover
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/BuffRemover/Data/BuffRemover.asset
+    hash: B570044FCAD0A331AFC9B77A29C52511697D76D4A496CB951518B3E66CD65EF9
+  lastBuildLinux: 1

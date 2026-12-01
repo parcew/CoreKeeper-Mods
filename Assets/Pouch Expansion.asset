@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: Pouch Expansion
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 4b38494502524a3c9cb2cd266acad830
+    name: Pouch Expansion
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Utilities/ReflectionExtensions.cs
+      guid: 07ad270289d718b49bf0900d4ea9a54b
+    - path: Scripts/Utilities/PouchHandlerManager.cs
+      guid: 06234876a93a2664fa38405f0d6a8fb7
+    - path: Scripts/Utilities/PouchesWindowExpansion.cs
+      guid: 19826bef7cf97654393f2bf397190092
+    - path: Scripts/Utilities/NavHelper.cs
+      guid: 7564bb64161ec5f49bac56afcf47e491
+    - path: Scripts/UI/PouchSlotsExpanded.cs
+      guid: 4985dc41cad2cb34cbe0609fbeb17738
+    - path: Scripts/UI/PouchRowUIContainer.cs
+      guid: 16f1311124ba12f44b8ed0beb004f789
+    - path: Scripts/UI/PouchContentSlotUI.cs
+      guid: 62b1f4dfdae64d245b4345619b869f6d
+    - path: Scripts/Systems/ServerPouchInitializerSystem.cs
+      guid: 3ecff632ac06813419e6def2d1189a5e
+    - path: Scripts/PouchExpansionMod.cs
+      guid: 4dd2c8df2009c7d43a05f40f6b899307
+    - path: Scripts/Patches/PouchSlotRefreshPatch.cs
+      guid: da31b3d3aa8eb9644b4e72e958093920
+    - path: Scripts/Patches/PouchRedirects.cs
+      guid: d5529c4b65759f441b93fdf09a9976a1
+    - path: Scripts/Patches/PouchExpansionPatches.cs
+      guid: ebf039fb05430c4459646a29d9c78d3d
+    - path: Scripts/Patches/EssentialPatches.cs
+      guid: a2d378a7b34644a4891675137717e230
+    - path: Scripts/Components/PouchSlotIndex.cs
+      guid: 7ac20e40ff77f2046b46db1c7512e5fe
+    - path: Scripts/Components/PouchExpansionSlotsData.cs
+      guid: 16bd9d866895ff846a9d293b26a6f0b1
+    - path: Scripts/Components/PouchExpansionCD_Legacy.cs
+      guid: 0610edcda543ae942bafc82fd9683061
+    - path: Scripts/Authoring/PlayerPrefabModifier.cs
+      guid: c23b1e430893ce14581d2cc2b4e7a434
+    - path: Bundles/Pouch Expansion_Windows.assetbundle
+      guid: 
+    - path: Bundles/Pouch Expansion_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/Pouch Expansion_Linux.assetbundle
+      guid: 
+    - path: Bundles/Pouch Expansion_Linux.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\Pouch Expansion
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/Pouch Expansion/Art/32x32white.png
+    hash: 13CCA52803B3882BFCBA7AA9180CFBBA72BFD5D2F46D09707179EDA17FBEEE48:68c56a4f6d502ab3a3cf17b3c249974c
+  - path: Assets/Pouch Expansion/Art/crafting_ui_hand.png
+    hash: CAB2C21112F90DEDFF8A89E5D296C7BA08EB312C9994A49716D93178EB3546FC:7a909cfcca7eaaab16e3a27e3a435498
+  - path: Assets/Pouch Expansion/Art/equipment_slot_silhouettes.png
+    hash: 3A8B5AC6F1D313455E188EE4602DA7EDE6A4F3ABD32FFC268E778F1D11D31370:b6e263563d7b346cf323b3f449d055ac
+  - path: Assets/Pouch Expansion/Art/ItemSlot.controller
+    hash: 3642643B1BB4E8ECF8054BA30BABCCCD0ED02399F2A95535EBB6F1FEAD80B7C5:574bdcab656e9da9bbe64bd8af71b30b
+  - path: Assets/Pouch Expansion/Art/sactx-0-256x128-Uncompressed-ui-ed19f136.png
+    hash: 6BEC77A1B89254491BAFA0330EC90A7C55BB4230A333F7C3E65ADDBA319C5AC2:955de67ddde3456324194f187b69455b
+  - path: Assets/Pouch Expansion/Art/sactx-0-256x256-Uncompressed-items-8a2aca96.png
+    hash: 06A6AEFD7E78170FFE5C3028544FA5574B8544969FBF46F98FE8C5AF54CA30BC:7ebef8531cbbaaf3b6a0fe113df7c4ff
+  - path: Assets/Pouch Expansion/Art/SlotTypeHighlightEffect.controller
+    hash: 2193D7307D0F6A946BD4CC5011DDEF62FAD09545212C3106712C17173BAA68BA:a1f2e2a24fea0babbb0cb4517d565334
+  - path: Assets/Pouch Expansion/Art/tab_ui.png
+    hash: 2D99CA2F03B94D387B03BAFA05864E3EE5E8BBE68962843CFF27AFB7A2BCA3C3:ea4f377adc01f1eafe83f19921b9956b
+  - path: Assets/Pouch Expansion/Art/upgrade_forge_ui.png
+    hash: 05AE30EFD81E22C1720F5E28D98BD58F54BB0A2664D9472B0CD00F95EA0F3A0B:9d084cafa8316fea5d1094e02c7f005a
+  - path: Assets/Pouch Expansion/Art/white_pixel.png
+    hash: BACA551D6AE5DA80726A2C7B68E82E245E02AE9DA616A35A20479FCF01B05E1D:f878f9a341460ae429709f71b9ab9e93
+  - path: Assets/Pouch Expansion/Data/Pouch Expansion.asset
+    hash: 3D95A69DBBA78E6EB6E9F9DD9E4B565DC2F982B4B329FDB65C703C26E5671EDA:cb668cb321ea28581755338255eee094
+  - path: Assets/Pouch Expansion/description.txt
+    hash: 2F834D193F416F97F53FD7A3F407C7555BF440C6D434566A2E075B1DD909E105:8afcbe28c30f6400de05b5d76d771c7e
+  - path: Assets/Pouch Expansion/UI/PouchExpansionUI.prefab
+    hash: 4C14162BE099E6D6265FF49234BBA928A93D898330BD0727CBA2D9B77D45E3CA:6eb5d2cd9a7ac6c0e60093e218425492
+  lastBuildLinux: 1

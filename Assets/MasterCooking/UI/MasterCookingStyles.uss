@@ -1,0 +1,1200 @@
+* {
+    -unity-font-definition: url("project://database/Assets/MasterCooking/Art/pixelify.ttf?fileID=12800000&guid=d6ea46f4d953d964e89a17dfedcf29f7&type=3#pixelify");
+}
+
+.MainContainer {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.82);
+}
+
+.TopContainer {
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-end;
+    width: 650px;
+    height: 64px;
+    margin: 0 0 -4px 250px;
+    flex-shrink: 0;
+}
+
+.BookBody {
+    flex-direction: row;
+    width: 900px;
+    height: 570px;
+    flex-shrink: 0;
+}
+
+.LeftContainer {
+    width: 250px;
+    height: 100%;
+    background-image: url("project://database/Packages/dev.pugstorm.corekeeper.assets/Sprite/cookbook_ui_1.asset?fileID=21300000&guid=2ee370eeb0474e743a167160f73428c3&type=2#cookbook_ui_1");
+    flex-shrink: 0;
+    -unity-background-scale-mode: stretch-to-fill;
+    -unity-slice-scale: 0.3px;
+}
+
+.SubCategoryStaticContainer {
+    height: 100%;
+    width: 100%;
+    flex-direction: column;
+    justify-content: flex-start;
+    font-size: 14px;
+    overflow: hidden;
+}
+
+.SubCategoryScroll {
+    flex-grow: 1;
+    min-height: 0;
+    height: 100%;
+    width: 100%;
+    margin: 6px 0;
+}
+
+.SubCategoryScroll > .unity-scroll-view__content-viewport {
+    overflow: hidden;
+}
+
+.SubCategoryScroll .unity-scroll-view__content-container {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 8px 4px 8px 8px;
+}
+
+.SubCategoryScroll > .unity-scroll-view__vertical-scrollbar {
+    width: 8px;
+    background-color: rgba(20, 12, 6, 0.4);
+    border-width: 0;
+    margin-left: 2px;
+}
+
+.SubCategoryScroll .unity-scroller {
+    width: 8px;
+    background-color: transparent;
+    border-width: 0;
+    margin: 4px 0;
+}
+
+.SubCategoryScroll .unity-scroller .unity-base-slider__container {
+    flex-grow: 1;
+    width: 100%;
+    background-color: transparent;
+    border-width: 0;
+}
+
+.SubCategoryScroll .unity-scroller .unity-base-slider__tracker {
+    background-color: transparent;
+    border-width: 0;
+}
+
+.SubCategoryScroll .unity-scroller .unity-base-slider__dragger {
+    background-color: rgb(215, 175, 105);
+    border-width: 0;
+    border-radius: 4px;
+}
+
+.SubCategoryScroll .unity-scroller .unity-base-slider__dragger:hover {
+    background-color: rgb(235, 200, 130);
+}
+
+.SubCategoryScroll .unity-scroller .unity-repeat-button {
+    display: none;
+}
+
+.SubCategoryButton {
+    flex-direction: row;
+    align-items: flex-start;
+    min-height: 30px;
+    height: auto;
+    margin-bottom: 4px;
+    padding: 3px 8px 3px 5px;
+    background-color: rgba(20, 12, 6, 0.5);
+    border-width: 1px;
+    border-color: rgba(60, 40, 25, 0.4);
+    border-radius: 0;
+    flex-shrink: 0;
+    -unity-text-align: upper-left;
+    font-size: 14px;
+}
+
+.SubCategoryButton:hover {
+    border-color: rgb(168, 119, 84);
+    background-image: url("project://database/Assets/MasterCooking/Art/creative_ui.png?fileID=1103588893&guid=4bb0d1d43a2ecd24e8181ca654928480&type=3#creative_ui_2");
+    -unity-slice-scale: 0.7px;
+}
+
+.SubCategoryButton.SubCategoryActive {
+    background-color: rgba(30, 17, 8, 0.9);
+    border-color: rgb(215, 175, 105);
+    border-width: 1px;
+}
+
+.SubCategoryIcon {
+    width: 26px;
+    height: 26px;
+    margin-right: 6px;
+    flex-shrink: 0;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.SubCategoryName {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    font-size: 14px;
+    color: rgb(210, 185, 150);
+    -unity-text-align: upper-left;
+    white-space: normal;
+    visibility: visible;
+    display: flex;
+}
+
+.SubCategoryButton:hover .SubCategoryName {
+    color: rgb(255, 245, 220);
+    -unity-font-style: bold;
+}
+
+.SubCategoryButton.SubCategoryActive .SubCategoryName {
+    color: rgb(255, 220, 120);
+    -unity-font-style: bold;
+    text-shadow: 1px 1px 0 rgb(0, 0, 0);
+}
+
+.RightContainer {
+    width: 650px;
+    height: 100%;
+    background-image: url("project://database/Packages/dev.pugstorm.corekeeper.assets/Sprite/cookbook_ui_0.asset?fileID=21300000&guid=bd6a6223f6357914ca2f5a914b62c1bd&type=2#cookbook_ui_0");
+    flex-shrink: 0;
+    flex-direction: column;
+    padding: 18px 28px 28px;
+    -unity-background-scale-mode: stretch-to-fill;
+    overflow: hidden;
+    -unity-slice-scale: 0.3px;
+}
+
+.GridTitleHeader {
+    font-size: 16px;
+    color: rgb(60, 35, 20);
+    -unity-font-style: bold;
+    margin: 0 0 8px 2px;
+    letter-spacing: 2px;
+    padding-bottom: 4px;
+}
+
+.IngredientsStaticRow {
+    flex-direction: row;
+    height: 54px;
+    background-color: transparent;
+    flex-shrink: 0;
+    align-items: center;
+    margin: 3px 0 12px 20px;
+    width: 100%;
+}
+
+.IngredientsStaticRow .IngredientSlot {
+    width: 54px;
+    height: 54px;
+    border-width: 0;
+    border-radius: 0;
+    align-items: center;
+    justify-content: center;
+    background-image: url("project://database/Assets/MasterCooking/Art/ui_classic.png?fileID=-1077625897&guid=29505f6265ca17c439c0108555d66242&type=3#ui_slot_background");
+    -unity-background-scale-mode: stretch-to-fill;
+    overflow: hidden;
+    -unity-slice-scale: 0.3px;
+}
+
+.IngredientsStaticRow .IngredientSlot .SlotIcon {
+    width: 32px;
+    height: 32px;
+}
+
+.GridTitleRow {
+    flex-shrink: 0;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+    width: 100%;
+    margin-bottom: 8px;
+    border-bottom-width: 2px;
+    border-bottom-color: rgba(160, 120, 80, 0.6);
+}
+
+.GridTitleRow.NoBottomBorder {
+    border-bottom-width: 0;
+}
+
+.GridTitleRow .GridTitleHeader {
+    margin-bottom: 0;
+}
+
+.RecipeCountLabel {
+    font-size: 12px;
+    color: rgb(60, 35, 20);
+    letter-spacing: 1px;
+}
+
+.RecipesGrid {
+    flex-grow: 1;
+    flex-shrink: 0;
+    height: 370px;
+    background-color: transparent;
+    border-width: 0;
+    margin: 0 0 0 2px;
+    width: 100%;
+    align-items: flex-start;
+    justify-content: flex-start;
+    align-self: auto;
+    align-content: flex-start;
+    flex-direction: row;
+}
+
+.vertical-grid-scroll .unity-scroll-view__content-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: flex-start;
+    align-content: flex-start;
+    width: 100%;
+    padding: 4px 0px 8px 20px;
+}
+
+.RecipeSlot {
+    width: 54px;
+    height: 54px;
+    border-width: 0;
+    border-radius: 0;
+    align-items: center;
+    justify-content: center;
+    background-image: url("project://database/Assets/MasterCooking/Art/ui_classic.png?fileID=-1077625897&guid=29505f6265ca17c439c0108555d66242&type=3#ui_slot_background");
+    -unity-background-scale-mode: stretch-to-fill;
+    overflow: hidden;
+    -unity-slice-scale: 0.3px;
+}
+
+.SlotHighlight {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+.RecipeSlot:hover .SlotHighlight {
+    background-image: url("project://database/Assets/MasterCooking/Art/ui_classic.png?fileID=671984917&guid=29505f6265ca17c439c0108555d66242&type=3#ui_slot_selected_border");
+    -unity-slice-scale: 0.5px;
+}
+
+.IngredientsStaticRow .IngredientSlot:hover .SlotHighlight {
+    background-image: url("project://database/Assets/MasterCooking/Art/ui_classic.png?fileID=671984917&guid=29505f6265ca17c439c0108555d66242&type=3#ui_slot_selected_border");
+    -unity-slice-scale: 0.5px;
+}
+
+.SlotIcon {
+    position: absolute;
+    width: 34px;
+    height: 34px;
+    left: 50%;
+    top: 50%;
+    margin: -17px 0 0 -17px;
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=-1902701562&guid=94729d2d5ecb425408231d363ded6389&type=3#mastercooking_health_tab");
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.TopCategoryTab {
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    height: 64px;
+    width: 64px;
+    padding: 0;
+    margin: 0 6px -4px 0;
+    background-color: transparent;
+    border-width: 0;
+    background-image: url("project://database/Assets/MasterCooking/Art/ui_classic.png?fileID=847757023&guid=29505f6265ca17c439c0108555d66242&type=3#ui_tab");
+    -unity-background-scale-mode: stretch-to-fill;
+    -unity-background-image-tint-color: rgb(140, 140, 140);
+    overflow: hidden;
+    -unity-slice-scale: 0.3px;
+}
+
+.TopCategoryTab:hover {
+    -unity-background-image-tint-color: rgb(200, 200, 200);
+    -unity-slice-scale: 0.3px;
+}
+
+.TopCategoryTab.TabActive {
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+}
+
+.TabIconShadow {
+    position: absolute;
+    width: 44px;
+    height: 44px;
+    left: 50%;
+    top: 50%;
+    margin: -22px 0 0 -22px;
+    -unity-background-scale-mode: stretch-to-fill;
+    -unity-background-image-tint-color: rgba(0, 0, 0, 0.35);
+}
+
+.TabIcon {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    left: 50%;
+    top: 50%;
+    margin: -20px 0 0 -20px;
+    -unity-background-scale-mode: stretch-to-fill;
+    -unity-background-image-tint-color: rgb(130, 130, 130);
+}
+
+.TopCategoryTab:hover .TabIcon {
+    -unity-background-image-tint-color: rgb(210, 210, 210);
+}
+
+.TopCategoryTab.TabActive .TabIcon {
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+}
+
+.TabHealth .TabIcon {
+    width: 40px;
+    height: 40px;
+    margin: -22px 0 0 -20px;
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=-1902701562&guid=94729d2d5ecb425408231d363ded6389&type=3#mastercooking_health_tab");
+}
+
+.TabHealth .TabIconShadow {
+    width: 42px;
+    height: 42px;
+    margin: -22px 0 0 -20px;
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=-1902701562&guid=94729d2d5ecb425408231d363ded6389&type=3#mastercooking_health_tab");
+}
+
+.TabMagic .TabIcon {
+    width: 40px;
+    height: 40px;
+    margin: -22px 0 0 -20px;
+    background-image: url("project://database/Packages/dev.pugstorm.corekeeper.assets/Sprite/buff_debuff_icons_mana_regen.asset?fileID=21300000&guid=b35f035cbcfa0374185fdafa9c8fe6bc&type=2#buff_debuff_icons_mana_regen");
+}
+
+.TabMagic .TabIconShadow {
+    width: 42px;
+    height: 42px;
+    margin: -22px 0 0 -20px;
+    background-image: url("project://database/Packages/dev.pugstorm.corekeeper.assets/Sprite/buff_debuff_icons_mana_regen.asset?fileID=21300000&guid=b35f035cbcfa0374185fdafa9c8fe6bc&type=2#buff_debuff_icons_mana_regen");
+}
+
+.TabDefense .TabIcon {
+    width: 38px;
+    height: 38px;
+    margin: -19px 0 0 -19px;
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=-649383410&guid=94729d2d5ecb425408231d363ded6389&type=3#mastercooking_defense_tab");
+}
+
+.TabDefense .TabIconShadow {
+    width: 38px;
+    height: 38px;
+    margin: -17px 0 0 -18px;
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=-649383410&guid=94729d2d5ecb425408231d363ded6389&type=3#mastercooking_defense_tab");
+}
+
+.TabOffense .TabIcon {
+    width: 40px;
+    height: 40px;
+    margin: -23px 0 0 -20px;
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=1798931441&guid=94729d2d5ecb425408231d363ded6389&type=3#mastercooking_offence_tab");
+}
+
+.TabOffense .TabIconShadow {
+    width: 44px;
+    height: 44px;
+    margin: -25px 0 0 -22px;
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=1798931441&guid=94729d2d5ecb425408231d363ded6389&type=3#mastercooking_offence_tab");
+}
+
+.TabUtility .TabIcon {
+    width: 40px;
+    height: 40px;
+    margin: -22px 0 0 -21px;
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=-1262454371&guid=94729d2d5ecb425408231d363ded6389&type=3#mastercooking_utility_tab");
+}
+
+.TabUtility .TabIconShadow {
+    width: 42px;
+    height: 42px;
+    margin: -22px 0 0 -20px;
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=-1262454371&guid=94729d2d5ecb425408231d363ded6389&type=3#mastercooking_utility_tab");
+}
+
+.TabFavorites .TabIcon {
+    background-image: url("project://database/Assets/MasterCooking/Art/lootsprites_christmas.png?fileID=728492628&guid=7978f70ca2867b44b92b3eeacb21efe4&type=3#favoritesTab");
+    width: 36px;
+    height: 36px;
+    margin: -22px 0 0 -19px;
+}
+
+.TabFavorites .TabIconShadow {
+    width: 36px;
+    height: 36px;
+    margin: -19px 0 0 -17px;
+    background-image: url("project://database/Assets/MasterCooking/Art/lootsprites_christmas.png?fileID=728492628&guid=7978f70ca2867b44b92b3eeacb21efe4&type=3#favoritesTab");
+}
+
+.TabSettings .TabIcon {
+    width: 40px;
+    height: 40px;
+    margin: -21px 0 0 -20px;
+    background-image: url("project://database/Packages/dev.pugstorm.corekeeper.assets/Sprite/lootsprites_162.asset?fileID=21300000&guid=274f28dd90b63aa46bfd93f603158714&type=2#lootsprites_162");
+}
+
+.TabSettings .TabIconShadow {
+    width: 42px;
+    height: 42px;
+    margin: -21px 0 0 -20px;
+    background-image: url("project://database/Packages/dev.pugstorm.corekeeper.assets/Sprite/lootsprites_162.asset?fileID=21300000&guid=274f28dd90b63aa46bfd93f603158714&type=2#lootsprites_162");
+}
+
+.SubIconFavorites {
+    width: 26px;
+    height: 26px;
+    background-image: url("project://database/Assets/MasterCooking/Art/lootsprites_christmas.png?fileID=728492628&guid=7978f70ca2867b44b92b3eeacb21efe4&type=3#favoritesTab");
+}
+
+.SubIconPermanentMaxHealth {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=-1902701562&guid=94729d2d5ecb425408231d363ded6389&type=3#mastercooking_health_tab");
+}
+
+.SubIconHealthPerSecondFor20s {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=-1902701562&guid=94729d2d5ecb425408231d363ded6389&type=3#mastercooking_health_tab");
+}
+
+.SubIconManaPerSecond {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=889515260&guid=94729d2d5ecb425408231d363ded6389&type=3#mastercooking_magic_tab");
+}
+
+.SubIconMaxMana {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=889515260&guid=94729d2d5ecb425408231d363ded6389&type=3#mastercooking_magic_tab");
+}
+
+.SubIconMagicDamage {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=-28425748&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_0");
+}
+
+.SubIconMagicBarrier {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=1033678562&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_1");
+}
+
+.SubIconMinionDamage {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=-1327060241&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_2");
+}
+
+.SubIconMinionAttackSpeed {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=773136112&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_3");
+}
+
+.SubIconMinionCritHitChance {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=1798931441&guid=94729d2d5ecb425408231d363ded6389&type=3#mastercooking_offence_tab");
+}
+
+.SubIconMoreHealingFromHealthOverTime {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=-1902701562&guid=94729d2d5ecb425408231d363ded6389&type=3#mastercooking_health_tab");
+}
+
+.SubIconLifeOnMeleeHit {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=1802989737&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_4");
+}
+
+.SubIconTemporaryMaxHealth {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=1106393893&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_5");
+}
+
+.SubIconArmorFlat {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=99861828&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_6");
+}
+
+.SubIconArmorPercent {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=99861828&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_6");
+}
+
+.SubIconDamageFromBosses {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=99861828&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_6");
+}
+
+.SubIconDodgeChance {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=87427185&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_7");
+}
+
+.SubIconThornsDamage {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=974101894&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_8");
+}
+
+.SubIconCriticalHitChance {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=1798931441&guid=94729d2d5ecb425408231d363ded6389&type=3#mastercooking_offence_tab");
+}
+
+.SubIconCriticalHitDamage {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=1798931441&guid=94729d2d5ecb425408231d363ded6389&type=3#mastercooking_offence_tab");
+}
+
+.SubIconMeleeDamage {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=20619054&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_9");
+}
+
+.SubIconMeleeAttackSpeed {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=773136112&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_3");
+}
+
+.SubIconRangeDamage {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=-1092464893&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_10");
+}
+
+.SubIconRangeAttackSpeed {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=-28435026&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_11");
+}
+
+.SubIconMeleeAndRangeAttackSpeed {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=773136112&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_3");
+}
+
+.SubIconDamageAllTypes {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=20619054&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_9");
+}
+
+.SubIconDamageYouAndAllies {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=20619054&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_9");
+}
+
+.SubIconExplosiveDamage {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=20619054&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_9");
+}
+
+.SubIconDamageToBosses {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=20619054&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_9");
+}
+
+.SubIconDamageDealtByPet {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=20056263&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_12");
+}
+
+.SubIconKnockbackChance {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=391930510&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_13");
+}
+
+.SubIconYellowGlow {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=-1576891196&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_14");
+}
+
+.SubIconBlueGlow {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=1033678562&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_1");
+}
+
+.SubIconPurpleGlow {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=-1262454371&guid=94729d2d5ecb425408231d363ded6389&type=3#mastercooking_utility_tab");
+}
+
+.SubIconMoveSpeed {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=-1528236659&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_15");
+}
+
+.SubIconLessFoodDrainedWhenRunning {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=443733235&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_16");
+}
+
+.SubIconMiningDamage {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=1212882688&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_17");
+}
+
+.SubIconMiningDamagePer {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=1212882688&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_17");
+}
+
+.SubIconMiningSpeed {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=1212882688&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_17");
+}
+
+.SubIconFishing {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=1475498002&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_18");
+}
+
+.SubIconImmunity {
+    background-image: url("project://database/Assets/MasterCooking/Art/buff_debuff_icons.png?fileID=-727992134&guid=94729d2d5ecb425408231d363ded6389&type=3#buff_debuff_icons_19");
+}
+
+.RecipesGrid .unity-scroller {
+    width: 16px;
+    background-color: transparent;
+    border-width: 0;
+    margin: 24px 0;
+}
+
+.RecipesGrid .unity-scroller .unity-base-slider__container {
+    flex-grow: 1;
+    width: 100%;
+    background-color: transparent;
+    border-width: 0;
+}
+
+.RecipesGrid .unity-scroller .unity-base-slider__tracker {
+    visibility: hidden;
+    background-color: transparent;
+    border-width: 0;
+}
+
+.RecipesGrid .unity-scroller .unity-base-slider__dragger {
+    visibility: hidden;
+    background-color: transparent;
+    border-width: 0;
+}
+
+.RecipesGrid .unity-scroller .unity-repeat-button {
+    display: flex;
+    width: 16px;
+    height: 12px;
+    min-width: 0;
+    min-height: 0;
+    background-color: transparent;
+    border-width: 0;
+    align-self: center;
+    -unity-background-scale-mode: scale-to-fit;
+    opacity: 1;
+    -unity-background-image-tint-color: rgb(180, 180, 180);
+}
+
+.RecipesGrid .unity-scroller #unity-low-button {
+    background-image: url("project://database/Assets/MasterCooking/Art/creative_ui.png?fileID=-1432208992&guid=4bb0d1d43a2ecd24e8181ca654928480&type=3#creative_ui_0");
+    margin-bottom: 12px;
+}
+
+.RecipesGrid .unity-scroller #unity-low-button:hover {
+    -unity-background-image-tint-color: rgb(255, 230, 150);
+}
+
+.RecipesGrid .unity-scroller #unity-low-button:active {
+    -unity-background-image-tint-color: rgb(215, 175, 105);
+}
+
+.RecipesGrid .unity-scroller #unity-high-button {
+    background-image: url("project://database/Assets/MasterCooking/Art/creative_ui.png?fileID=603444142&guid=4bb0d1d43a2ecd24e8181ca654928480&type=3#creative_ui_1");
+    margin-top: 12px;
+}
+
+.RecipesGrid .unity-scroller #unity-high-button:hover {
+    -unity-background-image-tint-color: rgb(255, 230, 150);
+}
+
+.RecipesGrid .unity-scroller #unity-high-button:active {
+    -unity-background-image-tint-color: rgb(215, 175, 105);
+}
+
+.RecipesGrid > .unity-scroll-view__vertical-scrollbar {
+    background-color: transparent;
+    border-width: 0;
+    width: 16px;
+}
+
+.ActiveBorder {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    visibility: hidden;
+}
+
+.RarityBorder {
+    position: absolute;
+    top: 3px;
+    right: 3px;
+    bottom: 3px;
+    left: 3px;
+    background-color: transparent;
+}
+
+.IngredientSlotActive .ActiveBorder {
+    visibility: visible;
+    background-image: url("project://database/Assets/MasterCooking/Art/ui_classic.png?fileID=-721327084&guid=29505f6265ca17c439c0108555d66242&type=3#ui_slot_highlight_border_1");
+    -unity-slice-scale: 0.7px;
+}
+
+.CustomTooltip {
+    position: absolute;
+    background-color: rgba(20, 15, 10, 0.95);
+    border-width: 1px;
+    border-color: rgb(215, 175, 105);
+    border-radius: 4px;
+    padding: 10px 12px;
+    max-width: 250px;
+    min-width: 180px;
+    flex-direction: column;
+    align-items: stretch;
+    visibility: hidden;
+    white-space: normal;
+    overflow: hidden;
+}
+
+.TooltipContent {
+    flex-direction: column;
+    align-items: stretch;
+    min-width: 0;
+    flex-shrink: 1;
+}
+
+.TooltipHeader {
+    flex-direction: row;
+    align-items: flex-start;
+    margin-bottom: 6px;
+    min-width: 0;
+    flex-shrink: 1;
+}
+
+.TooltipIcon {
+    width: 32px;
+    height: 32px;
+    margin: 2px 10px 0 0;
+    flex-shrink: 0;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.TooltipHeaderText {
+    flex-direction: column;
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    max-width: 100%;
+}
+
+.TooltipName {
+    font-size: 14px;
+    color: white;
+    -unity-font-style: bold;
+    white-space: normal;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.TooltipCategory {
+    font-size: 11px;
+    color: rgb(200, 170, 120);
+    -unity-font-style: bold;
+}
+
+.TooltipStats {
+    flex-direction: column;
+    width: 100%;
+}
+
+.TooltipStatRow {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-bottom: 4px;
+    min-height: 36px;
+}
+
+.TooltipStatLabel {
+    font-size: 12px;
+    color: rgb(180, 180, 180);
+}
+
+.TooltipStatValue {
+    font-size: 12px;
+    color: rgb(255, 255, 255);
+    -unity-font-style: bold;
+}
+
+.FontNumbers {
+    -unity-font-definition: url("project://database/Assets/MasterCooking/Art/Inter.ttf?fileID=12800000&guid=e88478219d7f7ae448e3c0b5286ecf9a&type=3#Inter");
+    font-size: 18px;
+}
+
+.TooltipSmallIcon {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    min-height: 40px;
+    max-width: 40px;
+    max-height: 40px;
+    flex-shrink: 0;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.TooltipIngredientName {
+    font-size: 18px;
+    color: rgb(255, 255, 255);
+    -unity-font-style: bold;
+    white-space: nowrap;
+    flex-shrink: 0;
+    flex-grow: 0;
+    min-width: 0;
+    margin-right: 8px;
+}
+
+.TooltipIngredientValue {
+    font-size: 18px;
+    color: rgb(255, 255, 255);
+    -unity-font-style: bold;
+    flex-shrink: 0;
+    min-width: 56px;
+    -unity-text-align: middle-left;
+}
+
+.RecipeBenefitsContainer {
+    flex-direction: column;
+    overflow: hidden;
+    min-width: 0;
+    flex-shrink: 1;
+}
+
+.RecipeBenefitLabel {
+    font-size: 18px;
+    color: rgb(230, 230, 230);
+    margin-bottom: 2px;
+    white-space: normal;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.RecipeTooltipStyle {
+    position: absolute;
+    background-image: url("project://database/Assets/MasterCooking/Art/32x32_map_border.png?fileID=21300000&guid=6aafbf38c9fe47943bb48c8658d641cc&type=3#32x32_map_border");
+    background-color: rgb(12, 12, 20);
+    border-width: 0;
+    border-radius: 0;
+    padding: 14px 16px 14px 26px;
+    max-width: 520px;
+    min-width: 260px;
+    scale: 1 1;
+    -unity-slice-scale: 0.3px;
+}
+
+.RecipeTitle {
+    color: rgb(105, 225, 95);
+    font-size: 18px;
+    -unity-font-style: bold;
+    margin: 0 40px 8px 0;
+    white-space: normal;
+    overflow: hidden;
+    flex-grow: 1;
+    min-width: 0;
+}
+
+.TooltipSectionHeader {
+    color: rgb(215, 185, 145);
+    font-size: 18px;
+    -unity-font-style: bold;
+    margin: 6px 0 4px 0;
+}
+
+.IngredientIconWithOverlay {
+    position: relative;
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    min-height: 40px;
+    max-width: 40px;
+    max-height: 40px;
+    flex-shrink: 0;
+    overflow: visible;
+    margin-right: 16px;
+}
+
+.IngredientAvailability {
+    position: absolute;
+    bottom: -8px;
+    left: -8px;
+    width: 50px;
+    -unity-text-align: middle-right;
+    font-size: 18px;
+    -unity-font-style: bold;
+    color: rgb(255, 255, 255);
+    text-shadow: 1px 1px 0 rgb(0, 0, 0);
+    background-color: rgba(0, 0, 0, 0);
+    border-radius: 0;
+    white-space: nowrap;
+    display: none;
+    -unity-font-definition: url("project://database/Assets/MasterCooking/Art/Inter.ttf?fileID=12800000&guid=e88478219d7f7ae448e3c0b5286ecf9a&type=3#Inter");
+}
+
+.AvailabilityGood {
+    color: rgb(105, 225, 95);
+}
+
+.AvailabilityBad {
+    color: rgb(225, 105, 95);
+}
+
+.IngredientRow {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 8px;
+}
+
+.IngredientLeftGroup {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.IngredientRightGroup {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+    margin-left: 12px;
+}
+
+.RecipeTooltipIcon {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-image: url("project://database/Assets/MasterCooking/Art/icons.png?fileID=-1800201541&guid=75b2bba974b58c84491148ad42c12b2c&type=3#icons_0");
+    -unity-background-scale-mode: scale-to-fit;
+    width: 16px;
+    height: 16px;
+    opacity: 0.5;
+}
+
+.TooltipStatLine {
+    font-size: 18px;
+    color: rgb(230, 230, 230);
+    margin-bottom: 4px;
+    white-space: normal;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.ChestIcon {
+    width: 26px;
+    height: 26px;
+    margin-right: 6px;
+    -unity-background-scale-mode: scale-to-fit;
+    display: none;
+}
+
+.FilterButtonsGroup {
+    flex-direction: row;
+    align-items: center;
+    margin-left: auto;
+}
+
+.FilterBtn {
+    width: 40px;
+    height: 40px;
+    margin-left: 6px;
+    background-color: transparent;
+    border-width: 0;
+    flex-shrink: 0;
+}
+
+.FilterIcon {
+    position: absolute;
+    width: 26px;
+    height: 26px;
+    left: 50%;
+    top: 50%;
+    margin: -13px 0 0 -13px;
+    opacity: 0.5;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.FilterBtn:hover .FilterIcon {
+    opacity: 0.8;
+}
+
+.FilterActive .FilterIcon {
+    opacity: 1;
+    -unity-background-image-tint-color: rgb(255, 220, 120);
+}
+
+.FilterIconDiscovered {
+    background-image: url("project://database/Assets/MasterCooking/Art/BookFilter.png?fileID=2800000&guid=b0faaa495d99d834988f47bff5bdb2b4&type=3#BookFilter");
+}
+
+.FilterIconIngredients {
+    background-image: url("project://database/Assets/MasterCooking/Art/IngredientFilter.png?fileID=2800000&guid=8ec9ace6423810f40934b551d80fa71b&type=3#IngredientFilter");
+}
+
+.FilterHighlight {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+.FilterBtn:hover .FilterHighlight {
+    background-image: url("project://database/Assets/MasterCooking/Art/ui_classic.png?fileID=-721327084&guid=29505f6265ca17c439c0108555d66242&type=3#ui_slot_highlight_border_1");
+    -unity-slice-scale: 0.3px;
+}
+
+.FilterActiveBorder {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    visibility: hidden;
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+.FilterActive .FilterActiveBorder {
+    visibility: visible;
+    -unity-slice-scale: 0.7px;
+    background-image: url("project://database/Assets/MasterCooking/Art/ui_classic.png?fileID=962627438&guid=29505f6265ca17c439c0108555d66242&type=3#ui_slot_favorited_border");
+}
+
+.FavoriteStar {
+    position: absolute;
+    bottom: 4px;
+    right: 4px;
+    width: 20px;
+    height: 20px;
+    background-image: url("project://database/Assets/MasterCooking/Art/lootsprites_christmas.png?fileID=728492628&guid=7978f70ca2867b44b92b3eeacb21efe4&type=3#favoritesTab");
+    -unity-background-scale-mode: scale-to-fit;
+    opacity: 0;
+    transition: opacity 0.15s;
+}
+
+.FavoriteStar.Active {
+    opacity: 1;
+}
+
+.FeedbackImage {
+    position: absolute;
+    width: 64px;
+    height: 64px;
+    opacity: 0;
+    scale: 0;
+    transition: opacity 0.25s ease-out, scale 0.25s ease-out;
+}
+
+.FeedbackImage.Visible {
+    opacity: 1;
+    scale: 1;
+}
+
+.FeedbackImage.Hiding {
+    opacity: 0;
+    scale: 0.8;
+    transition: opacity 0.3s ease-in, scale 0.3s ease-in;
+}
+
+.FeedbackAmount {
+    position: absolute;
+    top: -30px;
+    left: 0;
+    width: 100%;
+    -unity-text-align: upper-center;
+    font-size: 24px;
+    color: rgb(255, 220, 100);
+    -unity-font-style: bold;
+    text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.8);
+    transition: opacity 0.25s ease-out;
+}
+
+.SettingsContainer {
+    padding: 20px;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: flex-start;
+}
+
+.SettingsRow {
+    flex-direction: row;
+    align-items: center;
+    padding: 8px 10px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    transition-property: background-color;
+    transition-duration: 0.15s;
+}
+
+.SettingsRow:hover {
+    background-color: rgba(60, 40, 25, 0.15);
+}
+
+.SettingsToggle {
+    margin-right: 12px;
+}
+
+.SettingsLabel {
+    font-size: 16px;
+    color: rgb(60, 35, 20);
+}
+
+.SettingsToggle .unity-toggle__input {
+    width: 44px;
+    height: 22px;
+    background-color: rgba(90, 65, 45, 0.6);
+    border-width: 2px;
+    border-color: rgba(60, 40, 25, 0.4);
+    border-radius: 11px;
+    transition-property: background-color, border-color;
+    transition-duration: 0.15s;
+}
+
+.SettingsToggle .unity-toggle__input:hover {
+    border-color: rgb(168, 119, 84);
+}
+
+.SettingsToggle .unity-toggle__input:checked {
+    background-color: rgb(215, 175, 105);
+    border-color: rgb(215, 175, 105);
+}
+
+.SettingsToggle .unity-toggle__checkmark {
+    width: 16px;
+    height: 16px;
+    background-color: rgb(230, 220, 205);
+    background-image: none;
+    border-radius: 8px;
+    margin: 1px;
+    transition-property: translate, background-color;
+    transition-duration: 0.15s;
+    transition-timing-function: ease-out;
+}
+
+.SettingsToggle .unity-toggle__input:checked .unity-toggle__checkmark {
+    background-color: rgb(255, 250, 240);
+    translate: 22px 0;
+}
+
+.CreditsContainer {
+    flex-direction: column;
+    align-items: center;
+    margin-top: auto;
+    padding: 14px 18px;
+    background-color: rgba(28, 18, 10, 0.85);
+    border-width: 1px;
+    border-color: rgba(215, 175, 105, 0.5);
+    border-radius: 6px;
+}
+
+.CreditsMainText {
+    font-size: 13px;
+    color: rgb(255, 240, 200);
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    margin-bottom: 6px;
+}
+
+.CreditsSubText {
+    font-size: 12px;
+    color: rgb(215, 190, 140);
+    -unity-text-align: middle-center;
+    white-space: normal;
+    margin-bottom: 2px;
+}

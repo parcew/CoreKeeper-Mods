@@ -1,0 +1,131 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1733874239, guid: 5a7e404e57a3ed387bf565f46c30b9c1, type: 3}
+  m_Name: CursorSkins
+  m_EditorClassIdentifier: 
+  m_overload:
+    m_address:
+      m_low: -6839808798348151669
+      m_high: 592899283251365690
+  m_address:
+    m_low: -7200022636849917844
+    m_high: -4206690998615234965
+  m_dynamicCollections:
+    m_list: []
+  m_staticReferences:
+  - m_dataBlockRef:
+      m_address:
+        m_low: 6585626707726962695
+        m_high: -4212673554561860246
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 5419027074177052052
+        m_high: 455070932225505867
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: -5511143283183127340
+        m_high: 291513112593466841
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 8850959996016701038
+        m_high: 211373711786640843
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 55290129080905350
+        m_high: 5782311264750280779
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 991950677697806960
+        m_high: 6614494701406688618
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 8089702128855614931
+        m_high: -2128842921560275590
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 235385919272047626
+        m_high: 5958468701661558984
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 9184210409038613893
+        m_high: -7751860493151997637
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 393175143154245621
+        m_high: -950129886917933525
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 7026961134149875334
+        m_high: -2855838752443275014
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 1176599041122419569
+        m_high: -6484682170172459750
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 7909457716494163932
+        m_high: -495884967666816166
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: -5740791037768353636
+        m_high: -5618000856915404711
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 5536329865059865651
+        m_high: -525677026503009781
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 2235097692183395243
+        m_high: -6004873466282852440
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: -737237908988871994
+        m_high: -1715048757475700343
+    m_data:
+      rid: -2
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }

@@ -1,0 +1,154 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2108018792, guid: e853a5af7d19630282ad0af7b5dabadc, type: 3}
+  m_Name: ExtraSaddles_LightweightSaddle
+  m_EditorClassIdentifier: 
+  m_overload:
+    m_address:
+      m_low: 0
+      m_high: 0
+  m_address:
+    m_low: -3849249474854835479
+    m_high: -5004709116494077525
+  m_dynamicCollections:
+    m_list: []
+  m_localizedTexts:
+    keys:
+    - m_low: 8319415704751845611
+      m_high: -6023042414290333943
+    - m_low: -2957573344710624914
+      m_high: 6297677370195620808
+    - m_low: 681352171529052915
+      m_high: 2314507893210082619
+    - m_low: 6040640903323332866
+      m_high: 4472318406855671320
+    - m_low: 5554070574462901973
+      m_high: -3923471906115629047
+    - m_low: 4644340974835219079
+      m_high: -8672482724880852038
+    - m_low: -7722434995445778156
+      m_high: 2655981564484923289
+    - m_low: -2052239290651699458
+      m_high: -8389256263833660117
+    - m_low: 7851011593462244222
+      m_high: 4794823751170882376
+    - m_low: -998452581336238672
+      m_high: -1236628366252422438
+    - m_low: 555117963105384372
+      m_high: 3194402766475108890
+    - m_low: 7837645069971566515
+      m_high: 4238944138262099067
+    - m_low: 7031320391619404414
+      m_high: 5017443214120506826
+    values:
+    - m_language:
+        m_address:
+          m_low: 8319415704751845611
+          m_high: -6023042414290333943
+      title: "\u8F7B\u578B\u978D"
+      description: "\u4E00\u79CD\u8F7B\u4FBF\u7684\u978D\uFF0C\u53EF\u4EE5\u8BA9\u4F60\u4EE5\u9AD8\u901F\u9A91\u4E58\u751F\u7269\u3002"
+    - m_language:
+        m_address:
+          m_low: -2957573344710624914
+          m_high: 6297677370195620808
+      title: "\u8F15\u578B\u978D"
+      description: "\u4E00\u7A2E\u8F15\u4FBF\u7684\u978D\uFF0C\u53EF\u4EE5\u8B93\u4F60\u4EE5\u9AD8\u901F\u9A0E\u4E58\u751F\u7269\u3002"
+    - m_language:
+        m_address:
+          m_low: 681352171529052915
+          m_high: 2314507893210082619
+      title: Lightweight Saddle
+      description: A lightweight saddle that allows you to ride creatures at high
+        speed.
+    - m_language:
+        m_address:
+          m_low: 6040640903323332866
+          m_high: 4472318406855671320
+      title: "Selle l\xE9g\xE8re"
+      description: "Une selle l\xE9g\xE8re qui vous permet de monter des cr\xE9atures
+        \xE0 grande vitesse."
+    - m_language:
+        m_address:
+          m_low: 5554070574462901973
+          m_high: -3923471906115629047
+      title: Leichter Sattel
+      description: Ein leichter Sattel, mit dem du Kreaturen mit hoher Geschwindigkeit
+        reiten kannst.
+    - m_language:
+        m_address:
+          m_low: 4644340974835219079
+          m_high: -8672482724880852038
+      title: Sella leggera
+      description: "Una sella leggera che ti permette di cavalcare le creature ad
+        alta velocit\xE0."
+    - m_language:
+        m_address:
+          m_low: -7722434995445778156
+          m_high: 2655981564484923289
+      title: "\u8EFD\u91CF\u30B5\u30C9\u30EB"
+      description: "\u751F\u304D\u7269\u306B\u9AD8\u901F\u3067\u4E57\u308B\u3053\u3068\u304C\u3067\u304D\u308B\u3001\u8EFD\u91CF\u306A\u978D\u3002"
+    - m_language:
+        m_address:
+          m_low: -2052239290651699458
+          m_high: -8389256263833660117
+      title: "\uACBD\uB7C9 \uC548\uC7A5"
+      description: "\uC0DD\uBB3C\uC744 \uBE60\uB978 \uC18D\uB3C4\uB85C \uD0C8 \uC218
+        \uC788\uAC8C \uD574\uC8FC\uB294 \uAC00\uBCBC\uC6B4 \uC548\uC7A5\uC785\uB2C8\uB2E4."
+    - m_language:
+        m_address:
+          m_low: 7851011593462244222
+          m_high: 4794823751170882376
+      title: Sela leve
+      description: Uma sela leve que permite montar criaturas em alta velocidade.
+    - m_language:
+        m_address:
+          m_low: -998452581336238672
+          m_high: -1236628366252422438
+      title: "\u041B\u0451\u0433\u043A\u043E\u0435 \u0441\u0435\u0434\u043B\u043E"
+      description: "\u041B\u0451\u0433\u043A\u043E\u0435 \u0441\u0435\u0434\u043B\u043E,
+        \u043F\u043E\u0437\u0432\u043E\u043B\u044F\u044E\u0449\u0435\u0435 \u0435\u0437\u0434\u0438\u0442\u044C
+        \u043D\u0430 \u0441\u0443\u0449\u0435\u0441\u0442\u0432\u0430\u0445 \u0441
+        \u0432\u044B\u0441\u043E\u043A\u043E\u0439 \u0441\u043A\u043E\u0440\u043E\u0441\u0442\u044C\u044E."
+    - m_language:
+        m_address:
+          m_low: 555117963105384372
+          m_high: 3194402766475108890
+      title: Montura ligera
+      description: Una montura ligera que te permite montar criaturas a gran velocidad.
+    - m_language:
+        m_address:
+          m_low: 7837645069971566515
+          m_high: 4238944138262099067
+      title: "\u0E2D\u0E32\u0E19\u0E19\u0E49\u0E33\u0E2B\u0E19\u0E31\u0E01\u0E40\u0E1A\u0E32"
+      description: "\u0E2D\u0E32\u0E19\u0E19\u0E49\u0E33\u0E2B\u0E19\u0E31\u0E01\u0E40\u0E1A\u0E32\u0E17\u0E35\u0E48\u0E0A\u0E48\u0E27\u0E22\u0E43\u0E2B\u0E49\u0E04\u0E38\u0E13\u0E02\u0E35\u0E48\u0E2A\u0E34\u0E48\u0E07\u0E21\u0E35\u0E0A\u0E35\u0E27\u0E34\u0E15\u0E44\u0E14\u0E49\u0E14\u0E49\u0E27\u0E22\u0E04\u0E27\u0E32\u0E21\u0E40\u0E23\u0E47\u0E27\u0E2A\u0E39\u0E07"
+    - m_language:
+        m_address:
+          m_low: 7031320391619404414
+          m_high: 5017443214120506826
+      title: "\u041B\u0435\u0433\u043A\u0435 \u0441\u0456\u0434\u043B\u043E"
+      description: "\u041B\u0435\u0433\u043A\u0435 \u0441\u0456\u0434\u043B\u043E,
+        \u044F\u043A\u0435 \u0434\u043E\u0437\u0432\u043E\u043B\u044F\u0454 \u0457\u0437\u0434\u0438\u0442\u0438
+        \u043D\u0430 \u0456\u0441\u0442\u043E\u0442\u0430\u0445 \u0456\u0437 \u0432\u0438\u0441\u043E\u043A\u043E\u044E
+        \u0448\u0432\u0438\u0434\u043A\u0456\u0441\u0442\u044E."
+  m_localizationHint: 
+  m_prevImportPrimaryEntry:
+    m_language:
+      m_address:
+        m_low: 0
+        m_high: 0
+    title: Lightweight Saddle
+    description: A lightweight saddle that allows you to ride creatures at high speed.
+  m_shouldBeLocalized: 1
+  m_header: Items
+  references:
+    version: 2
+    RefIds: []

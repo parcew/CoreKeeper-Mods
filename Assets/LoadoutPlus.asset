@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: LoadoutPlus
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 8aace964d7454a29b3536655a424fd05
+    name: LoadoutPlus
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Utilities/LoadoutSlotsInitializer.cs
+      guid: 7f0f4c1f89d9f1e4eaf9de22f0afd99e
+    - path: Scripts/Systems/LoadoutSlotsMigrationSystem.cs
+      guid: aa8737dc6343bbc488cc79c349704704
+    - path: Scripts/Systems/LoadoutGraveSlotFilterSystem.cs
+      guid: 773d8f46d88357943a8b519f10b9c56c
+    - path: Scripts/Systems/LoadoutBagSizeSyncSystem.cs
+      guid: aa0cc97f24e90c642a3b6ae83a43689c
+    - path: Scripts/Systems/GraveSlotProtectSystem.cs
+      guid: 6df171bf6d5e5d94690f71d9fd5fba41
+    - path: Scripts/Patches/EquipmentPresetPatch.cs
+      guid: 6b306a5c66d48d14590c801d0104408c
+    - path: Scripts/LoadoutPlusMod.cs
+      guid: 50f131646386d7a4c9e4345ce3f1881b
+    - path: Scripts/Components/LoadoutPetSlotsCD.cs
+      guid: f3721b8e8944b43458e41f1a6f0d7c4a
+    - path: Scripts/Generated/GraveSlotProtectSystem__System_4571437940.g.cs
+      guid: 
+    - path: Scripts/Generated/LoadoutBagSizeSyncSystem__System_21141056340.g.cs
+      guid: 
+    - path: Scripts/Generated/LoadoutGraveSlotFilterSystem__System_6822150490.g.cs
+      guid: 
+    - path: Scripts/Generated/LoadoutSlotsMigrationSystem__System_19159605130.g.cs
+      guid: 
+    - path: Scripts/Generated/GhostComponentSerializerCollection.cs
+      guid: 
+    - path: Bundles/LoadoutPlus_Windows.assetbundle
+      guid: 
+    - path: Bundles/LoadoutPlus_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/LoadoutPlus_Linux.assetbundle
+      guid: 
+    - path: Bundles/LoadoutPlus_Linux.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\LoadoutPlus
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/LoadoutPlus/Data/LoadoutPlus.asset
+    hash: C1A776F5DE71BC7622D3195E47B0E04B3BC0C46A6583952B1372A4D6C6FFBD15
+  - path: Assets/LoadoutPlus/LoadoutPlus_Steam 1.asset
+    hash: EC1A391734B7863A19EC351D86A3D141DF214004D948AF5DE7C5051754327C23
+  - path: Assets/LoadoutPlus/LoadoutPlus_Steam.asset
+    hash: 0B0BE5FC71B5E76F550B4F0EC7651678753C4B238D2C2F3E01AFB6DC78025049
+  lastBuildLinux: 1

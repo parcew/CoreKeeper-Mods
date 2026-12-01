@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: MagicWorkbench
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 42367e4b07794c92a371e9acafb7f019
+    name: MagicWorkbench
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Modifiers/RecipeModifier.cs
+      guid: 2367a5b10dbac23479bf65e04b595369
+    - path: Scripts/MagicWorkbenchMod.cs
+      guid: d3e66b71c601d664c972387f9f975d16
+    - path: Scripts/MagicWorkbench/MagicWorkbenchGraphical.cs
+      guid: d2b608792f6941245a73f95b0e36f226
+    - path: Scripts/Authoring/LootAuthoring.cs
+      guid: cb01a4f406163b249ab72e1664f3dcf3
+    - path: Bundles/MagicWorkbench_Windows.assetbundle
+      guid: 
+    - path: Bundles/MagicWorkbench_Windows.assetbundle.manifest
+      guid: 
+    dependencies:
+    - modName: CoreLib
+      required: 1
+  modPath: Assets\MagicWorkbench
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/MagicWorkbench/Data/EntityAuthoringDataBlock/MagicWorkbenchLogic.asset
+    hash: 6CF434D3487BB51ACE4BF2832D435602FB1D5D05F2E007257205A75029438A04:b7cc0a7631afd3310f787421bdbb0972
+  - path: Assets/MagicWorkbench/Data/GraphicalObjectDataBlock/MagicWorkbenchGraphics.asset
+    hash: C99028BF3F03FF5371AB45A5B6B751B20D10A99795E6365405BDA54E9A49F680:5cfd8dfbc93baa21d48753d60f786f02
+  - path: Assets/MagicWorkbench/Data/MagicWorkbench.asset
+    hash: FFFD24C49BF9825F9C1F2E54BCC94D1FB9822A0A4F36FE49F23860D2A42621A0:699fdae0f385aaf22d108c3f8c69258f
+  - path: Assets/MagicWorkbench/Data/PoolParameterDataBlock/MagicWorkbenchGraphics.asset
+    hash: 119E146AA74DEFB828A65824E8FDFC027774536F619BB2F11E5CB702E2FBB37B:c715f10345f90708eceb27eb20c14041
+  - path: Assets/MagicWorkbench/Data/SpriteAsset/MagicWorkbench.asset
+    hash: 650DDABC3128442199DCA1EF653B998AC5F9C6C40FA1C575F8FAFD3B4BC911D8:b40365b5421e3aa5d3c43df39b52fe74
+  - path: Assets/MagicWorkbench/Data/TextDataBlock/Items/MagicWorkbench.asset
+    hash: 69A3C66497BBB4A26B1C2E10EE030BCB877D0C408F60981ADDBB3814A363194B:9f6d5cc47e0f50aeda04208105711207
+  - path: Assets/MagicWorkbench/Data/TextDataBlock/Magic.asset
+    hash: 3E9B53664FFE0E912EED183BEB616595870EEBB73D6204B5EE992C5F18218077:bf6b75f4048527913b3c2b79619e101e
+  - path: Assets/MagicWorkbench/Data/TextDataBlock/Mods/MagicWorkbench.asset
+    hash: C20C946C3D4E99218BCA84C5491D944E3DF69F47A38F8692B4E4EFB769F37515:a99bdae2740f476a46ff2915e2cae6e1
+  - path: Assets/MagicWorkbench/Data/TextDataBlock/Workbench.asset
+    hash: AD1EB27CDD11747933B3CA70BF77905F966787ED6B816A82B0D8FF00C612F7AB:aa1a63070b342ddd72ef745aaa13fc05
+  - path: Assets/MagicWorkbench/MagicWorkbench/MagicWorkbench_down.png
+    hash: DC544D0F0FD256B5281F467B4EE262E5A6EFE3A9253CA379F41536394BE1DC1C:16527da5d56d6589f9ac655d4f984bb5
+  - path: Assets/MagicWorkbench/MagicWorkbench/MagicWorkbench_side.png
+    hash: 422AA17C0DA918143FC0E8625AE63FD6A61A3CB3BCAC405EE7955E8962D4C94E:4e4c81552bc6442af0b225ea39e8eacf
+  - path: Assets/MagicWorkbench/MagicWorkbench/MagicWorkbench_side2.png
+    hash: A573A9FF5CD0A73E4A85E667E526FCAC853CCDF38C03870CD1F86D7EAC74B1F4:f03ac993b9e0518342c94e7e04eb6007
+  - path: Assets/MagicWorkbench/MagicWorkbench/MagicWorkbench_small.png
+    hash: 5AEFE1F48EF43D9E5120DD0A87398178388B7951C3CA951B011B78793B71F115:e508bfb252f222ee6a619e0af2bce9d3
+  - path: Assets/MagicWorkbench/MagicWorkbench/MagicWorkbench_up.png
+    hash: E77335224DB5E5F00D3D0BA474A0EFCC4B6729CD17701CD26DEB575C74F5B5BF:10b60c7aee2aec0dc133499658e2ac92
+  - path: Assets/MagicWorkbench/MagicWorkbench/MagicWorkbenchGraphics.prefab
+    hash: 224790AFB768364A245C97D1BBECD9B646B240A07837A9790653DC93E3D11459:83578c9b1e25ceea6a395f38c49b3332
+  - path: Assets/MagicWorkbench/MagicWorkbench/MagicWorkbenchLogic.prefab
+    hash: 6C601119150425366762E3D7D10D5BDA9369953F9207667CB7293EA7A016E1CD:b85de711d400c4cdda14970d0cb07c6e
+  - path: Assets/MagicWorkbench/SpriteAssetManifest.asset
+    hash: 6A4BB9CFB27E013C5444E9A9160C79BC612AD371434C25C0B25E24187AA06E71:a84aa295bcb12e27619a6307c214c38d
+  lastBuildLinux: 0

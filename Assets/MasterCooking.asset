@@ -1,0 +1,234 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: MasterCooking
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: ceefd5570d29402da40fcd1b036208fd
+    name: MasterCooking
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Utilities/CookingRecipeGenerator.cs
+      guid: 2c25683d5bb762548a6cf125074d4dc6
+    - path: Scripts/UI/MasterCookingUI.cs
+      guid: 426d263eebd3be84691e0241a373b5de
+    - path: Scripts/Systems/InstantCookingSystem.cs
+      guid: 803b7202d9c843943b1c3b48025486ef
+    - path: Scripts/Systems/CancelAttackWhenOverUISystem.cs
+      guid: 0160a4bf0bbd626439dfe554d94a570a
+    - path: Scripts/SharedUI/ModUICoordinator.cs
+      guid: c59fb4e1f238d29428096ffde4f7f686
+    - path: Scripts/SharedUI/MasterCookingUIListener.cs
+      guid: b5481276626803249aea54ca5d767602
+    - path: Scripts/Pooling/MasterCookingPoolable.cs
+      guid: 8e0f3fe141291a84eb378af560fce09d
+    - path: Scripts/Patches/MaxCookingQualityPatch.cs
+      guid: f31d333463f9d6346857865a0aefa779
+    - path: Scripts/Patches/MasterCookingPatches.cs
+      guid: 97dd4563bfd87924790b5efb76df80cc
+    - path: Scripts/Patches/CookingExpMultiplierPatch.cs
+      guid: 9c49a4a06e18d1045be09335130111f0
+    - path: Scripts/Patches/ButtonPatch.cs
+      guid: dc8095c0d767f90439d0983f7c62e377
+    - path: Scripts/MasterCookingMod.cs
+      guid: d1f932636ace59c478d1abe2cb013063
+    - path: Scripts/Helpers/TooltipHelper.cs
+      guid: d164dd4af739e5f43afa2ed55327dae1
+    - path: Scripts/Helpers/TextFormatHelper.cs
+      guid: ab3ff240506c94c47b70c03d54de98b7
+    - path: Scripts/Helpers/CookedFoodIconRenderer.cs
+      guid: 0879a8fb07255f4448b611bf7dc7f613
+    - path: Scripts/Helpers/ConfigHelper.cs
+      guid: e254f140658446d44a302b27889c6fa6
+    - path: Scripts/Definitions/CookingDatabase.cs
+      guid: 5accf0c54c7786340a85646ec25ea368
+    - path: Scripts/Config/Sounds.cs
+      guid: fb2e0f46a36c8f44eb17c9f5836273b0
+    - path: Scripts/Config/ModConfig.cs
+      guid: 1d934be40c8afaf4fa84d5053af3cd24
+    - path: Scripts/Config/FilterOptions.cs
+      guid: 16a93970db117e74288faa6b31f71123
+    - path: Scripts/Config/FavoritesManager.cs
+      guid: 0c6420f2bd5398745896387529cae1df
+    - path: Scripts/Generated/CancelAttackWhenOverUISystem__System_10725257300.g.cs
+      guid: 
+    - path: Scripts/Generated/InstantCookingSystem__JobEntity_67858313951.g.cs
+      guid: 
+    - path: Scripts/Generated/InstantCookingSystem__System_6785831390.g.cs
+      guid: 
+    - path: Bundles/MasterCooking_Windows.assetbundle
+      guid: 
+    - path: Bundles/MasterCooking_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/MasterCooking_Linux.assetbundle
+      guid: 
+    - path: Bundles/MasterCooking_Linux.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\MasterCooking
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/MasterCooking/Art/32x32_map_border.png
+    hash: B0E68FF17850DA42B247B46AFCB866BA75A1AE378E5F2E642E8BAAEA14982FEA
+  - path: Assets/MasterCooking/Art/BookFilter.png
+    hash: E67089FAA2926274B5B0AE939B3614EE5A33ABF2A2AD0A17D5560F958C8DE40F
+  - path: Assets/MasterCooking/Art/buff_debuff_icons.png
+    hash: FBF86B9BC910E93E99E57DE7D15F209FC296450634BBEFF895AA69096508A5C0
+  - path: Assets/MasterCooking/Art/cookbook_ui.png
+    hash: 4F0E76FDBA175786B241FFF0BEB4B5FF43DCE763594B89D5B178A1E8FA4FC613
+  - path: Assets/MasterCooking/Art/cookingPot.png
+    hash: A01194BBFED82698511AE1114B0473291BCAA8DE10A069AECABA3D2A17649B56
+  - path: Assets/MasterCooking/Art/cookingPotFalse.png
+    hash: C4C3A03139BA6B65003FF64702DD9C0899B22ADCC0EE9E620D0026127D3AE358
+  - path: Assets/MasterCooking/Art/creative_ui.png
+    hash: A75887643896FA8B884D81154F356BE12BB24010C22D51D6821E94CD417ACA96
+  - path: Assets/MasterCooking/Art/cursor.png
+    hash: DECFBF438E07F3186C04A5B7A115D55334EA395EE17CA4B236F48A0A30B4F9B4
+  - path: Assets/MasterCooking/Art/icons.png
+    hash: 6BEC77A1B89254491BAFA0330EC90A7C55BB4230A333F7C3E65ADDBA319C5AC2
+  - path: Assets/MasterCooking/Art/IngredientFilter.png
+    hash: 3D89C23AC569F47E9036341477F2F44E10DBC621FEC7A07E889A8622108CC0F0
+  - path: Assets/MasterCooking/Art/Inter.ttf
+    hash: 30A5C45EC23A594AF2EFFE8D3B589AD22C2DEDE27441050A1604D00FF82FD0DC
+  - path: Assets/MasterCooking/Art/lootsprites_christmas.png
+    hash: 548FE923423C8CFD598DB1767813229BE77B95EA5E2FB95CD03E51FBDC8824CB
+  - path: Assets/MasterCooking/Art/mcbutton.png
+    hash: 08AAF8E79C0A191D72B2A474C8F1A7DFFB839BD0998714E6B20DB2D151E675A3
+  - path: Assets/MasterCooking/Art/pixelify.ttf
+    hash: 3B672324DDBA058F20875081E1134197462F547557114809D94839CAFF99B7F8
+  - path: Assets/MasterCooking/Art/ui_classic.png
+    hash: 1FB503AC56571F61D815910E4185F274E468AAD3FAA4DD528EF224A0FD644EB0
+  - path: Assets/MasterCooking/Data/Master Cooking.asset
+    hash: 1DFEB41CB16D10A00D996079A8F7036B3E428AFE7EA8D4E5E8BFD2E237F07F1A
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/ArmorFlat.asset
+    hash: DC0B8D5FC0B24B5AD8258252B4A5E211AD3208C24D15AE83A0A3A4482A8D0059
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/ArmorPercent.asset
+    hash: 11950B73274E36E3801A69D5F68DDFDDE6D54E40B649E0B9E4D9E37D6A5C2D58
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/BlueGlow.asset
+    hash: 271B1213787C3009BDEB0D5227EEA9F3A6EC8140F3C7A33DBF6A5A240846D608
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/CookingExpMultiplier.asset
+    hash: BB2BF24721C0310A8985BCDC0B62EC54292166497B4E5CB248D6BA30C9F4CF6D
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/CriticalHitChance.asset
+    hash: 70BC403BCE8377E4915EE9A6E207F612F5C2F4439159F25156862E560B109B26
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/CriticalHitDamage.asset
+    hash: 2DF224798FF4BAF3EE9F988AE39A293576A8962029986C4419F897DEA583DA26
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/DamageAllTypes.asset
+    hash: 50FBF987FBA6BFACD26371FE985755C5578E7F25EB757E4A445F35D8BA826536
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/DamageDealtByPet.asset
+    hash: 1A8FAD7C49871ACD86AC956BDDB31A70A2F186A88629F2929A6006584671F1CB
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/DamageFromBosses.asset
+    hash: 1008736189D141AE913ECFD62C089720E1EBC99B9287D66FD4AFCD51ACBF769A
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/DamageToBosses.asset
+    hash: 2765D4B7AD59905E43577C7F460CD0F02776FA07C8D742C63EAD60B230C4BE03
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/DamageYouAndAllies.asset
+    hash: 925E0CAB02021BC80E6406C7C894C8E169877712BC906D1CC6C4DC16ABFEC74A
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/DodgeChance.asset
+    hash: 6B5C6544962E4877E7C30CA42EB72419761F80867DE03399A9412EA0FC8034FB
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/Duration.asset
+    hash: 6EF319894B509D9355CE232FD13ACF54DEADB6571378E72E3FDBD0426B4BE156
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/Effect.asset
+    hash: 9B1938642D22AB934AEA86048E14130FDC8C20B895F8BD36899680DB82FFD62A
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/ExplosiveDamage.asset
+    hash: 09135E2A84D31592D02F375F7FCE586E5359B0E2E5CCE4C29E2E127D18E0B5E8
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/Fishing.asset
+    hash: CC7D0D69BD54DF784A8802DA2F6B6900897C2886D710B0B3ECA2EBD3C3D3AFA3
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/HealthPerSecondFor20s.asset
+    hash: 7068423C60528A52EBA5DAA39ADC9E34C4C9E2F2C0E85B733BB5A68BD1792B37
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/HideRarityBorders.asset
+    hash: CE5699C63D836F082B493A9B6D250B4D35323DAE0DF2C9800EF670DC28D51397
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/Immunity.asset
+    hash: 52E07768DCD4A20C24C1CCB9D5ACEBDEFEC4198F4E94FB364764A417D5267C38
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/Ingredients.asset
+    hash: 613F2944431E5A5798D88E521B18BE5D76B1F2066054074604B584DA04D93BD8
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/InstantCooking.asset
+    hash: 16BB09FE1660055F93AA778C4643786313FEA74AE66D4EF1D71D5DFE5F8F7584
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/InstantFood.asset
+    hash: E031458C5BA449277A8A9BA43CB68C4E743DE83F5E32D34CCE8E2A96E20F34F9
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/KnockbackChance.asset
+    hash: 876561BF8DF58995DB6F14734D7B72A96A4EDA125B1A992DE55F49C6894A8CAA
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/LessFoodDrainedWhenRunning.asset
+    hash: E6B4FE433717E9969F45AD0765067E13B492EA9B0F34924F692DE6FC6C83F1C8
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/LifeOnMeleeHit.asset
+    hash: A9699279FDBB75DC427F22D1451171B126A8C8BD1B862864436B91FD61B3B232
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/MagicBarrier.asset
+    hash: DBCAC0ADF06A36CB51F152D382BEA3397D06F395E4710C5A5523B34AEF161F0B
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/MagicDamage.asset
+    hash: 1302E11774B6B673D999A2C8A03A072F4DE9B9549E5576B4CDCEDFBECDD51495
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/ManaPerSecond.asset
+    hash: A7590AA4F324B584B4EEB1C40A75E993EA8F3D129476645B919BBCBA9120C9D4
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/MaxCookingQuality.asset
+    hash: 80012FF7D7B34AF1C8F0D58D8CB4337CF4DBAE15727F55ED8E81DC7984486BB3
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/MaxMana.asset
+    hash: 618A8F909213528D825F40D8E640439574F725E21B6BC8EC21951BC547F6C727
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/MeleeAndRangeAttackSpeed.asset
+    hash: 5F14CE28E4B0DBEDA2129DE489625F9462935E2C062EA709C7F7FEF7C62564C0
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/MeleeDamage.asset
+    hash: 54CD2380EEF6A4E1895C8C4AA3AD8D004F1B83E174892F9A6CFCBDC9F1F05446
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/MiningDamage.asset
+    hash: B3D65E3D09F1E99FE0F5A3C8B7EE86D535CDBA024BFC2683F1B4255BA7611514
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/MiningSpeed.asset
+    hash: 459D044E2DD3BA0170B4FA7B590CF5F26290AC13CAC4127FE5EE68144CDC46B8
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/MinionAttackSpeed.asset
+    hash: 04C67E37467CDB25257C88C6B3432C972CEAA8238C72B05638DA17B34E598A56
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/MinionCritHitChance.asset
+    hash: 0FD01EA43BE37BC3CF6E9188BBD175D62A513C70E858B23B19A40715756E6F40
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/MinionDamage.asset
+    hash: E2F67A899A22E7AC7F1E9A708072D68EB457032C0D1A94C20AA513D21FD52D7A
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/MoreHealingFromHealthOverTime.asset
+    hash: 553139E46A8344F8ED61D2DD004A8430E1B37C38D678D055F1B84288E15FF7FA
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/MoveSpeed.asset
+    hash: F1B7FCC8171E07AF41B23AC6098001E7336C88B86293C283028CD98581981FE7
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/Percent.asset
+    hash: 18DD1D541F912F93EB27DE5A3EEF56C09004B2BEABB1BD3717106DB281DD97B8
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/PermanentMaxHealth.asset
+    hash: B73DC73B9CDF876E36903D321746C9754226C0625E07938EC2A76CF8CE0F9AD6
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/PurpleGlow.asset
+    hash: 5167DB6E3C9DCA3CA75AD5A510293357925AAD375DA7FC0D0C201326FBFEE706
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/RangeAttackSpeed.asset
+    hash: C9833ED2F42959F8E7C27A65F04313B6FA66A92EE37DE6002748049187879EDC
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/RangeDamage.asset
+    hash: E3CE5AD269DE2B4044344939B70B9E7E0C75A44D1A756CB39A65CEDE259A6E72
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/Recipes.asset
+    hash: EA4B047BB0BD3AB66862D1FCCC5676E23BF015D94881E37530050D113729DCF9
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/TemporaryMaxHealth.asset
+    hash: 795319F767781A43C4FEB13231989DA6447265FF3CB1932B1F00EF5FC5D00353
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/ThornsDamage.asset
+    hash: 843947C0DF41F3DFCA66040B1B57711079165067E8AF92B19C3041CA2FFF2DFC
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/UnlockAllRecipes.asset
+    hash: 52628443340BB512CC3A46BDD42856B5EBFC81DC5B8577331506591705454881
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/Value.asset
+    hash: 125465CC12FF619666F01D155D444205894AD14CFD723596B9820E044EB5C3F7
+  - path: Assets/MasterCooking/Data/TextDataBlock/MasterCooking/YellowGlow.asset
+    hash: D90E9A4A0C4CCC42983617CC4BCF39D5FD2DA2B23B92A74FA0A9B1BFF18534A8
+  - path: Assets/MasterCooking/MasterCooking_Steam 1.asset
+    hash: F0280C7FD217251703A91E0CFD70ED6C04829A9BC07EE567ED9103AF519CE096
+  - path: Assets/MasterCooking/MasterCooking_Steam.asset
+    hash: 45D61D052960F2776FAA63D1E74A81AD539737825A6A872D5081DB66203C4EA6
+  - path: Assets/MasterCooking/UI/MasterCooking.prefab
+    hash: 29CC41D5C3D31F21EBAB99FEA84B73FB774BEF8A4044110FEB5B0172F459469F
+  - path: Assets/MasterCooking/UI/MasterCookingSettings.asset
+    hash: D1931FC36C6E11E54391DE35299BCADC426DE25F563848D08F0894089B24CEAA
+  - path: Assets/MasterCooking/UI/MasterCookingStyles.uss
+    hash: 6C708AFD59EC4B9B5056AA01B056F431FDF5F825369D57F7DFE0224D7FFB213C
+  - path: Assets/MasterCooking/UI/MasterCookingUI.uxml
+    hash: 7C268D2D5C915D2211DC83F9D2E22E8CE07D55BFC56B2C186B5C673387043396
+  - path: Assets/MasterCooking/UI/UnityDefaultRuntimeTheme.tss
+    hash: E9DC481617C80EC10805DBE4EA8859B321A75A6A7B7E738874B843CD2F843B63
+  lastBuildLinux: 1

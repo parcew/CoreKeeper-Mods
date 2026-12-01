@@ -1,0 +1,67 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/MasterFishing/UI/MenuStyle.uss?fileID=7433441132597879392&amp;guid=94839089d7dc14845b1f1084bbcfc886&amp;type=3#MenuStyle" />
+    <ui:VisualElement name="Container" class="Container">
+        <ui:VisualElement name="SmallContainer" class="SmallContainer">
+            <ui:VisualElement name="Small-Title" class="Small-Title">
+                <ui:Label text="Master Fishing" class="Small-Title-Label" />
+            </ui:VisualElement>
+            <ui:VisualElement name="Small-Center" class="Small-Center">
+                <ui:VisualElement name="Small-Image" class="Small-Image" />
+                <ui:VisualElement name="Small-Button" class="Small-Button">
+                    <ui:Button text="Show" class="Small-Button-Action" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="Small-Data" class="Small-Data">
+                <ui:VisualElement name="Small-Details" class="Small-Details">
+                    <ui:VisualElement name="Small-Stats" class="Small-Stats">
+                        <ui:VisualElement class="Small-Stats-Row Small-Stats-Text Small-Stats-FullWidth">
+                            <ui:Label name="LastCatchValue" text="None" class="Small-Stats-Centered-Value" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="Small-Stats-Row" class="Small-Stats-Row Small-Stats-Text">
+                            <ui:Label name="Catches" text="Catches" class="Small-Stats-Label" />
+                            <ui:Label name="CatchesValue" text="0" class="Small-Stats-Value" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="Small-Stats-Row" class="Small-Stats-Row Small-Stats-Text">
+                            <ui:Label name="Time" text="Time" class="Small-Stats-Label" />
+                            <ui:Label name="TimeValue" text="00:00" class="Small-Stats-Value" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="Small-Stats-Row" class="Small-Stats-Row Small-Stats-Text">
+                            <ui:Label name="Events" text="Events" class="Small-Stats-Label" />
+                            <ui:Label name="EventsValue" text="0" class="Small-Stats-Value" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="Small-Stats-Row" class="Small-Stats-Row Small-Stats-Text">
+                            <ui:Label name="BonusExp" text="Bonus Exp" class="Small-Stats-Label" />
+                            <ui:Label name="BonusExpValue" text="0" class="Small-Stats-Value" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="Small-Info" class="Small-Info">
+                        <ui:Button text="Open Encyclopedia" class="Small-Button-Action Small-Info-Button" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        
+        <ui:VisualElement name="Encyclopedia" class="Encyclopedia menu-central-hidden">
+            <ui:VisualElement class="Encyclopedia-Top-Bar">
+                <ui:Label name="ModTitle" class="ModTitle" />
+                <ui:VisualElement name="CloseEncyclopediaBtn" class="Encyclopedia-Close-Button">
+                    <ui:Label text="X" class="Encyclopedia-Close-Text" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="Encyclopedia-Main-Container">
+                <ui:VisualElement class="Encyclopedia-Buttons-Panel">
+                    <ui:VisualElement name="Tabs-Bar" style="flex-grow: 1; width: 100%;" />
+                </ui:VisualElement>
+                <ui:VisualElement class="Encyclopedia-List-Panel">
+                    <ui:VisualElement class="Encyclopedia-Custom-Header">
+                        <ui:Label text="Name" class="Enc-Header-Text-Name" />
+                        <ui:Label text="Chance" class="Enc-Header-Text-Chance" />
+                    </ui:VisualElement>
+                    <ui:ScrollView name="Items-Scroll-Container" class="Encyclopedia-Items-Scroll" scroll-view-mode="Vertical" show-vertical-scroller="Always">
+                    </ui:ScrollView>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

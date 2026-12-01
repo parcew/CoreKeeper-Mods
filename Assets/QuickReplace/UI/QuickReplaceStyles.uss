@@ -1,0 +1,65 @@
+.notification-container {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.notification {
+    flex-direction: row;
+    align-items: center;
+    background-color: rgba(20, 15, 10, 0.95);
+    border-width: 1px;
+    border-color: rgb(215, 175, 105);
+    border-radius: 6px;
+    padding: 12px 22px;
+    opacity: 0;
+    scale: 0.9;
+    transition-property: opacity, scale;
+    transition-duration: 0.25s;
+    transition-timing-function: ease-out;
+}
+
+.notification-visible {
+    opacity: 1;
+    scale: 1;
+}
+
+.notification-hidden {
+    opacity: 0;
+    scale: 0.95;
+    transition-duration: 0.3s;
+    transition-timing-function: ease-in;
+}
+
+.notification-icon {
+    width: 32px;
+    height: 32px;
+    margin-right: 10px;
+    -unity-background-scale-mode: scale-to-fit;
+    flex-shrink: 0;
+}
+
+.notification-icon.normal {
+    background-image: url("project://database/Assets/QuickReplace/Art/me.png?fileID=2800000&guid=09a84a936e37aa94cae957a6d3da6d17&type=3#me");
+}
+
+.notification-icon.replace {
+    background-image: url("project://database/Assets/QuickReplace/Art/inter.png?fileID=2800000&guid=772df59b47b93e64899b9e99f954b112&type=3#inter");
+}
+
+.notification-icon.add {
+    background-image: url("project://database/Assets/QuickReplace/Art/mas.png?fileID=2800000&guid=016ea66254a026442b033c8530063856&type=3#mas");
+}
+
+.notification-label {
+    font-size: 20px;
+    color: rgb(255, 240, 200);
+    -unity-font-style: bold;
+    white-space: nowrap;
+    -unity-font-definition: url("project://database/Assets/QuickReplace/Art/Inter.ttf?fileID=12800000&guid=41853cdba8a222c40a498ce4730b5305&type=3#Inter");
+}

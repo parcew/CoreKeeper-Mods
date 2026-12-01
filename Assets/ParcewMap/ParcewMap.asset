@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: ParcewMap
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 61fbe9370cf8447d8f6b30345356e074
+    name: ParcewMap
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 0
+    files:
+    - path: Bundles/ParcewMap_Windows.assetbundle
+      guid: 
+    - path: Bundles/ParcewMap_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/ParcewMap_Linux.assetbundle
+      guid: 
+    - path: Bundles/ParcewMap_Linux.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\ParcewMap
+  forceReimport: 1
+  buildBundles: 0
+  cacheBundles: 0
+  buildLinux: 0
+  assets:
+  - path: Assets/ParcewMap/Data/ParcewMap.asset
+    hash: DBD9BC796F172899CC3406F3852DC9E637ED168861ECBE2FA793D902622F4859:dbc24316326b79d5391b8256ccb3679d
+  - path: Assets/ParcewMap/Saves/servermaps/0.mapparts.gzip
+    hash: 305EBF547846E66F39D2227844B77B1C282BFB39A57057F3B048E007BD79C7B6:72dcfddf53b6512627eeb5b9e47119a3
+  - path: Assets/ParcewMap/Saves/worldgenparams/0.json
+    hash: 649B70E299DA0252A85F344EC2DC7CD2C5FEA5CE591304A843E80435B739676C:0a6d13a6d5c7a1e8242e204e8c6f1cfb
+  - path: Assets/ParcewMap/Saves/worldinfos/0.worldinfo
+    hash: 4310E74D570D1FBBC4E4876CE7605A3F690D97AEB7844808D4A786FD106E9656:e228ac486d8b3927c3f1e8004f28de30
+  - path: Assets/ParcewMap/Saves/worlds/0.world.gzip
+    hash: F11C7A428A497822E81068419ACF72078B8E177934F7EB8BC6C3508570E49A99:41d0e2e506e4707c3b9ce80cdd69d0b7
+  lastBuildLinux: 1

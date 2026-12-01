@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: NeverDark
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 14e21e22bf3d4187bad0c397db1fb0f2
+    name: NeverDark
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 0
+    files:
+    - path: Scripts/Patches/AlwaysBrightPatch.cs
+      guid: 7296b1aaa9a6c5242af113ad28ac4b39
+    - path: Scripts/NeverDarkMod.cs
+      guid: 72dbd9b8760b6d345bba34f1cd8c2179
+    - path: Scripts/Config/NeverDarkConfig.cs
+      guid: 22fdbde709b740a4a9b4bac6e9198c9e
+    - path: Scripts/Commands/NeverDarkCommands.cs
+      guid: 51f9bbb46555d61488809749109a5db6
+    - path: Bundles/NeverDark_Windows.assetbundle
+      guid: 
+    - path: Bundles/NeverDark_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/NeverDark_Linux.assetbundle
+      guid: 
+    - path: Bundles/NeverDark_Linux.assetbundle.manifest
+      guid: 
+    dependencies:
+    - modName: CoreLib
+      required: 1
+  modPath: Assets\NeverDark
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/NeverDark/Data/NeverDark.asset
+    hash: 0D1639BE21E087811D9C1A082DE4A83EB9409B0F1FB0A652A868D2F8FA234782
+  - path: Assets/NeverDark/Data/TextDataBlock/ControlMapper/NeverDarkCategory.asset
+    hash: 6E7EB74BE18FD3A7148D5D1496D46F6E328A2FEDC81E42C077524F3B58418F33
+  - path: Assets/NeverDark/Data/TextDataBlock/ControlMapper/NeverDarkDescription.asset
+    hash: 69B4E33D8DD6534913D17B29FA1C8FDAD256DC60E248DEB429CF1253C3BAAE26
+  - path: Assets/NeverDark/Data/TextDataBlock/ToggleNeverDarkPC.asset
+    hash: DAE0EC5466BB84896C5491DAB0B3550C3DF82471BE3E7269B63C13B0DAD8D812
+  - path: Assets/NeverDark/Shaders/AddWhiteMaterial.mat
+    hash: 93E174233F0F78A4C22F738C9374DF3BBA220DBDC4AF1301B82CC37A25992561
+  - path: Assets/NeverDark/Shaders/AddWhiteShader.shader
+    hash: 7F2BF379183C2139ECE30DB270E1081E733110F6DC72680BC7449C7CD6C3AFD4
+  lastBuildLinux: 1

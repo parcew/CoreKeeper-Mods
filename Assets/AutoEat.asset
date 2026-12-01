@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: AutoEat
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 7023dc0d4c5046d1acb785de389ba848
+    name: AutoEat
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Utilities/VisualCooldownTimer.cs
+      guid: 0c9b36f0af7a3d243ab419ce7a41b638
+    - path: Scripts/Systems/Server/AutoEatServerSystem.cs
+      guid: 22e5d9b3c8fba6c45b6d16d9817e9d25
+    - path: Scripts/Systems/Client/AutoEatClientSystem.cs
+      guid: b3905b0e89ddfc04490eadc6ada94682
+    - path: Scripts/Patches/HotbarCooldownPatch.cs
+      guid: 536e9fe87d539784da27e7b2496af30b
+    - path: Scripts/Components/AutoEatRpc.cs
+      guid: 40198a9a568841a498614aa9068aad80
+    - path: Scripts/Commands/AutoEatCommands.cs
+      guid: d8c4236455b315e48a70f72007a88706
+    - path: Scripts/AutoEatMod.cs
+      guid: bf6482e53a3b4df47a08d6de05af9a77
+    - path: Scripts/Generated/AutoEatClientSystem__System_14608341390.g.cs
+      guid: 
+    - path: Scripts/Generated/AutoEatServerSystem__System_12907194510.g.cs
+      guid: 
+    - path: Scripts/Generated/AutoEat.Components_AutoEatRpcCommandSerializer.cs
+      guid: 
+    - path: Bundles/AutoEat_Windows.assetbundle
+      guid: 
+    - path: Bundles/AutoEat_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/AutoEat_Linux.assetbundle
+      guid: 
+    - path: Bundles/AutoEat_Linux.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\AutoEat
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/AutoEat/AutoEat_Steam.asset
+    hash: E630E351EE1AD9EAC530F1C95C98F838CE8E92A0CF0CFEE537B2DAB2C7F0DD65
+  - path: Assets/AutoEat/Data/AutoEat.asset
+    hash: BD9B5C8AFCF324C9A86D72B1EE9D87DF74FAD9CD5007C23F2955F66D9DE4B8B3
+  lastBuildLinux: 1

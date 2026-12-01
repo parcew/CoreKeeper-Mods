@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: Extra Pouches
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 9a42562614df436bb06b3f91d97bd424
+    name: Extra Pouches
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/UI/PouchUIManager.cs
+      guid: 1d23b15eacede944baa9961a6a83e744
+    - path: Scripts/Pooling/ExtraPouchesPooling.cs
+      guid: 832e12c4a3229754f977d266d8663b60
+    - path: Scripts/Modifiers/PouchPrefabModifier.cs
+      guid: 8ed23a5c8288572499a82dbf3dc2b98a
+    - path: Scripts/ExtraPouchesMod.cs
+      guid: 4c8022c2c1d1d2c4694d08c478cd3555
+    - path: Scripts/Config/PouchConfig.cs
+      guid: 33f68e3b547e8c44ebb66cac2f87c373
+    - path: Bundles/Extra Pouches_Windows.assetbundle
+      guid: 
+    - path: Bundles/Extra Pouches_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/Extra Pouches_Linux.assetbundle
+      guid: 
+    - path: Bundles/Extra Pouches_Linux.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\Extra Pouches
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/Extra Pouches/Art/ArtPouch.png
+    hash: CF5E406D391F382BABC1A23C53005E36E73B13B1008BD2428C307BCDCB99A344
+  - path: Assets/Extra Pouches/Art/ArtPouch_Small.png
+    hash: 77E5098255D6697B52B8C91B7C4A95AA7AB03AB5C7DC4E0A88BDE907C6F05DBB
+  - path: Assets/Extra Pouches/Art/ArtPouchSlotIcon.png
+    hash: 8EF64013E9D9CA55E5501F96054E8C1CA6AB229FDD090CEC44543FEF89DDF658
+  - path: Assets/Extra Pouches/Art/CircuitryPouch.png
+    hash: 7F17695246CB7A4E03FFEC8B9F877001174F482A630870B9CB93034BA23C3841
+  - path: Assets/Extra Pouches/Art/CircuitryPouchSlotIcon.png
+    hash: CF632071E65DA6B6EC5E95929BA5148D4392A92940FE2BB32919176FE4855FC7
+  - path: Assets/Extra Pouches/Art/CirtuitryPouch_Small.png
+    hash: CB6BE12799B13F2E4084CE0664E45EAAE4FCDE7BC9DE0B5E68E226B2D4221FFB
+  - path: Assets/Extra Pouches/Art/ExplosivePouch.png
+    hash: 4A37146636994229168AD92675A3642960EA719CF3620CC722DE49F6068AFE3C
+  - path: Assets/Extra Pouches/Art/ExplosivePouch_Small.png
+    hash: 012AE4B08C6EAB651AA7A7BE9F47699A2D393856997528107FD23EBDF5D80906
+  - path: Assets/Extra Pouches/Art/ExplosivePouchSlotIcon.png
+    hash: 4561D121D8C9D7059A96F95006992C1CAE069D40726371BE250327D3AC87BF3F
+  - path: Assets/Extra Pouches/Art/FoodPouch.png
+    hash: 37731B549DD15A62C21FF258AB404FECE920113785191AD1A1ABD8CCE615035F
+  - path: Assets/Extra Pouches/Art/FoodPouch_Small.png
+    hash: 0775D464B8F996AD73D72D16F7782D6462306E17E9307CEBFF12A17FDA18DF2B
+  - path: Assets/Extra Pouches/Art/FoodPouchSlotIcon.png
+    hash: 8BF789C7E4FDE841E22B79FA0FF7A560232A7F92B7804DCDE8F0A5CD1D47DA9F
+  - path: Assets/Extra Pouches/Data/Extra Pouches.asset
+    hash: 3106DDD6054CD7CE9DD683EE4A868487A09F6AF1E44FDFA4F311D3BC097F42D7
+  - path: Assets/Extra Pouches/Data/TextDataBlock/Items/LargeArtPouch.asset
+    hash: 3A77A97050EE47646ACDCFA2D6C63D8A9730D39C7B73D3387CE2CEFF658026FA
+  - path: Assets/Extra Pouches/Data/TextDataBlock/Items/LargeCircuitryPouch.asset
+    hash: 10FF711BFF76FE470B245D5DCF59EE2025F663DCF0AA73D051CC24AE13234EAA
+  - path: Assets/Extra Pouches/Data/TextDataBlock/Items/LargeExplosivePouch.asset
+    hash: 0E8E40A7841E3B1DD1135E3560B2A16E6856752D60E0D7545AB92F27CE707775
+  - path: Assets/Extra Pouches/Data/TextDataBlock/Items/LargeFoodPouch.asset
+    hash: E474309E2634B66354860DB575D64755E3275759C2DB21C32D70E650D8B13D06
+  - path: Assets/Extra Pouches/Prefab/LargeArtPouch.prefab
+    hash: 46CB45C3FC238C6006C8FC643A8E4AF39895CED5AFFFFEDA6589DA56A5D33D4B
+  - path: Assets/Extra Pouches/Prefab/LargeCircuitryPouch.prefab
+    hash: 23A72172A5BE87AC787843493B338BBDB125260C865EE82CCB203F5AC8CB9BFB
+  - path: Assets/Extra Pouches/Prefab/LargeExplosivePouch.prefab
+    hash: 64C8F3CB0522C38A5162A5494698937B089A76E513D9F06650F0D122F606C6A8
+  - path: Assets/Extra Pouches/Prefab/LargeFoodPouch.prefab
+    hash: AF474A92C48BB43722D7BEF65C5F7A6841813CEB5D0E09E92B2A60674D546905
+  lastBuildLinux: 1

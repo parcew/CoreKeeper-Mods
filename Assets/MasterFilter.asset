@@ -1,0 +1,132 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: MasterFilter
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 5eddb13c6e91408c8869efee2903bfee
+    name: MasterFilter
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Utilities/ReflectionExtensions.cs
+      guid: e06884751df04eb40998dbba8551d968
+    - path: Scripts/Utilities/MultiFilterLogic.cs
+      guid: 657cf0eac14be394e80a5b281cca5f7f
+    - path: Scripts/Utilities/FilterConflictChecker.cs
+      guid: ee27253d4a2b56945a1c69b255ee08eb
+    - path: Scripts/UI/MasterFilterUI.cs
+      guid: 9eb375b71a4b0c741a9e051d84db80a3
+    - path: Scripts/UI/MasterFilterSlotUI.cs
+      guid: 0d6c134465ee20f4881965b9f1644ba1
+    - path: Scripts/UI/ElectricityIconUI.cs
+      guid: 888821f17ad1c8244ba5251be22a7075
+    - path: Scripts/Systems/MultiFilterRPCServerSystem.cs
+      guid: f73022d0ca0c053449b55d95d76837fd
+    - path: Scripts/Systems/MultiFilterResponseClientSystem.cs
+      guid: f367a0e305118a945a981dffebb3f91b
+    - path: Scripts/Systems/MultiFilterRequestServerSystem.cs
+      guid: 0bb01e11e17227848a73eb237cfd4175
+    - path: Scripts/Systems/MultiFilterInitializationSystem.cs
+      guid: 44a807ab663455045920ccbfb9553a80
+    - path: Scripts/Systems/MultiFilterBlockNativePickupSystem.cs
+      guid: 8fbc792f74949474dae2f1d6f9a38f86
+    - path: Scripts/Systems/MultiFilterAutomationSystem.cs
+      guid: 74eea4bcdf0c5e04e916e2306c1df419
+    - path: Scripts/Persistence/MultiFilterCodec.cs
+      guid: 22ed0d9d25ae32b4da3b9466c27282af
+    - path: Scripts/Patches/VisualsPatch.cs
+      guid: dc7a6be1c93c825488938df83c986370
+    - path: Scripts/Patches/UIMouseCursorPatch.cs
+      guid: 3787f93bc3bc7544b9c4765550753428
+    - path: Scripts/Patches/MasterFilterUIPatches.cs
+      guid: 9a16c0e22b007754eb5e991d2a2a9b65
+    - path: Scripts/Patches/FilterPickingPatch.cs
+      guid: 6e79e4f90ed0c8a49b60bd6db6837b08
+    - path: Scripts/Patches/FilteringUIPatch.cs
+      guid: 8115fad535c85084284c860a0d452aa9
+    - path: Scripts/MasterFilterMod.cs
+      guid: 0284b4ede64f51446af6e6be1c69ccb7
+    - path: Scripts/Handlers/FilterPickingHandler.cs
+      guid: 431ef5ec34c950041be0220d597b33d0
+    - path: Scripts/Components/RequestMultiFilterRPC.cs
+      guid: 29b57da282726a24682e7c05d582e8f5
+    - path: Scripts/Components/MultiFilterUpdateRPC.cs
+      guid: 9d1e2ba4ccc49ac42b87cb2c0c160a30
+    - path: Scripts/Components/MultiFilterResponseRPC.cs
+      guid: 13921973a8be271438b4800cde4bea4f
+    - path: Scripts/Components/MultiFilterCD.cs
+      guid: a7874c3e334e4c240adc3348e224257d
+    - path: Scripts/Authoring/MultiFilterAuthoringInitializer.cs
+      guid: 37917bab20af1dc469c0a955f8f494b8
+    - path: Scripts/Generated/MultiFilterAutomationSystem__System_5803091220.g.cs
+      guid: 
+    - path: Scripts/Generated/MultiFilterBlockNativePickupSystem__System_6389525170.g.cs
+      guid: 
+    - path: Scripts/Generated/MultiFilterInitializationSystem__System_9749774930.g.cs
+      guid: 
+    - path: Scripts/Generated/MultiFilterRequestServerSystem__System_20104522490.g.cs
+      guid: 
+    - path: Scripts/Generated/MultiFilterResponseClientSystem__System_11408528710.g.cs
+      guid: 
+    - path: Scripts/Generated/MultiFilterRPCServerSystem__System_15192520890.g.cs
+      guid: 
+    - path: Scripts/Generated/MasterFilter.Components_MultiFilterResponseRPCCommandSerializer.cs
+      guid: 
+    - path: Scripts/Generated/MasterFilter.Components_MultiFilterUpdateRPCCommandSerializer.cs
+      guid: 
+    - path: Scripts/Generated/MasterFilter.Components_RequestMultiFilterRPCCommandSerializer.cs
+      guid: 
+    - path: Bundles/MasterFilter_Windows.assetbundle
+      guid: 
+    - path: Bundles/MasterFilter_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/MasterFilter_Linux.assetbundle
+      guid: 
+    - path: Bundles/MasterFilter_Linux.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\MasterFilter
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/MasterFilter/Art/colorpicker_filtering_icon.png
+    hash: DC8105271CA4592E8E64D1A497D26E55E9E337378DDBFD27E5B200B6EC518895:5b5f2cb7e58e59ad924725cae7608572
+  - path: Assets/MasterFilter/Art/colorpicker_filtering_icon_n.png
+    hash: B4F33B734F507D095D7C0E972C004CB749399A9752E45FED2DA490B4D370A31C:4a9d77fddd555e6192b04a2ad1dffdb8
+  - path: Assets/MasterFilter/Art/colorpicker_filtering_silhouette_icon.png
+    hash: D08D1E8EE621530680866213F0C67E82ACC9A4C0486C2973035BF063CF53FDF4:373c408834c10d71b68eea92106470b4
+  - path: Assets/MasterFilter/Art/crafting_ui_hand.png
+    hash: CAB2C21112F90DEDFF8A89E5D296C7BA08EB312C9994A49716D93178EB3546FC:e12b2b9937cd2cf65021831256f6e4e4
+  - path: Assets/MasterFilter/Art/ele.png
+    hash: F707711D16A504EE88E8154B1C2DEB592185460D051DA5DBEBF05D78774AABB2:a6557b4e4718856b0eb7048b5908d0c6
+  - path: Assets/MasterFilter/Art/eraser_icon.png
+    hash: 538B1AFABD81C7F546BDB56D8A045FD576348B6F2B678243DCF0033F1E7F193C:bb16554a1de0e4b9b97518ff946d8e9d
+  - path: Assets/MasterFilter/Art/filterPicker_iconN.png
+    hash: C1F8074BA205F20706160730A335DC0F7701D0E47191CA7530FB721DA5AA15A6:2205f085d37a9ffaa670c89d913f0954
+  - path: Assets/MasterFilter/Art/trashcan_ui.png
+    hash: 712D38A973FF37F514CA5DA3890708152831570FD87A08FD577F6348C5AFD790:cfd073a11d7c8540c4dd0c337b7b0129
+  - path: Assets/MasterFilter/Data/MasterFilter.asset
+    hash: 5197FECFA1E0D74B59F58AE52C393253B10ECE4C732FDB73F76F4C34D0981F22:b1234d5dd5ed2a0367844e26f71df57c
+  - path: Assets/MasterFilter/Data/SpriteAsset/filterPicker_iconN.asset
+    hash: 452EEABB1DC7601B137D1949F60D514F150192B03965516CC6FADB8B8CF33D68:62e91b223997f16e6f3c5226c0723ea0
+  - path: Assets/MasterFilter/description.txt
+    hash: 0600013A29DCD1637B042E6B42CBFC731E3A73F2CD73F4A7BD4D27836D21B9DE:a5a5731a95799293f847808fe7dcacac
+  - path: Assets/MasterFilter/UI/MasterFilterUI.prefab
+    hash: 79C4C02A37D8F31474F14483E02C709B52891227F19766098CE8A8B7007FFC6B:fac7e3df6eb5c41564cdc9507a326e94
+  lastBuildLinux: 1

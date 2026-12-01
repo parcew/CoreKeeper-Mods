@@ -1,0 +1,143 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/MasterCooking/UI/MasterCookingStyles.uss?fileID=7433441132597879392&amp;guid=57a0e9713d14e3e448e84072308929dc&amp;type=3#MasterCookingStyles" />
+    <ui:VisualElement name="MainContainer" class="MainContainer" style="-unity-slice-scale: 1px;">
+        <ui:VisualElement name="TopContainer" class="TopContainer">
+            <ui:Button name="BtnHealth" class="TopCategoryTab TabHealth TabActive">
+                <ui:VisualElement class="TabIconShadow" />
+                <ui:VisualElement name="Icon" class="TabIcon" />
+            </ui:Button>
+            <ui:Button name="BtnMagic" class="TopCategoryTab TabMagic">
+                <ui:VisualElement class="TabIconShadow" />
+                <ui:VisualElement name="Icon" class="TabIcon" />
+            </ui:Button>
+            <ui:Button name="BtnDefense" class="TopCategoryTab TabDefense">
+                <ui:VisualElement class="TabIconShadow" />
+                <ui:VisualElement name="Icon" class="TabIcon" />
+            </ui:Button>
+            <ui:Button name="BtnOffense" class="TopCategoryTab TabOffense">
+                <ui:VisualElement class="TabIconShadow" />
+                <ui:VisualElement name="Icon" class="TabIcon" />
+            </ui:Button>
+            <ui:Button name="BtnUtility" class="TopCategoryTab TabUtility">
+                <ui:VisualElement class="TabIconShadow" />
+                <ui:VisualElement name="Icon" class="TabIcon" />
+            </ui:Button>
+            <ui:Button name="BtnFavorites" class="TopCategoryTab TabFavorites">
+                <ui:VisualElement class="TabIconShadow" />
+                <ui:VisualElement name="Icon" class="TabIcon" />
+            </ui:Button>
+            <ui:Button name="BtnSettings" class="TopCategoryTab TabSettings">
+                <ui:VisualElement class="TabIconShadow" />
+                <ui:VisualElement name="Icon" class="TabIcon" />
+            </ui:Button>
+        </ui:VisualElement>
+        <ui:VisualElement name="BookBody" class="BookBody">
+            <ui:VisualElement name="LeftContainer" class="LeftContainer">
+                <ui:VisualElement name="SubCategoryStaticContainer" class="SubCategoryStaticContainer">
+                    <ui:ScrollView name="SubCategoryScroll" mode="Vertical" class="SubCategoryScroll subcategory-scroll" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="RightContainer" class="RightContainer">
+                <ui:VisualElement name="TitleFilterRow" class="GridTitleRow">
+                    <ui:Label name="IngredientsTitleLabel" text="INGREDIENTS" class="GridTitleHeader" />
+                    <ui:VisualElement name="FilterButtonsGroup" class="FilterButtonsGroup">
+                        <ui:VisualElement name="FilterDiscoveredBtn" tooltip="Show only undiscovered recipes" class="FilterBtn">
+                            <ui:VisualElement class="FilterIcon FilterIconDiscovered" />
+                            <ui:VisualElement class="FilterHighlight" />
+                            <ui:VisualElement class="FilterActiveBorder" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="FilterIngredientsBtn" tooltip="Show only recipes you have ingredients for" class="FilterBtn">
+                            <ui:VisualElement class="FilterIcon FilterIconIngredients" />
+                            <ui:VisualElement class="FilterHighlight" />
+                            <ui:VisualElement class="FilterActiveBorder" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="IngredientsRow" class="IngredientsStaticRow" />
+                <ui:VisualElement name="RecipesTitleRow" class="GridTitleRow">
+                    <ui:Label text="RECIPES" name="RecipesTitleLabel" class="GridTitleHeader" />
+                    <ui:Label name="RecipeCounterLabel" text="0/0" class="RecipeCountLabel FontNumbers" />
+                </ui:VisualElement>
+                <ui:ScrollView name="RecipesGrid" mode="Vertical" class="RecipesGrid vertical-grid-scroll" />
+                <ui:VisualElement name="SettingsContainer" class="SettingsContainer" visible="false">
+                    <ui:VisualElement class="SettingsRow">
+                        <ui:Toggle name="ToggleInstantCooking" class="SettingsToggle" />
+                        <ui:Label name="LabelInstantCooking" class="SettingsLabel" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="SettingsRow">
+                        <ui:Toggle name="ToggleHideRarity" class="SettingsToggle" />
+                        <ui:Label name="LabelHideRarity" class="SettingsLabel" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="SettingsRow">
+                        <ui:Toggle name="ToggleMaxCookingQuality" class="SettingsToggle" />
+                        <ui:Label name="LabelMaxCookingQuality" class="SettingsLabel" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="SettingsRow">
+                        <ui:Toggle name="ToggleInstantFood" class="SettingsToggle" />
+                        <ui:Label name="LabelInstantFood" class="SettingsLabel" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="SettingsRow">
+                        <ui:Toggle name="ToggleCookingExpMultiplier" class="SettingsToggle" />
+                        <ui:Label name="LabelCookingExpMultiplier" class="SettingsLabel" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="SettingsRow">
+                        <ui:Toggle name="ToggleUnlockAllRecipes" class="SettingsToggle" />
+                        <ui:Label name="LabelUnlockAll" class="SettingsLabel" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="CreditsContainer" class="CreditsContainer">
+                        <ui:Label text="Inspired by the outstanding cooking spreadsheet by Zero Gravitas." class="CreditsText CreditsMainText" />
+                        <ui:Label text="Thank you for the countless hours you've dedicated to creating resources that benefit the entire Core Keeper community." class="CreditsText CreditsSubText" />
+                        <ui:Label text="Published with permission. Currently maintained by Aldria &amp; Ninakor." class="CreditsText CreditsSubText" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="IngredientTooltip" visible="false" class="CustomTooltip RecipeTooltipStyle">
+            <ui:VisualElement class="TooltipHeader">
+                <ui:VisualElement name="TooltipIcon" class="TooltipIcon" />
+                <ui:Label name="TooltipName" class="RecipeTitle" />
+                <ui:VisualElement name="IngredientFixedIcon" class="RecipeTooltipIcon" />
+            </ui:VisualElement>
+            <ui:Label name="TooltipCategory" class="TooltipSectionHeader" />
+            <ui:Label name="TooltipStatValue" class="TooltipStatLine FontNumbers" />
+            <ui:Label name="TooltipDuration" class="TooltipStatLine FontNumbers" />
+        </ui:VisualElement>
+        <ui:VisualElement name="RecipeTooltip" visible="false" class="CustomTooltip RecipeTooltipStyle">
+            <ui:VisualElement class="TooltipHeader">
+                <ui:Label name="RecipeTooltipName" class="RecipeTitle" />
+                <ui:VisualElement name="RecipeTooltipIcon" class="TooltipIcon RecipeTooltipIcon" />
+            </ui:VisualElement>
+            <ui:Label name="WhenEatenHeader" class="TooltipSectionHeader" />
+            <ui:VisualElement name="RecipeBenefitsContainer" class="RecipeBenefitsContainer" />
+            <ui:Label name="PermanentWhenEatenHeader" class="TooltipSectionHeader" />
+            <ui:VisualElement name="PermanentBenefitsContainer" class="RecipeBenefitsContainer" />
+            <ui:Label name="IngredientsHeader" class="TooltipSectionHeader" />
+            <ui:VisualElement class="IngredientRow">
+                <ui:VisualElement class="IngredientLeftGroup">
+                    <ui:VisualElement class="IngredientIconWithOverlay">
+                        <ui:VisualElement name="Ingredient1Icon" class="TooltipSmallIcon" />
+                        <ui:Label name="Ingredient1Availability" class="IngredientAvailability" />
+                    </ui:VisualElement>
+                    <ui:Label name="Ingredient1Name" class="TooltipIngredientName" />
+                </ui:VisualElement>
+                <ui:VisualElement class="IngredientRightGroup">
+                    <ui:VisualElement name="Ingredient1ChestIcon" class="ChestIcon" />
+                    <ui:Label name="Ingredient1Value" class="TooltipIngredientValue FontNumbers" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="IngredientRow">
+                <ui:VisualElement class="IngredientLeftGroup">
+                    <ui:VisualElement class="IngredientIconWithOverlay">
+                        <ui:VisualElement name="Ingredient2Icon" class="TooltipSmallIcon" />
+                        <ui:Label name="Ingredient2Availability" class="IngredientAvailability" />
+                    </ui:VisualElement>
+                    <ui:Label name="Ingredient2Name" class="TooltipIngredientName" />
+                </ui:VisualElement>
+                <ui:VisualElement class="IngredientRightGroup">
+                    <ui:VisualElement name="Ingredient2ChestIcon" class="ChestIcon" />
+                    <ui:Label name="Ingredient2Value" class="TooltipIngredientValue FontNumbers" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

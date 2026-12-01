@@ -1,0 +1,163 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2108018792, guid: e853a5af7d19630282ad0af7b5dabadc, type: 3}
+  m_Name: DecoHallDecorTable
+  m_EditorClassIdentifier: 
+  m_overload:
+    m_address:
+      m_low: 0
+      m_high: 0
+  m_address:
+    m_low: -7164070055800771049
+    m_high: -9068666617168254807
+  m_dynamicCollections:
+    m_list: []
+  m_localizedTexts:
+    keys:
+    - m_low: 8319415704751845611
+      m_high: -6023042414290333943
+    - m_low: -2957573344710624914
+      m_high: 6297677370195620808
+    - m_low: 681352171529052915
+      m_high: 2314507893210082619
+    - m_low: 6040640903323332866
+      m_high: 4472318406855671320
+    - m_low: 5554070574462901973
+      m_high: -3923471906115629047
+    - m_low: 4644340974835219079
+      m_high: -8672482724880852038
+    - m_low: -7722434995445778156
+      m_high: 2655981564484923289
+    - m_low: -2052239290651699458
+      m_high: -8389256263833660117
+    - m_low: 7851011593462244222
+      m_high: 4794823751170882376
+    - m_low: -998452581336238672
+      m_high: -1236628366252422438
+    - m_low: 555117963105384372
+      m_high: 3194402766475108890
+    - m_low: 7837645069971566515
+      m_high: 4238944138262099067
+    - m_low: 7031320391619404414
+      m_high: 5017443214120506826
+    values:
+    - m_language:
+        m_address:
+          m_low: 8319415704751845611
+          m_high: -6023042414290333943
+      title: Deco Hall
+      description: "\u88C5\u9970\u5DE5\u4F5C\u53F0\uFF0C\u62E5\u6709100\u591A\u79CD\u4EC5\u5728\u4E0D\u540C\u573A\u666F\u4E2D\u624D\u80FD\u627E\u5230\u7684\u53EF\u5236\u4F5C\u7269\u54C1\u3002"
+    - m_language:
+        m_address:
+          m_low: -2957573344710624914
+          m_high: 6297677370195620808
+      title: Deco Hall
+      description: "\u88DD\u98FE\u5DE5\u4F5C\u53F0\uFF0C\u64C1\u6709100\u591A\u7A2E\u50C5\u5728\u4E0D\u540C\u5834\u666F\u4E2D\u624D\u80FD\u627E\u5230\u7684\u53EF\u88FD\u4F5C\u7269\u54C1\u3002"
+    - m_language:
+        m_address:
+          m_low: 681352171529052915
+          m_high: 2314507893210082619
+      title: Deco Hall
+      description: Decoration workbench with 100+ craftable items only found in different
+        scenes.
+    - m_language:
+        m_address:
+          m_low: 6040640903323332866
+          m_high: 4472318406855671320
+      title: Deco Hall
+      description: "\xC9tabli de d\xE9coration avec plus de 100 objets fabriquables
+        trouvables uniquement dans diff\xE9rentes sc\xE8nes."
+    - m_language:
+        m_address:
+          m_low: 5554070574462901973
+          m_high: -3923471906115629047
+      title: Deco Hall
+      description: "Dekorationswerkbank mit \xFCber 100 herstellbaren Gegenst\xE4nden,
+        die nur in verschiedenen Schaupl\xE4tzen zu finden sind."
+    - m_language:
+        m_address:
+          m_low: 4644340974835219079
+          m_high: -8672482724880852038
+      title: Deco Hall
+      description: Banco da lavoro per decorazioni con oltre 100 oggetti creabili
+        trovabili solo in diverse scene.
+    - m_language:
+        m_address:
+          m_low: -7722434995445778156
+          m_high: 2655981564484923289
+      title: Deco Hall
+      description: "\u7570\u306A\u308B\u30B7\u30FC\u30F3\u3067\u306E\u307F\u898B\u3064\u304B\u308B100\u4EE5\u4E0A\u306E\u30AF\u30E9\u30D5\u30C8\u53EF\u80FD\u306A\u30A2\u30A4\u30C6\u30E0\u3092\u5099\u3048\u305F\u88C5\u98FE\u7528\u4F5C\u696D\u53F0\u3002"
+    - m_language:
+        m_address:
+          m_low: -2052239290651699458
+          m_high: -8389256263833660117
+      title: Deco Hall
+      description: "\uB2E4\uC591\uD55C \uC7A5\uBA74\uC5D0\uC11C\uB9CC \uBC1C\uACAC\uD560
+        \uC218 \uC788\uB294 100\uAC1C \uC774\uC0C1\uC758 \uC81C\uC791 \uAC00\uB2A5\uD55C
+        \uC7A5\uC2DD \uC544\uC774\uD15C\uC774 \uC788\uB294 \uC7A5\uC2DD \uC791\uC5C5\uB300."
+    - m_language:
+        m_address:
+          m_low: 7851011593462244222
+          m_high: 4794823751170882376
+      title: Deco Hall
+      description: "Bancada de decora\xE7\xE3o com mais de 100 itens fabric\xE1veis
+        encontrados apenas em diferentes cenas."
+    - m_language:
+        m_address:
+          m_low: -998452581336238672
+          m_high: -1236628366252422438
+      title: Deco Hall
+      description: "\u0412\u0435\u0440\u0441\u0442\u0430\u043A \u0434\u043B\u044F
+        \u0443\u043A\u0440\u0430\u0448\u0435\u043D\u0438\u0439 \u0441 \u0431\u043E\u043B\u0435\u0435
+        \u0447\u0435\u043C 100 \u0441\u043E\u0437\u0434\u0430\u0432\u0430\u0435\u043C\u044B\u043C\u0438
+        \u043F\u0440\u0435\u0434\u043C\u0435\u0442\u0430\u043C\u0438, \u043A\u043E\u0442\u043E\u0440\u044B\u0435
+        \u043C\u043E\u0436\u043D\u043E \u043D\u0430\u0439\u0442\u0438 \u0442\u043E\u043B\u044C\u043A\u043E
+        \u0432 \u0440\u0430\u0437\u043D\u044B\u0445 \u0441\u0446\u0435\u043D\u0430\u0445."
+    - m_language:
+        m_address:
+          m_low: 555117963105384372
+          m_high: 3194402766475108890
+      title: Deco Hall
+      description: "Banco de decoraci\xF3n con m\xE1s de 100 objetos fabricables
+        que solo se encuentran en diferentes escenas."
+    - m_language:
+        m_address:
+          m_low: 7837645069971566515
+          m_high: 4238944138262099067
+      title: Deco Hall
+      description: "\u0E42\u0E15\u0E4A\u0E30\u0E17\u0E33\u0E07\u0E32\u0E19\u0E15\u0E01\u0E41\u0E15\u0E48\u0E07\u0E17\u0E35\u0E48\u0E21\u0E35\u0E44\u0E2D\u0E40\u0E17\u0E21\u0E04\u0E23\u0E32\u0E1F\u0E15\u0E4C\u0E44\u0E14\u0E49\u0E01\u0E27\u0E48\u0E32
+        100 \u0E0A\u0E34\u0E49\u0E19 \u0E0B\u0E36\u0E48\u0E07\u0E1E\u0E1A\u0E44\u0E14\u0E49\u0E40\u0E09\u0E1E\u0E32\u0E30\u0E43\u0E19\u0E09\u0E32\u0E01\u0E15\u0E48\u0E32\u0E07\u0E46"
+    - m_language:
+        m_address:
+          m_low: 7031320391619404414
+          m_high: 5017443214120506826
+      title: Deco Hall
+      description: "\u0412\u0435\u0440\u0441\u0442\u0430\u043A \u0434\u043B\u044F
+        \u043F\u0440\u0438\u043A\u0440\u0430\u0441 \u0456\u0437 \u043F\u043E\u043D\u0430\u0434
+        100 \u0441\u0442\u0432\u043E\u0440\u044E\u0432\u0430\u043D\u0438\u043C\u0438
+        \u043F\u0440\u0435\u0434\u043C\u0435\u0442\u0430\u043C\u0438, \u044F\u043A\u0456
+        \u043C\u043E\u0436\u043D\u0430 \u0437\u043D\u0430\u0439\u0442\u0438 \u043B\u0438\u0448\u0435
+        \u0432 \u0440\u0456\u0437\u043D\u0438\u0445 \u0441\u0446\u0435\u043D\u0430\u0445."
+  m_localizationHint: 
+  m_prevImportPrimaryEntry:
+    m_language:
+      m_address:
+        m_low: 0
+        m_high: 0
+    title: Deco Hall
+    description: Decoration workbench with 100+ craftable items only found in different
+      scenes.
+  m_shouldBeLocalized: 1
+  m_header: Items
+  references:
+    version: 2
+    RefIds: []

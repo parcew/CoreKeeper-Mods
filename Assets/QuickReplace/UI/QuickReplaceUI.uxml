@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements"
+         noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/QuickReplace/UI/QuickReplaceStyles.uss?fileID=7433441132597879392&amp;guid=ee8482bede74de24eb35d9cbea25ea0f&amp;type=3#QuickReplaceStyles" />
+    <ui:VisualElement name="NotificationContainer" class="notification-container">
+        <ui:VisualElement name="NotificationPopup" class="notification">
+            <ui:VisualElement name="ModeIcon" class="notification-icon" />
+            <ui:Label name="ModeLabel" class="notification-label" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

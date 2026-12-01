@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: BossHealthBar
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: bf16cc00c6214c3a929deebe6361f6a4
+    name: BossHealthBar
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 0
+    files:
+    - path: Scripts/Utilities/BossHealthBarUtils.cs
+      guid: 77f2c4d637903f84ebd49423a1f7c133
+    - path: Scripts/UI/BossHealthBarController.cs
+      guid: 9fe1ad92036561c41b8f1c6a4a5a3702
+    - path: Scripts/UI/BossArmorBarController.cs
+      guid: 95cb6780706e99940ad51be2de8e9e69
+    - path: Scripts/Systems/DamageWatcherSystem.cs
+      guid: 18764a6b54e65294a9c92ed982929240
+    - path: Scripts/Patches/BossHealthBarPatch.cs
+      guid: d91bfe6725aee5a40832507eeb4e38e9
+    - path: Scripts/Patches/BossHealthBarOwnerMap.cs
+      guid: 5e0d5e82d53e9014c9253a246f80e03e
+    - path: Scripts/Helpers/BossHealthBarHelper.cs
+      guid: b7d99e511b8eaed42bc089b8acd7118d
+    - path: Scripts/Helpers/BossArmorBarHelper.cs
+      guid: 9ab8089c0028d7b42bdb579fb9af9055
+    - path: Scripts/BossHealthBarMod.cs
+      guid: 244f9f67e8c946247862e227b90afc27
+    - path: Bundles/BossHealthBar_Windows.assetbundle
+      guid: 
+    - path: Bundles/BossHealthBar_Windows.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\BossHealthBar
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/BossHealthBar/Art/health_bar_expandable.png
+    hash: 3DF9D6C71A141204F5666F7201F4C1C8355C5886B04705F135995B29D216AF0D:557a76b004c158034621f758bd34124d
+  - path: Assets/BossHealthBar/Art/health_bar_shield.png
+    hash: C7171FBE3EF7B6E0C79B767F5772C445B28FD1B3173848E5934E0EF7F5364362:506d69c07450765a54b9fd5c59c248d4
+  - path: Assets/BossHealthBar/Art/WhitePixel.png
+    hash: 8D6A5297038C59E6E1243A7F7614A6BEE5EF2D3525775761DACBFDE3F39BD4DB:204cb9930ecadb7b0dbaf1343d6530df
+  - path: Assets/BossHealthBar/Art/WhitePixelLeft.png
+    hash: 8D6A5297038C59E6E1243A7F7614A6BEE5EF2D3525775761DACBFDE3F39BD4DB:418ad549a4c3828953db157f5b7ba9ff
+  - path: Assets/BossHealthBar/Data/BossHealthBar.asset
+    hash: 1962C6AABD7EB67248B32F14FA079A246391E8F2D6AC73D68A6F3344994781F1:1f975120618f390c37525302de1baf43
+  - path: Assets/BossHealthBar/description.txt
+    hash: D7A3BCF633AF7941A98A174C39B36CDB2BB2E8D042E523E565738064742CC652:033f62dcf5b302696779986b1ac1b68b
+  - path: Assets/BossHealthBar/LICENSE.md
+    hash: 36F950A12D715A9ECF256F95D40F7CCD85EF4E3E62716414261BFE085A9BC570:8a65442bc695af5aae0845b01b212d3e
+  - path: Assets/BossHealthBar/UI/BossArmorBarUI.prefab
+    hash: 8BAD1129D3D01C784F149F604500CD9929D94862B6B20D39A6637ED615C095E5:514078be089bb406162a3149d805b4af
+  - path: Assets/BossHealthBar/UI/BossHealthBarUI.prefab
+    hash: 6491716C1D12C892278EA14350BEF22D8FEF1547D942B5EED97FC3673E772F0A:91170d9f2988585211f79e4bf94c185b
+  lastBuildLinux: 0

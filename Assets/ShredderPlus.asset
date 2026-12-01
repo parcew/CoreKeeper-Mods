@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: ShredderPlus
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 4c71fe1ddaaf4bdea226c9b85382cb36
+    name: ShredderPlus
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Systems/ShredderLootSystem.cs
+      guid: 9d87b1f13d37e9e42a96cfbd0079ed4f
+    - path: Scripts/ShredderPlusMod.cs
+      guid: c0ee03462b3d0f240a193bbe263670ce
+    - path: Scripts/Modifiers/ShredderRecipeModifier.cs
+      guid: a40a3b610f381304d9f358dc1f3d97fc
+    - path: Scripts/Modifiers/ExtractablePrefabModifier.cs
+      guid: 1cb275d503613b64bb8008a9ad9f7936
+    - path: Scripts/Loot/LootSalvaged.cs
+      guid: 1fdc2379251cd8a4cbfe147e80d5059c
+    - path: Scripts/Loot/LootOption.cs
+      guid: 7598966ca9d897f439e8c97fe65a16ca
+    - path: Scripts/Loot/DynamicLoot.cs
+      guid: c95c9711e96c03648adfedc59689ede7
+    - path: Scripts/Components/LootReplacedTag.cs
+      guid: 1adfbc23ca9e24d4d9c3d340a1a5c688
+    - path: Scripts/Components/LootOptionBlittable.cs
+      guid: de972b30f896f7f43b3f2bb6a77c3613
+    - path: Scripts/Generated/ShredderLootSystem__System_1964539360.g.cs
+      guid: 
+    - path: Bundles/ShredderPlus_Windows.assetbundle
+      guid: 
+    - path: Bundles/ShredderPlus_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/ShredderPlus_Linux.assetbundle
+      guid: 
+    - path: Bundles/ShredderPlus_Linux.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\ShredderPlus
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/ShredderPlus/Data/ShredderPlus.asset
+    hash: 3255DFE75211FB3FC8FE417E133FFA7644936AE8231C36CAE282DAC2645A91D3
+  - path: Assets/ShredderPlus/Prefab/ShredderPlusAncientFeather.prefab
+    hash: 60E349D89A64B0BA1613B6169664630CC62213202CCE4CA1B66EA25C67EB9490
+  - path: Assets/ShredderPlus/Prefab/ShredderPlusCicadaBurrow.prefab
+    hash: A531E4E98130EFFF00EF22DE2B11A83CB5D102F1CF53F75D751BB49A387F770E
+  - path: Assets/ShredderPlus/Prefab/ShredderPlusFiber.prefab
+    hash: 1FAF04A78C09D96E6CDDFA312CF5CFF9028F208E5D7D9317678FF4ABCBC3078D
+  - path: Assets/ShredderPlus/Prefab/ShredderPlusInventoryChest.prefab
+    hash: 98A3058D0EE7D8371451083BB4F8FCE8BF0EA6AE732008B27D7093F2DD2B5B07
+  - path: Assets/ShredderPlus/Prefab/ShredderPlusMushroom.prefab
+    hash: 54B54B0899E482A0B93A5301AA8A678E44F49B181D9BF8ACCC7F9227A8C01117
+  - path: Assets/ShredderPlus/Prefab/ShredderPlusScarabWingcover.prefab
+    hash: 2189E1731D054BA6B10FDEFF447C9B0408C613D664A5CA13C08C50DA150F70FA
+  - path: Assets/ShredderPlus/Prefab/ShredderPlusSeaShell.prefab
+    hash: BE389085A4BF31203E630536A096C55F0CD91305CFFBB1665E9501D33E3FCDDF
+  - path: Assets/ShredderPlus/Prefab/ShredderPlusSeason.prefab
+    hash: C0DBC13D7D10E43254BA5F51DFE4ADE68AEE552C8E54C100B471D2F9489EA721
+  - path: Assets/ShredderPlus/Prefab/ShredderPlusShamanBossCrystalShard.prefab
+    hash: 22344CE87BF7CE5267B733B6E6B09C3BB95756E6796695DBF2F6DAD39011FCD1
+  - path: Assets/ShredderPlus/Prefab/ShredderPlusWallClayBlock.prefab
+    hash: D598578B2F5BB93593E4A40B668BA9F96264BD3E279545F89CCC6C36099A4BB4
+  - path: Assets/ShredderPlus/Prefab/ShredderPlusWallCrystalBlock.prefab
+    hash: 14581839542BF76FD9D564EDD0BACF4871464E75F2B9CC585C4100F9C09C9B7E
+  - path: Assets/ShredderPlus/Prefab/ShredderPlusWallDesertBlock.prefab
+    hash: FFAA804BA0317FE94F7B7E61D409F6FBA2F2056502B95EBCF9552CA1B94296AE
+  - path: Assets/ShredderPlus/Prefab/ShredderPlusWallDirtBlock.prefab
+    hash: 3B97E65489C15AF393375C55FD747B19FB710C02DCC1649AAFAD3AF2588D5877
+  - path: Assets/ShredderPlus/Prefab/ShredderPlusWallExcavationRockBlock.prefab
+    hash: 3AA0C1F0499D923D9B50388B9826338C70107A9144D8F64D3508620E00036096
+  - path: Assets/ShredderPlus/Prefab/ShredderPlusWallGrassBlock.prefab
+    hash: F1785D21694C9561755F894DF15530664E3437681D591B59E3C92E9E8894D293
+  - path: Assets/ShredderPlus/Prefab/ShredderPlusWallLimestoneBlock.prefab
+    hash: CE074EAD27330AC47CA635D9767592F9158937B3B2659B4915687E87167FA53A
+  - path: Assets/ShredderPlus/Prefab/ShredderPlusWallPassageBlock.prefab
+    hash: D38E41D514DD828958A6EDDB84DFCC2C0804FB23EDAC43C035D22728485EB15E
+  - path: Assets/ShredderPlus/Prefab/ShredderPlusWallStoneBlock.prefab
+    hash: 3DF17EAA7E771EB06D1F1D1D59ADCD063700533CA092986993CD4C180B7B4E88
+  - path: Assets/ShredderPlus/ShredderPlus_Steam 1.asset
+    hash: 974319FC478DE663D055F04D9F435990F8167CF81A910827AB935B52BC91B2F4
+  - path: Assets/ShredderPlus/ShredderPlus_Steam.asset
+    hash: 5D5DB29FD59946B310C566B7178E8CB65C108E578156A16C02272B38D7ABEA34
+  lastBuildLinux: 1

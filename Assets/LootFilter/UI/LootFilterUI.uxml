@@ -1,0 +1,96 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/LootFilter/UI/LootFilterStyles.uss?fileID=7433441132597879392&amp;guid=889716ac3695c9148b5dd9c24544c03b&amp;type=3#LootFilterStyles" />
+    <ui:VisualElement name="MainContainer" class="MainContainer">
+        <ui:VisualElement name="TopContainer" class="TopContainer">
+            <ui:Button name="BtnExplore" class="TopCategoryTab TabExplore TabActive">
+                <ui:VisualElement class="TabIconShadow" />
+                <ui:VisualElement name="Icon" class="TabIcon" />
+            </ui:Button>
+            <ui:Button name="BtnSearch" class="TopCategoryTab TabSearch">
+                <ui:VisualElement class="TabIconShadow" />
+                <ui:VisualElement name="Icon" class="TabIcon" />
+            </ui:Button>
+            <ui:Button name="BtnBlocked" class="TopCategoryTab TabBlocked">
+                <ui:VisualElement class="TabIconShadow" />
+                <ui:VisualElement name="Icon" class="TabIcon" />
+            </ui:Button>
+            <ui:Button name="BtnSettings" class="TopCategoryTab TabSettings">
+                <ui:VisualElement class="TabIconShadow" />
+                <ui:VisualElement name="Icon" class="TabIcon" />
+            </ui:Button>
+        </ui:VisualElement>
+        <ui:VisualElement name="BookBody" class="BookBody">
+            <ui:VisualElement name="SubCategoryPanel" class="LeftContainer">
+                <ui:VisualElement name="SubCategoryStaticContainer" class="SubCategoryStaticContainer">
+                    <ui:ScrollView name="SubCategoryScroll" mode="Vertical" class="SubCategoryScroll" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="RightContainer" class="RightContainer">
+                <ui:VisualElement name="ExploreContent" class="TabContent ExploreTabContent">
+                    <ui:VisualElement name="TitleFilterRow" class="GridTitleRow">
+                        <ui:Label name="ExploreTitleLabel" text="EXPLORE" class="GridTitleHeader" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="ExploreGridRow" class="GridTitleRow">
+                        <ui:Label name="ExploreCounter" text="Showing 48 items · 10 blocked" class="ExploreCounter" />
+                        <ui:VisualElement name="PaginationGroup" class="PaginationGroup">
+                            <ui:Button name="BtnPrevPage" text="◀" class="PageButton" />
+                            <ui:Label name="PageLabel" text="1/1" class="PageLabel" />
+                            <ui:Button name="BtnNextPage" text="▶" class="PageButton" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="ExploreGrid" class="GridContainer" />
+                </ui:VisualElement>
+                <ui:VisualElement name="SearchContent" class="TabContent SearchTabContent" style="display: none;">
+                    <ui:VisualElement name="SearchTitleRow" class="GridTitleRow">
+                        <ui:Label name="SearchTitleLabel" text="SEARCH" class="GridTitleHeader" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="SearchBarRow" class="SearchBarRow">
+                        <ui:TextField name="SearchQueryField" placeholder="Search..." class="SearchQueryField" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="SearchGridRow" class="GridTitleRow">
+                        <ui:Label name="SearchCounter" text="Showing 0 items" class="ExploreCounter" />
+                        <ui:VisualElement name="SearchPaginationGroup" class="PaginationGroup">
+                            <ui:Button name="BtnSearchPrevPage" text="◀" class="PageButton" />
+                            <ui:Label name="SearchPageLabel" text="1/1" class="PageLabel" />
+                            <ui:Button name="BtnSearchNextPage" text="▶" class="PageButton" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="SearchGrid" class="GridContainer" />
+                </ui:VisualElement>
+                <ui:VisualElement name="BlockedContent" class="TabContent BlockedTabContent" style="display: none;">
+                    <ui:VisualElement name="BlockedTitleRow" class="GridTitleRow">
+                        <ui:Label name="BlockedTitleLabel" text="BLOCKED" class="GridTitleHeader" />
+                        <ui:Button name="BtnClearAll" text="Clear all" class="ActionButton" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="BlockedHeaderRow" class="GridTitleRow">
+                        <ui:Label name="BlockedCounter" text="Showing 0 blocked items" class="ExploreCounter" />
+                        <ui:VisualElement name="BlockedPaginationGroup" class="PaginationGroup">
+                            <ui:Button name="BtnBlockedPrevPage" text="◀" class="PageButton" />
+                            <ui:Label name="BlockedPageLabel" text="1/1" class="PageLabel" />
+                            <ui:Button name="BtnBlockedNextPage" text="▶" class="PageButton" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="BlockedGrid" class="GridContainer" />
+                </ui:VisualElement>
+                <ui:VisualElement name="SettingsContent" class="TabContent SettingsContent" style="display: none;">
+                    <ui:VisualElement name="SettingsTitleRow" class="GridTitleRow">
+                        <ui:Label name="SettingsTitleLabel" text="SETTINGS" class="GridTitleHeader" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="SettingsRow">
+                        <ui:Toggle name="ToggleFilterActive" class="SettingsToggle" />
+                        <ui:Label name="LabelFilterActive" text="Filter active" class="SettingsLabel" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="SettingsRow">
+                        <ui:Toggle name="ToggleBlockAll" class="SettingsToggle" />
+                        <ui:Label name="LabelBlockAll" text="Block ALL" class="SettingsLabel" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="SettingsRow">
+                        <ui:Toggle name="ToggleSpawnOnAltClick" class="SettingsToggle" />
+                        <ui:Label name="LabelAltClickSpawn" text="Alt+Click to spawn item" class="SettingsLabel" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="NotificationContainer" class="NotificationContainer" />
+    </ui:VisualElement>
+</ui:UXML>

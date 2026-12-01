@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: EternalUpgrade
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 081814801bf2437faa06fcc0f9c02946
+    name: EternalUpgrade
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Systems/EternalUpgradeServerSystem.cs
+      guid: 37eacdf24dca43d44abaf02c233ccb9e
+    - path: Scripts/Systems/EternalDowngradeServerSystem.cs
+      guid: c63c5cd14aba7014ca1c27a4fbd99fa1
+    - path: Scripts/Systems/DurabilityShieldSystem.cs
+      guid: 3845ffd53b4f85c438acefdca141fe91
+    - path: Scripts/Patches/EternalUpgradeCostPatch.cs
+      guid: c04979cdccc65f6408584591f3c4715b
+    - path: Scripts/Patches/EternalMaxLevelPatch.cs
+      guid: 59cf1e6f981487e4bb1eb04d82c034eb
+    - path: Scripts/Patches/EternalGetLevelEntityPatch.cs
+      guid: f8f498d17eb36064e9c80a75195a25b9
+    - path: Scripts/Patches/EternalDurabilityRestorePatch.cs
+      guid: 5a7e9416165506041b7612fb0867b392
+    - path: Scripts/Patches/EternalDurabilityPatch.cs
+      guid: 03d25f0b36a7e7149bd1165c2aa04e91
+    - path: Scripts/Patches/debugpatch.cs
+      guid: 5601afce051babb4f92696f8fb0ea6e5
+    - path: Scripts/EternalUpgradeMod.cs
+      guid: c33cdbd4817aee94980f472c437c4b42
+    - path: Scripts/Components/DowngradeRPC.cs
+      guid: 740c2b7e0a88cfe4d971ee80437710f3
+    - path: Scripts/Commands/EternalDowngradeCommand.cs
+      guid: fe5f7f71b352e3f489808ad6e25ba32f
+    - path: Scripts/Generated/DurabilityShieldSystem__JobEntity_199700711537.g.cs
+      guid: 
+    - path: Scripts/Generated/DurabilityShieldSystem__System_19970071150.g.cs
+      guid: 
+    - path: Scripts/Generated/EternalDowngradeServerSystem__System_5578652580.g.cs
+      guid: 
+    - path: Scripts/Generated/EternalUpgradeServerSystem__System_5037340970.g.cs
+      guid: 
+    - path: Scripts/Generated/EternalUpgrade.Components_DowngradeRPCCommandSerializer.cs
+      guid: 
+    - path: Bundles/EternalUpgrade_Windows.assetbundle
+      guid: 
+    - path: Bundles/EternalUpgrade_Windows.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\EternalUpgrade
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/EternalUpgrade/Data/EternalUpgrade.asset
+    hash: EE5A01011D9056E0D4AE7BAB83C3070BA88208B6144EDA1F95831EC7E89EE0E4:1d7e78503b9749d85311b17abcb84737
+  - path: Assets/EternalUpgrade/Data/TextDataBlock/durabilityEternal.asset
+    hash: 84356CADFFE24D483FD35C2D40072164C04A1855D4D4461B08A2B06C2ADBB3BD:2682b8022cb4841f0013f03ee5c4103f
+  - path: Assets/EternalUpgrade/description.txt
+    hash: 97DF35D95C1A82D1D81CDCA6C9520D3186F510875CD9A873AEB483C1799774EB:ed065e6c851d175a2d7d8e942230fbdf
+  lastBuildLinux: 0

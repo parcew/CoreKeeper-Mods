@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: QuickReplace
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 396893594a8a44acb6f6d97cd5657096
+    name: QuickReplace
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/UI/QuickReplaceUI.cs
+      guid: 5d1c61ab02267e34394912c11b36b58b
+    - path: Scripts/Systems/QuickReplaceSystem.cs
+      guid: 1c238a22f8da47f489c0c055e4093012
+    - path: Scripts/Systems/QuickReplaceModeSyncSystems.cs
+      guid: f0bad384a3da82e44a75a03ef2ec34fa
+    - path: Scripts/Systems/QuickReplaceModeMap.cs
+      guid: 10ff65200659f1c40887ad590a39170b
+    - path: Scripts/Systems/QuickReplaceCursorSystem.cs
+      guid: 9f97035a3abd95546af50bee4728087d
+    - path: Scripts/QuickReplaceMod.cs
+      guid: 9b98f893714a394418e8f28be33a69f2
+    - path: Scripts/Definitions/BlockedPlacements.cs
+      guid: 9c2b91c4593d3b44c87f50b697b474fe
+    - path: Scripts/Components/QuickReplaceModeRPC.cs
+      guid: 358ca08118ed65c4bb990521a8267c86
+    - path: Scripts/Generated/QuickReplaceCursorSystem__System_17873116720.g.cs
+      guid: 
+    - path: Scripts/Generated/QuickReplaceModeSyncSystems__System_14378965710.g.cs
+      guid: 
+    - path: Scripts/Generated/QuickReplaceSystem__System_9258356100.g.cs
+      guid: 
+    - path: Scripts/Generated/QuickReplace.Components_QuickReplaceModeRPCCommandSerializer.cs
+      guid: 
+    - path: Bundles/QuickReplace_Windows.assetbundle
+      guid: 
+    - path: Bundles/QuickReplace_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/QuickReplace_Linux.assetbundle
+      guid: 
+    - path: Bundles/QuickReplace_Linux.assetbundle.manifest
+      guid: 
+    dependencies:
+    - modName: CoreLib
+      required: 1
+  modPath: Assets\QuickReplace
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/QuickReplace/Art/inter.png
+    hash: 41B59961EE9A4810D196537C511CE25E8302AAB94FDFBDD2CCF5143AC649822A:9665274321543f7a0f2d3b2ab9eebd6d
+  - path: Assets/QuickReplace/Art/Inter.ttf
+    hash: 30A5C45EC23A594AF2EFFE8D3B589AD22C2DEDE27441050A1604D00FF82FD0DC:35831f7a23c2065f9043741af9366b80
+  - path: Assets/QuickReplace/Art/mas.png
+    hash: 86CEB5CA778517B1E9AF3D93715DAC272F002CED70C9EC2727BBE759BC85AD45:f694e71e24b374ed53d0b17efc14e5e9
+  - path: Assets/QuickReplace/Art/me.png
+    hash: C2F64BEFB108A98444FAEB580D00E35927AAA9CC5CAE8F08948CB4F94520A64F:e862ef8815e6221d30f9b49a3541a98d
+  - path: Assets/QuickReplace/Data/QuickReplace.asset
+    hash: 2FF2E2F1DEF5EDADFFA0692D7F627948E756461C9AE8CCCFA99474558FD6BC98:3229a5ee65394f5a71900fc16defcdc2
+  - path: Assets/QuickReplace/Data/TextDataBlock/ControlMapper/QuickReplaceCategory.asset
+    hash: D4B3703521A45DC96E8738C687AFA6713D96BC9EA7D827DE3C4E5B81BE61B04D:a1f246366bcbdd04ea098eaac24bac62
+  - path: Assets/QuickReplace/Data/TextDataBlock/ControlMapper/QuickReplaceDescription.asset
+    hash: 2CB9E261E44D650CFC691BFFF0DC4297592BB1BC763F38AD672F9C7A6A242B75:eb38bf2d32bff250d9cd70efa018571b
+  - path: Assets/QuickReplace/Data/TextDataBlock/ModeQuickReplacePC.asset
+    hash: B84AF887641D4687D58750D11449E71F07C374CDFC2A416CCDB1B09B5F920F8E:a85eb767398e1373917de0c82ea6beef
+  - path: Assets/QuickReplace/Data/TextDataBlock/QuickReplace/ModeAdd.asset
+    hash: A17432B9538113F5A0E52722700A245F61ED6333ACB9D79221329D39F78DC8C0:4e73f6a6860b494fc0c8eef9a1e4b94c
+  - path: Assets/QuickReplace/Data/TextDataBlock/QuickReplace/ModeNormal.asset
+    hash: 9939D51EE2ACF1D025933EA128A5E7E49E3CDD97469B126CC1AF1ADF15B36B9F:a89de7992481f847c94e7e56a58756d9
+  - path: Assets/QuickReplace/Data/TextDataBlock/QuickReplace/ModeReplace.asset
+    hash: 3E0B78E10C7F22214482E2A04F9FC482916EEA5D9948499EF12AB374E5FD02FF:a9bb13878694bdfff34a348e53ae4fb6
+  - path: Assets/QuickReplace/description.txt
+    hash: 0F610958BE7A8B125416F7C343C733F3A092EA0651D5018347C216746288DAFF:75f5bd8c6dbad36fc1c8b3861b5698cc
+  - path: Assets/QuickReplace/UI/QuickReplaceSettings.asset
+    hash: 3A67A052D07CA0C8938D1983A83EBFB24EEF7A5B8EBB749B1E1F53CC48A6D499:8d89c9a6b7500854fa370e8da6510de4
+  - path: Assets/QuickReplace/UI/QuickReplaceStyles.uss
+    hash: 02A5C46C276B87A863392ADDDD1D9A6B8B99F532619B41349A0BA5751A182102:1dca3f7fa3ddda3522104921ea2455d9
+  - path: Assets/QuickReplace/UI/QuickReplaceUI.prefab
+    hash: 04A7B314E9EEB50E40CD45E57D7470ACB136805529C9D0730B41FB823339E1D0:daac30ce8cb4a5829f48bf7e8a0aa151
+  - path: Assets/QuickReplace/UI/QuickReplaceUI.uxml
+    hash: A37673D8AA7CCFBCCE2C092AE3ADF87B2E348C1CE3317EE0DC1DA38111BC59B7:0b2a89c562390eab917f99a0868e7998
+  - path: Assets/QuickReplace/UI/UnityDefaultRuntimeTheme.tss
+    hash: E9DC481617C80EC10805DBE4EA8859B321A75A6A7B7E738874B843CD2F843B63:bc8424a00b028f9c1f3a57b427fa1de3
+  lastBuildLinux: 1

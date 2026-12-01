@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: CraftingDiscount
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: bd594d41d040424c9aaa28add7ba5758
+    name: CraftingDiscount
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Utilities/RecipeDiscounter.cs
+      guid: f788c0c1b553e544dae0703cc178df80
+    - path: Scripts/CraftingDiscountMod.cs
+      guid: f0d8c3ee5fa282946a5047fbf67af85f
+    - path: Bundles/CraftingDiscount_Windows.assetbundle
+      guid: 
+    - path: Bundles/CraftingDiscount_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/CraftingDiscount_Linux.assetbundle
+      guid: 
+    - path: Bundles/CraftingDiscount_Linux.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\CraftingDiscount
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/CraftingDiscount/CraftingDiscount_Steam.asset
+    hash: F3546C30A3D287A29EDDC884EEBECBD1107DDB22E45073DE1D20F277EB28F2A8
+  - path: Assets/CraftingDiscount/Data/CraftingDiscount.asset
+    hash: FE690AB04ACE35FDD7213844EA6B003F48F52326645DA732DD8082457A29EB3D
+  lastBuildLinux: 1

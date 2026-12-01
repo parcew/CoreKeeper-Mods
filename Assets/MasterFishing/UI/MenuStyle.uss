@@ -1,0 +1,676 @@
+VisualElement {
+    display: flex;
+}
+
+.Container {
+    width: 100%;
+    height: 100%;
+    align-items: flex-end;
+    justify-content: center;
+    padding-top: 0;
+    padding-right: 20px;
+}
+
+.SmallContainer {
+    width: 220px;
+    height: auto;
+    flex-shrink: 0;
+    flex-direction: column;
+    display: flex;
+    background-color: rgb(16, 23, 39);
+    background-image: url("project://database/Assets/MasterFishing/Art/masterfishing_bg.png?fileID=21300000&guid=1db7591a83d6604488d2f8661da8e9fb&type=3#masterfishing_bg");
+    background-size: 100% 100%;
+    padding-top: 0;
+    padding-right: 12px;
+    padding-bottom: 5px;
+    padding-left: 12px;
+}
+
+.Small-Title {
+    flex-shrink: 0;
+    width: 100%;
+    flex-grow: 0;
+    margin-bottom: 5px;
+}
+
+.Small-Title-Label {
+    flex-shrink: 0;
+    width: 100%;
+    -unity-text-align: middle-center;
+    -unity-font-definition: url("project://database/Assets/MasterFishing/Art/PressStart2P-Regular.ttf?fileID=12800000&guid=a587414d4d8875f48857a5ea910579c4&type=3#PressStart2P-Regular");
+    color: rgb(51, 226, 241);
+    -unity-font-style: normal;
+    font-size: 13px;
+    padding-top: 10px;
+    padding-left: 0;
+    padding-right: 0;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+    letter-spacing: 0;
+    align-self: center;
+}
+
+.Small-Center {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    height: 28px;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding-left: 6px;
+    padding-right: 6px;
+    margin-bottom: 4px;
+}
+
+.Small-Image {
+    width: 44px;
+    height: 22px;
+    flex-shrink: 0;
+    background-image: url("project://database/Assets/MasterFishing/Art/Beryll_Angle_Fish.png?fileID=2800000&guid=30ff5c0649c05fa47b1891ac94879673&type=3#Beryll_Angle_Fish");
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 12px;
+    padding: 0;
+    text-shadow: 0 0 0 rgba(0, 0, 0, 0);
+    letter-spacing: 0;
+    word-spacing: 0;
+    -unity-paragraph-spacing: 0;
+}
+
+.Small-Button {
+    height: 28px;
+    flex-shrink: 0;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.Small-Button-Action {
+    width: 96px;
+    height: 26px;
+    -unity-text-align: middle-center;
+    background-color: rgb(24, 38, 58);
+    flex-shrink: 0;
+    -unity-font-definition: url("project://database/Assets/MasterFishing/Art/Roboto-Regular.ttf?fileID=12800000&guid=3854e0589650ca2448f778a5e50b3d40&type=3#Roboto-Regular");
+    font-size: 12px;
+    -unity-font-style: normal;
+    color: rgb(170, 210, 230);
+    transition-property: background-color, border-color, color;
+    transition-duration: 0.1s;
+    transition-timing-function: ease-in-out;
+    border-left-color: rgb(40, 70, 105);
+    border-right-color: rgb(40, 70, 105);
+    border-top-color: rgb(40, 70, 105);
+    border-bottom-color: rgb(40, 70, 105);
+    border-width: 1px;
+    border-radius: 4px;
+    margin: 0;
+    padding: 0;
+}
+
+.Small-Button-Action:hover {
+    background-color: rgb(35, 60, 95);
+    color: rgb(255, 255, 255);
+    border-color: rgb(51, 226, 241);
+}
+
+.Small-Button-Action:active {
+    background-color: rgb(15, 25, 40);
+    color: rgb(100, 150, 180);
+    border-color: rgb(30, 50, 75);
+}
+
+.Small-Data {
+    flex-shrink: 0;
+    width: 100%;
+    flex-grow: 0;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: center;
+    align-self: auto;
+    align-content: auto;
+    padding-top: 2px;
+}
+
+.Small-Details {
+    width: 100%;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition-property: max-height, opacity;
+    transition-duration: 0.2s, 0.15s;
+    transition-timing-function: ease-out;
+}
+
+.Small-Details-Expanded {
+    max-height: 260px;
+    opacity: 1;
+    padding-bottom: 2px;
+    padding-top: 6px;
+}
+
+.Small-Stats-FullWidth {
+    justify-content: center;
+    align-items: center;
+    min-height: 22px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    width: 100%;
+}
+
+.Small-Stats-Centered-Value {
+    width: 100%;
+    height: auto;
+    padding-top: 0;
+    padding-bottom: 0;
+    -unity-text-align: middle-center;
+    color: rgb(255, 255, 255);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    -unity-font-definition: url("project://database/Assets/MasterFishing/Art/Roboto-Regular.ttf?fileID=12800000&guid=3854e0589650ca2448f778a5e50b3d40&type=3#Roboto-Regular");
+    font-size: 14px;
+    -unity-font-style: bold;
+}
+
+.Small-Stats {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    height: auto;
+    width: 100%;
+}
+
+.Small-Stats-Row {
+    flex-shrink: 0;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 22px;
+    margin-top: 1px;
+    margin-bottom: 1px;
+}
+
+.Small-Stats-Text {
+    font-size: 11px;
+    -unity-font-definition: url("project://database/Assets/MasterFishing/Art/Roboto-Regular.ttf?fileID=12800000&guid=3854e0589650ca2448f778a5e50b3d40&type=3#Roboto-Regular");
+}
+
+.Small-Stats-Label {
+    flex-shrink: 0;
+    width: 80px;
+    padding-left: 12px;
+    color: rgb(51, 226, 241);
+    -unity-font-definition: url("project://database/Assets/MasterFishing/Art/Roboto-Regular.ttf?fileID=12800000&guid=3854e0589650ca2448f778a5e50b3d40&type=3#Roboto-Regular");
+    font-size: 13px;
+    -unity-text-align: middle-left;
+}
+
+.Small-Stats-Value {
+    flex-shrink: 0;
+    width: 86px;
+    padding-right: 12px;
+    color: rgb(255, 255, 255);
+    -unity-font-definition: url("project://database/Assets/MasterFishing/Art/Roboto-Regular.ttf?fileID=12800000&guid=3854e0589650ca2448f778a5e50b3d40&type=3#Roboto-Regular");
+    font-size: 13px;
+    -unity-text-align: middle-right;
+}
+
+.Small-Info {
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: auto;
+    margin-top: 4px;
+    padding-bottom: 8px;
+}
+
+.Small-Info-Button {
+    width: 184px;
+    height: 26px;
+    min-height: 26px;
+    -unity-text-align: middle-center;
+    padding-top: 0;
+    padding-bottom: 0;
+    margin-top: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: rgb(24, 38, 58);
+    color: rgb(170, 210, 230);
+    border-left-color: rgb(40, 70, 105);
+    border-right-color: rgb(40, 70, 105);
+    border-top-color: rgb(40, 70, 105);
+    border-bottom-color: rgb(40, 70, 105);
+    -unity-font-definition: url("project://database/Assets/MasterFishing/Art/Roboto-Regular.ttf?fileID=12800000&guid=3854e0589650ca2448f778a5e50b3d40&type=3#Roboto-Regular");
+    font-size: 12px;
+    border-width: 1px;
+    border-radius: 4px;
+    transition-property: background-color, border-color, color;
+    transition-duration: 0.1s;
+    transition-timing-function: ease-in-out;
+    padding: 0;
+}
+
+.Small-Info-Button:hover {
+    background-color: rgb(35, 60, 95);
+    color: rgb(255, 255, 255);
+    border-color: rgb(51, 226, 241);
+}
+
+.Small-Info-Button:active {
+    background-color: rgb(15, 25, 40);
+    color: rgb(100, 150, 180);
+    border-color: rgb(30, 50, 75);
+}
+
+.font-latin {
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.font-asian {
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.Small-Button-Action-Active {
+    background-color: rgb(35, 60, 95);
+    border-color: rgb(51, 226, 241);
+    color: rgb(255, 255, 255);
+}
+
+.Small-Button-Action-Active:hover {
+    background-color: rgb(45, 80, 125);
+    border-color: rgb(100, 240, 255);
+}
+
+.Encyclopedia {
+    position: absolute;
+    flex-shrink: 0;
+    flex-grow: 0;
+    width: 850px;
+    height: 580px;
+    max-width: 90%;
+    max-height: 85%;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    background-color: rgb(16, 23, 35);
+    background-image: url("project://database/Assets/MasterFishing/Art/masterfishing_bg.png?fileID=21300000&guid=1db7591a83d6604488d2f8661da8e9fb&type=3#masterfishing_bg");
+    transform-origin: center;
+    transition-property: scale, opacity;
+    transition-duration: 0.3s;
+    transition-timing-function: ease-out;
+    display: flex;
+    flex-direction: column;
+    padding: 14px;
+}
+
+.menu-central-hidden {
+    opacity: 0;
+    scale: 0 0;
+}
+
+.menu-central-visible {
+    opacity: 1;
+    scale: 1 1;
+}
+
+.Encyclopedia-Top-Bar {
+    width: 100%;
+    height: 32px;
+    flex-shrink: 0;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 16px;
+    padding-right: 16px;
+    margin-bottom: 8px;
+}
+
+.Encyclopedia-Close-Button {
+    width: 26px;
+    height: 26px;
+    background-color: rgb(210, 40, 40);
+    border-color: rgb(150, 20, 20);
+    border-width: 1px;
+    border-radius: 4px;
+    align-items: center;
+    justify-content: center;
+    transition-property: background-color, border-color, scale;
+    transition-duration: 0.1s;
+    transition-timing-function: ease-in-out;
+    scale: 1 1;
+}
+
+.Encyclopedia-Close-Button:hover {
+    background-color: rgb(255, 60, 60);
+    border-color: rgb(255, 120, 120);
+    scale: 1.1 1.1;
+}
+
+.Encyclopedia-Close-Button:active {
+    background-color: rgb(140, 20, 20);
+    scale: 0.95 0.95;
+}
+
+.Encyclopedia-Close-Text {
+    color: rgb(255, 255, 255);
+    font-size: 11px;
+    -unity-font-style: bold;
+    margin: 0;
+    padding: 0;
+    -unity-text-align: middle-center;
+    -unity-font-definition: url("project://database/Assets/MasterFishing/Art/PressStart2P-Regular.ttf?fileID=12800000&guid=a587414d4d8875f48857a5ea910579c4&type=3#PressStart2P-Regular");
+}
+
+.Encyclopedia-Main-Container {
+    flex-direction: row;
+    flex-grow: 1;
+    width: 100%;
+}
+
+.Encyclopedia-Buttons-Panel {
+    width: 40%;
+    height: 100%;
+    flex-direction: column;
+    padding-right: 10px;
+}
+
+.Encyclopedia-List-Panel {
+    width: 60%;
+    height: 100%;
+    flex-direction: column;
+    border-radius: 6px;
+    padding: 6px;
+    background-color: rgba(16, 28, 48, 0.85);
+    border-width: 1px;
+    border-color: rgba(51, 226, 241, 0.1);
+}
+
+.Encyclopedia-Custom-Header {
+    flex-shrink: 0;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    height: 28px;
+    margin-bottom: 6px;
+    padding-left: 48px;
+    padding-right: 20px;
+    border-bottom-width: 1px;
+    border-bottom-color: rgba(51, 226, 241, 0.15);
+}
+
+.Enc-Header-Text-Name {
+    flex-grow: 1;
+    color: rgb(51, 226, 241);
+    font-size: 13px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-left;
+    -unity-font-definition: url("project://database/Assets/MasterFishing/Art/Roboto-Regular.ttf?fileID=12800000&guid=3854e0589650ca2448f778a5e50b3d40&type=3#Roboto-Regular");
+}
+
+.Enc-Header-Text-Chance {
+    width: 90px;
+    color: rgb(51, 226, 241);
+    font-size: 13px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-right;
+    -unity-font-definition: url("project://database/Assets/MasterFishing/Art/Roboto-Regular.ttf?fileID=12800000&guid=3854e0589650ca2448f778a5e50b3d40&type=3#Roboto-Regular");
+}
+
+.Encyclopedia-Items-Scroll {
+    flex-grow: 1;
+    width: 100%;
+    height: 100%;
+}
+
+.Encyclopedia-Item-Row {
+    flex-shrink: 0;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    height: 42px;
+    background-color: rgb(22, 29, 44);
+    margin-bottom: 4px;
+    padding-left: 12px;
+    padding-right: 16px;
+    border-radius: 4px;
+    border-bottom-width: 1px;
+    border-bottom-color: rgba(255, 255, 255, 0.02);
+    transition-property: background-color, border-left-color, padding-left, scale;
+    transition-duration: 0.15s, 0.15s, 0.15s, 0.2s;
+    transition-timing-function: ease-in-out;
+    scale: 1 1;
+}
+
+.Encyclopedia-Item-Row:hover {
+    background-color: rgb(34, 46, 70);
+    border-bottom-color: rgba(51, 226, 241, 0.2);
+    border-left-width: 4px;
+    border-left-color: rgb(51, 226, 241);
+    padding-left: 18px;
+    scale: 1.01 1.01;
+}
+
+.Enc-Cell-Icon {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    margin-right: 12px;
+    overflow: hidden;
+    background-color: rgb(22, 29, 44);
+}
+
+.Enc-Cell-Name {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    overflow: hidden;
+    justify-content: center;
+    padding-right: 10px;
+}
+
+.Enc-Cell-Chance {
+    width: 90px;
+    justify-content: center;
+}
+
+.Enc-Item-Icon {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    -unity-background-scale-mode: scale-to-fit;
+    margin: -1px;
+    padding: 0;
+}
+
+.Encyclopedia-Item-Row .Enc-Item-Icon {
+    transition-property: scale, rotate;
+    transition-duration: 0.15s;
+    transition-timing-function: ease-out;
+}
+
+.Encyclopedia-Item-Row:hover .Enc-Item-Icon {
+    scale: 1.25 1.25;
+    rotate: 4deg;
+}
+
+.Enc-Item-Name {
+    color: rgb(235, 235, 235);
+    font-size: 15px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    -unity-text-align: middle-left;
+    -unity-font-definition: url("project://database/Assets/MasterFishing/Art/Roboto-Regular.ttf?fileID=12800000&guid=3854e0589650ca2448f778a5e50b3d40&type=3#Roboto-Regular");
+    padding-left: 2px;
+    width: auto;
+}
+
+.Enc-Item-Chance {
+    color: rgb(73, 227, 126);
+    font-size: 15px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-right;
+    -unity-font-definition: url("project://database/Assets/MasterFishing/Art/Roboto-Regular.ttf?fileID=12800000&guid=3854e0589650ca2448f778a5e50b3d40&type=3#Roboto-Regular");
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.Encyclopedia-Items-Scroll .unity-scroll-view__content-viewport {
+    overflow: hidden;
+}
+
+.Encyclopedia-Items-Scroll #unity-content-container {
+    flex-direction: column;
+}
+
+.Encyclopedia-Items-Scroll .unity-scroll-view__vertical-scroller {
+    width: 10px;
+    min-width: 10px;
+    opacity: 1;
+    background-color: rgba(14, 25, 41, 0.8);
+    border-width: 0;
+    margin-left: 6px;
+    margin-right: 2px;
+    margin-top: 4px;
+    margin-bottom: 4px;
+    border-radius: 4px;
+}
+
+.Encyclopedia-Items-Scroll .unity-scroll-view__vertical-scroller #unity-dragger {
+    background-color: rgba(51, 226, 241, 0.35);
+    border-width: 1px;
+    border-color: rgba(51, 226, 241, 0.5);
+    border-radius: 4px;
+    width: 10px;
+    min-width: 10px;
+    left: 0;
+    transition-property: background-color;
+    transition-duration: 0.1s;
+}
+
+.Encyclopedia-Items-Scroll .unity-scroll-view__vertical-scroller #unity-dragger:hover {
+    background-color: rgba(51, 226, 241, 0.6);
+}
+
+.Encyclopedia-Items-Scroll .unity-scroll-view__vertical-scroller .unity-repeat-button {
+    display: none;
+    visibility: hidden;
+    height: 0;
+    width: 0;
+    padding: 0;
+    margin: 0;
+    border-width: 0;
+}
+
+.Encyclopedia-Items-Scroll .unity-scroll-view__vertical-scroller #unity-tracker {
+    border-width: 0;
+    background-color: transparent;
+}
+
+.Encyclopedia-Items-Scroll .unity-scroll-view__horizontal-scroller {
+    height: 0;
+    opacity: 0;
+    display: none;
+}
+
+.Encyclopedia-Item-RowEnc-Item-Name.font-asian {
+    height: 48px;
+}
+
+.Enc-Item-Name.font-asian {
+    font-size: 14px;
+    -unity-font-style: normal;
+    padding-bottom: 2px;
+}
+
+.Enc-Header-Text-Name.font-asian {
+    font-size: 14px;
+}
+
+.Enc-Header-Text-Chance.font-asian {
+    font-size: 14px;
+}
+
+.Enc-Item-Chance.font-asian {
+    font-size: 11px;
+    -unity-font-style: normal;
+}
+
+.Enc-Header-Text-Chance.font-asian {
+    -unity-text-align: middle-right;
+}
+
+#Tabs-Bar .unity-button {
+    background-color: rgb(22, 29, 44);
+    color: rgb(180, 180, 180);
+    -unity-font-definition: url("project://database/Assets/MasterFishing/Art/Roboto-Regular.ttf?fileID=12800000&guid=3854e0589650ca2448f778a5e50b3d40&type=3#Roboto-Regular");
+    font-size: 14px;
+    height: 40px;
+    margin-top: 0;
+    margin-bottom: 5px;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 8px;
+    padding-right: 8px;
+    border-radius: 4px;
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.05);
+    border-bottom-color: rgba(0, 0, 0, 0.4);
+    -unity-text-align: middle-center;
+    transition-property: background-color, border-color, color, scale, padding-left;
+    transition-duration: 0.15s, 0.15s, 0.15s, 0.25s, 0.2s;
+    transition-timing-function: ease-in-out;
+    scale: 1 1;
+}
+
+#Tabs-Bar .unity-button:hover {
+    background-color: rgb(34, 46, 70);
+    color: rgb(255, 255, 255);
+    border-color: rgba(51, 226, 241, 0.4);
+    scale: 1.03 1.03;
+    padding-left: 12px;
+}
+
+#Tabs-Bar .unity-button.active-tab {
+    background-color: rgb(18, 53, 84);
+    color: rgb(51, 226, 241);
+    border-color: rgb(51, 226, 241);
+    border-width: 1.5px;
+    -unity-font-style: bold;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+    scale: 1.05 1.05;
+    padding-left: 14px;
+}
+
+#Tabs-Bar .unity-button:active {
+    background-color: rgb(18, 53, 84);
+    color: rgb(51, 226, 241);
+    border-color: rgb(51, 226, 241);
+    border-width: 1.5px;
+    -unity-font-style: bold;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+    scale: 1.05 1.05;
+    padding-left: 14px;
+}
+
+#Tabs-Bar .unity-button.font-asian {
+    font-size: 14px;
+    height: 44px;
+    -unity-text-align: middle-center;
+}
+
+.ModTitle {
+    color: rgb(51, 226, 241);
+    font-size: 12px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-left;
+    -unity-font-definition: url("project://database/Assets/MasterFishing/Art/PressStart2P-Regular.ttf?fileID=12800000&guid=a587414d4d8875f48857a5ea910579c4&type=3#PressStart2P-Regular");
+}

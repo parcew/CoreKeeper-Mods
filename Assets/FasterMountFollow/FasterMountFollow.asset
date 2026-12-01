@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: FasterMountFollow
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 7ec4a0f627294d2e8bfc152a7eb991bf
+    name: FasterMountFollow
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Systems/MountFollowSpeedSystem.cs
+      guid: 31034047617a6694a80bae920c6b80fd
+    - path: Scripts/FasterMountFollowMod.cs
+      guid: a95153ddd43fd1345982d317cfe278e1
+    - path: Scripts/Generated/MountFollowSpeedSystem__System_20333054760.g.cs
+      guid: 
+    - path: Bundles/FasterMountFollow_Windows.assetbundle
+      guid: 
+    - path: Bundles/FasterMountFollow_Windows.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\FasterMountFollow
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/FasterMountFollow/Data/FasterMountFollow.asset
+    hash: 3CA63629A48DC2A14F63656FA6749BD81B3102BD6A5EAC3BF3CFF4FC22A45CAA:b16d624fef838f0352f5e0b2795367cf
+  lastBuildLinux: 0

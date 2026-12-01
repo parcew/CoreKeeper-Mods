@@ -1,0 +1,106 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: TreasureNet
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: c1d5173723d04f959b8c4092a017b641
+    name: TreasureNet
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/TreasureNetMod.cs
+      guid: 9d40912694b130449bdafa148ed2ec27
+    - path: Scripts/Systems/SettingsSyncSystem.cs
+      guid: 9a6b9a5c7acf6704894fa7e3098f002c
+    - path: Scripts/Systems/FishingSystem.cs
+      guid: 6e5e10205da84824a9e2dc855ff57bbd
+    - path: Scripts/Systems/FishingSpotCacheSystem.cs
+      guid: dc267791da189c441837c70b06b75bee
+    - path: Scripts/Network/SettingsRpc.cs
+      guid: cbbd595aca07e254f97921edd955373e
+    - path: Scripts/Network/SettingsReceiveSystem.cs
+      guid: df510d255963a3841af493a82461f79d
+    - path: Scripts/Menu/Options.cs
+      guid: e637d4e9d39971b438d9d577be5d880d
+    - path: Scripts/Menu/MenuOptionEnableTreasure.cs
+      guid: 267fc98d61384144e9b33382edc30083
+    - path: Scripts/Menu/MenuOptionEnableNormalLoot.cs
+      guid: 84937983963fb084e95331da187ac2b1
+    - path: Scripts/Menu/MenuOptionEnableKelp.cs
+      guid: 8311958eb9021bd4fbf4ccac1422c4b0
+    - path: Scripts/Menu/MenuOptionEnableFish.cs
+      guid: b7a4616e6b0502c47822a8f43e9dfbaa
+    - path: Scripts/Menu/MenuAdder.cs
+      guid: 0134cdfb9321b9b449accb0a6fb1f8ea
+    - path: Scripts/Menu/CyclingOption.cs
+      guid: 8788b35eba81e7a4d98cf66753c0949b
+    - path: Scripts/Loot/LootTableTreasure.cs
+      guid: 980ee77ae150a1d41a51b0e731485752
+    - path: Scripts/Loot/LootTableSeason.cs
+      guid: 62cf5a831b90b154691bc108e4b85be9
+    - path: Scripts/Loot/LootSelector.cs
+      guid: ab68d78bd93f99c4fa7b210fe1988166
+    - path: Scripts/Loot/LootResolver.cs
+      guid: 8fb7cd89ff0108041bf60b28d809d12b
+    - path: Scripts/Loot/LootItem.cs
+      guid: 5aadeef7ab5c0e14596c79bf946c94f2
+    - path: Scripts/Data/FishingDataBuilder.cs
+      guid: 0c8319e2a6119544ab1318ebb545f325
+    - path: Scripts/Components/TreasureNetProcessedTag.cs
+      guid: 6dbf14d4f53084a4ab6a51d0de64d09b
+    - path: Scripts/Blobs/LootTableBlob.cs
+      guid: cf25ca996be778247a8f480cb138aaa4
+    - path: Scripts/Generated/FishingSpotCacheSystem__System_6455886860.g.cs
+      guid: 
+    - path: Scripts/Generated/FishingSystem__System_8092361900.g.cs
+      guid: 
+    - path: Scripts/Generated/TreasureNet.Network_SettingsRpcCommandSerializer.cs
+      guid: 
+    - path: Bundles/TreasureNet_Windows.assetbundle
+      guid: 
+    - path: Bundles/TreasureNet_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/TreasureNet_Linux.assetbundle
+      guid: 
+    - path: Bundles/TreasureNet_Linux.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\TreasureNet
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/TreasureNet/Data/TextDataBlock/TreasureNet/EnableFish.asset
+    hash: 740A21774021182DD300DC02465ED4054E22F370D6B67F3043460C606D6B1017
+  - path: Assets/TreasureNet/Data/TextDataBlock/TreasureNet/EnableKelp.asset
+    hash: 4568D7CF54A7F8CCFA0B7708448048F41F25D982A10A08E96D3734FF888135C1
+  - path: Assets/TreasureNet/Data/TextDataBlock/TreasureNet/EnableNormalLoot.asset
+    hash: 4C2EC9532AC05214411420E43AE5B6CE7C5A0BC72F83FBAF41A960A491F1726D
+  - path: Assets/TreasureNet/Data/TextDataBlock/TreasureNet/EnableTreasure.asset
+    hash: A5A28187886C0AEB80839DA8DEC18E0B93CB626C474541E955A77C5B250D0172
+  - path: Assets/TreasureNet/Data/TextDataBlock/TreasureNet/Header.asset
+    hash: E4225CF3A6C082353CD64293B20DD9870FBD9662A20FFCA9D9E8E37AEF022A73
+  - path: Assets/TreasureNet/Data/TextDataBlock/TreasureNet/HostMsg.asset
+    hash: CE2161443D480D2B00D45FB4884221E81EB759D12F907E4E2C11AB6D9D5487E1
+  - path: Assets/TreasureNet/Data/TreasureNet.asset
+    hash: BC2CE997FE5243945EDD4C3A5EE85C71FAF7D2628F33ED005566DBA71FA611A4
+  - path: Assets/TreasureNet/Prefabs/MenuOptions.prefab
+    hash: 46FC043300C68145983D5CE13642F1E465A0BABA484648470DB93306C9D3370B
+  - path: Assets/TreasureNet/TreasureNet_Steam.asset
+    hash: 9F00AE2BED9A2700CCFC33C271F27FCD271EEDC717E1707A93683FDC2F77259A
+  lastBuildLinux: 1

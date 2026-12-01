@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: MinerKart
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: ce50bd93036742fda6b8d88c74e3ba55
+    name: MinerKart
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Systems/VehicleWallMiningSystem.cs
+      guid: 372f2f3269f26004ca3d93810e9879bb
+    - path: Scripts/Systems/VehicleSpeedPreserverSystem.cs
+      guid: 5d58f95449dea574097463ec46dde03c
+    - path: Scripts/MinerKartMod.cs
+      guid: c08bf595fa60b22469c3ccec01353ed8
+    - path: Scripts/Generated/VehicleSpeedPreserverSystem__JobEntity_144068557040.g.cs
+      guid: 
+    - path: Scripts/Generated/VehicleSpeedPreserverSystem__System_14406855700.g.cs
+      guid: 
+    - path: Scripts/Generated/VehicleWallMiningSystem__JobEntity_50598334546.g.cs
+      guid: 
+    - path: Scripts/Generated/VehicleWallMiningSystem__System_5059833450.g.cs
+      guid: 
+    - path: Bundles/MinerKart_Windows.assetbundle
+      guid: 
+    - path: Bundles/MinerKart_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/MinerKart_Linux.assetbundle
+      guid: 
+    - path: Bundles/MinerKart_Linux.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\MinerKart
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/MinerKart/Data/MinerCart.asset
+    hash: F254F781D0B2F73C611B53F9AD776474ABB33C7C235F0D6AA0449F4A03F2A1B4
+  - path: Assets/MinerKart/MinerKart_Steam 1.asset
+    hash: 2317E9CCD0D5416CCCDFCB7251A6007426FC04219A12F45DC25F3586B8EA8910
+  - path: Assets/MinerKart/MinerKart_Steam.asset
+    hash: 3163CCF80B825BEAE8C7ABB9703A7C6613D924B52D9674DB6DF0260FAA674921
+  lastBuildLinux: 1

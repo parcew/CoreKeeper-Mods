@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: Item Spawner
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 6207b27f0a0a4d96aa9f7ac8de39465c
+    name: Item Spawner
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Patches/UIFilterPatch.cs
+      guid: bd592c3f171fdd34e84303753861782e
+    - path: Scripts/Patches/SaveManagerPatch.cs
+      guid: 0bd5ea9cd00ec0a4f900b4ebc4f35b5a
+    - path: Scripts/Patches/PositioningUIPatch.cs
+      guid: f556634a013835b4c8642493b3327d12
+    - path: Scripts/Patches/FilterObjectsPatch.cs
+      guid: 3edbfab228562354fb7612c29df0485d
+    - path: Scripts/Patches/CraftingSelectorSlotPatch.cs
+      guid: 4b3f44f0ba1e3ee48955942c3bbca1b2
+    - path: Scripts/Patches/ConversionManagerPatch.cs
+      guid: 49f2dc893970628408385d8086c1ed5f
+    - path: Scripts/Patches/ButtonTextPatch.cs
+      guid: 670d2dd397f260d4aa8ecaea33e2ea60
+    - path: Scripts/ItemSpawnerMod.cs
+      guid: 0347cf5c9467b914884c4dc19c99ce2e
+    - path: Scripts/Filters/ModdedItemFilter.cs
+      guid: 250ee052785b0684b9b1591f4b0ea34f
+    - path: Bundles/Item Spawner_Windows.assetbundle
+      guid: 
+    - path: Bundles/Item Spawner_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/Item Spawner_Linux.assetbundle
+      guid: 
+    - path: Bundles/Item Spawner_Linux.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\Item Spawner
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/Item Spawner/Art/FallingRock_down.png
+    hash: A32B6E8746A03C420BC3A834782178D434FCA8BA2E0D1CA965E7304C82D339D8
+  - path: Assets/Item Spawner/Art/FallingRock_small.png
+    hash: 397EC498EB851DF3D38270543A8272FE3239DD9E78CE159D1FACC82E960CCC0E
+  - path: Assets/Item Spawner/Data/Item Spawner.asset
+    hash: 3C91B8F97FBF49E3C8E6F12A484AC12950FE5B109E38F7605A057D4999F32386
+  - path: Assets/Item Spawner/Data/TextDataBlock/Items/FallingRockDestructible.asset
+    hash: 3E34EEE2AE9388C964848849A9E47B62939A8504B9B25FCB4858F8F05C7C48A0
+  - path: Assets/Item Spawner/Data/TextDataBlock/ItemSpawner/HideItems.asset
+    hash: DBFE8F205047073B32E2D5769CC6D1158357F110421229B54DB9351DAFEC0BC7
+  - path: Assets/Item Spawner/Data/TextDataBlock/ItemSpawner/ShowItems.asset
+    hash: 8A9ECE9E4D7B61F820B7C4A0C13D8B6849FFC7EAB35A21A0ABF6D26EEAC086A9
+  - path: Assets/Item Spawner/Data/TextDataBlock/ItemSpawner/Title.asset
+    hash: CA39F186EBD5F79D0927B4226969D0D835EDBB18A8B88897F806B204DAECFBE2
+  - path: Assets/Item Spawner/Item Spawner_Steam.asset
+    hash: 177155AEEB3D6AE4053140619CCA81991456B2AEF84F354BB76019CB3A639B2F
+  lastBuildLinux: 1

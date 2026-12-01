@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: ExtraSaddles
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 0bdcdad2766a4f569583778750ce21d2
+    name: ExtraSaddles
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Modifiers/SaddlePrefabModifier.cs
+      guid: a5bb6db7cbe85c949bba3b740db3fb2d
+    - path: Scripts/ExtraSaddlesMod.cs
+      guid: baa23ea3e336891418fb6e3bd4bcc9a0
+    - path: Bundles/ExtraSaddles_Windows.assetbundle
+      guid: 
+    - path: Bundles/ExtraSaddles_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/ExtraSaddles_Linux.assetbundle
+      guid: 
+    - path: Bundles/ExtraSaddles_Linux.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\ExtraSaddles
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/ExtraSaddles/Art/Sprite-00021.png
+    hash: 8AD4EC165E561972443138073604F68141A05EFE2933B3911B02CFB75FB5E33B:535c4096d2142c05fdc9fefd42677063
+  - path: Assets/ExtraSaddles/Art/Sprite-00022.png
+    hash: 279C255289B3BA0358D56C7CCEAF23AA8110DA4FA92DCCAF0BA8BD99BD3A18E9:407dd2880d619535f3d2a5e1c898b993
+  - path: Assets/ExtraSaddles/Art/Sprite-00023.png
+    hash: E85813CC3A255DA90E023CD4333F568A3E5C7FAB237631AADBD25045F158A41A:903af9ef3f31fe98767092939e9784d5
+  - path: Assets/ExtraSaddles/Art/Sprite-00024.png
+    hash: 5BBCBF84BAE7A5496226302C874B0CBC26F5BC66CE3ADD28FA822CB6D4B03F05:6a4ddd93e6530cf73e5ba10558342d4b
+  - path: Assets/ExtraSaddles/Art/Sprite-00025.png
+    hash: 6EBD425BE482C144B0E2F725F1D08AD5F9EA819C5EDC58C9EFA31A868E56BEFE:6e906c3df427aa42d821f1c1a40d4fed
+  - path: Assets/ExtraSaddles/Art/Sprite-00026.png
+    hash: 085B01D134DAFD5B1C0E10ADC9B2B6CE31E60B2C0B4A7838C5EC919E6039AB99:8ace6a8d1b60a9ce861b4e8d3e0d11b3
+  - path: Assets/ExtraSaddles/Art/Sprite-00027.png
+    hash: 1FA845C7D19D1D51796B540A50752E362B84666351F7A5BF2C1253BC04ADEB84:b3f36d1127c2bc96044d077cc1ce9b41
+  - path: Assets/ExtraSaddles/Art/Sprite-00028.png
+    hash: 9B4462C23C316476A7921501B89E50499057AC3A70E316392CB4E24DB047C21E:57dc023812c72e7c6682c9f31f8081a5
+  - path: Assets/ExtraSaddles/Art/Sprite-00029.png
+    hash: A659E0975E7267E721580DE4FFB4BBEC32D7EAA53E534D59B9D23323F310D16F:0899c87b3e319cd4a43a3662611a5641
+  - path: Assets/ExtraSaddles/Data/ExtraSaddles.asset
+    hash: 62614F8508A1ADE5293C00F0779A391FF760EC7710093DAB387125C0D7F9C377:c0ef0e4d82398ea75652a37a2a4068eb
+  - path: Assets/ExtraSaddles/Prefab/BasicSaddle.prefab
+    hash: 3B354504242BFAFB9505A237DA9341F919F54395E015080D7CE54E8BDC7A07AD:3f9940195eaccbe7f491f71a338a8fb3
+  - path: Assets/ExtraSaddles/Prefab/ImprovedSaddleEntity.prefab
+    hash: B3760FC19E346FC17807CF97447DC89C102E226D1827A7032D63433604900821:bff919173667b817016fbbdc366265f6
+  - path: Assets/ExtraSaddles/Prefab/SaddleEntity.prefab
+    hash: 269F1B4446470DE672A9A557C3A74F16A7C0BCA4A18C19C971EA2114DE40D820:9d00b1dfe288cf282c4dfd32aa035a52
+  lastBuildLinux: 1

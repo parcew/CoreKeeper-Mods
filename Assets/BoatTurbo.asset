@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: BoatTurbo
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 34599e29c23248628a942790d7fc93f9
+    name: BoatTurbo
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Systems/BoatTurboSystem.cs
+      guid: 15506eefad15f114fb8495c8295b9f9e
+    - path: Scripts/Commands/BoatTurboCommands.cs
+      guid: d3761d04330de104fb1113b3e891b8d9
+    - path: Scripts/BoatTurboMod.cs
+      guid: a20108dcbd62abe49a9ef723e2619f12
+    - path: Scripts/Generated/BoatTurboSystem__System_6002225600.g.cs
+      guid: 
+    - path: Bundles/BoatTurbo_Windows.assetbundle
+      guid: 
+    - path: Bundles/BoatTurbo_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/BoatTurbo_Linux.assetbundle
+      guid: 
+    - path: Bundles/BoatTurbo_Linux.assetbundle.manifest
+      guid: 
+    dependencies:
+    - modName: CoreLib
+      required: 1
+  modPath: Assets\BoatTurbo
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/BoatTurbo/Data/BoatTurbo.asset
+    hash: CCAB56286DC12EF026C6C2CDC7FBFBEC46913567EE6A58F552950D69E3E8603B:83dc260f56a0fe8e6788215fbf0aa568
+  - path: Assets/BoatTurbo/description.txt
+    hash: 81C3FF7A3AD90BA6C4191A88F85B9D4BA4796FD9CD36E9A9D0346FB02E3E77AC:b4f440aa170fa146c5cb6d4304128cc5
+  lastBuildLinux: 1

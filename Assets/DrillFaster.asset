@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: DrillFaster
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 1de604ced4df49e4af70844c394fbf3f
+    name: DrillFaster
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Systems/DrillFasterSystem.cs
+      guid: ef1fc7c43c060674eb501145fb5a47de
+    - path: Scripts/DrillFasterMod.cs
+      guid: 8b2dbb1d935a93640b03056d495d103f
+    - path: Scripts/Config/DrillFasterConfig.cs
+      guid: 71fd7f9ef66a18548935d749c00ed450
+    - path: Scripts/Commands/DrillSpeedCommand.cs
+      guid: 944b13660feb1c94299f0af8afc627a6
+    - path: Scripts/Generated/DrillFasterSystem__System_15694354880.g.cs
+      guid: 
+    - path: Bundles/DrillFaster_Windows.assetbundle
+      guid: 
+    - path: Bundles/DrillFaster_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/DrillFaster_Linux.assetbundle
+      guid: 
+    - path: Bundles/DrillFaster_Linux.assetbundle.manifest
+      guid: 
+    dependencies:
+    - modName: CoreLib
+      required: 1
+  modPath: Assets\DrillFaster
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/DrillFaster/Data/DrillFaster.asset
+    hash: 30C669F7CE79D0522244EC3CE2020339E9E7A8E5A8935638EF4D3F2C58105EF9:c20dbffc36523999aa8c0bfef16a2f2c
+  lastBuildLinux: 1

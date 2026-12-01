@@ -1,0 +1,233 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1733874239, guid: 5a7e404e57a3ed387bf565f46c30b9c1, type: 3}
+  m_Name: AimSkins
+  m_EditorClassIdentifier: 
+  m_overload:
+    m_address:
+      m_low: -1241650561003641786
+      m_high: 5666852478984632200
+  m_address:
+    m_low: 6896325882769793677
+    m_high: 1499038436777138411
+  m_dynamicCollections:
+    m_list: []
+  m_staticReferences:
+  - m_dataBlockRef:
+      m_address:
+        m_low: -7407056251260048217
+        m_high: -2316624311313931733
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 6864708687440158702
+        m_high: -4598529384244567752
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: -4524860645484528677
+        m_high: -3096671069510196725
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: -953581243016968728
+        m_high: -5736423396473049368
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 5639870248252445545
+        m_high: 8708975970840458730
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: -358903362156604575
+        m_high: 1289147016702479848
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: -876926883151574614
+        m_high: 8407078024066485979
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 6626125202318041905
+        m_high: -8056047397236360792
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: -4362610978084043384
+        m_high: -5251827820866714102
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: -25734262133480547
+        m_high: -8788145462755761815
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 4013939321132433612
+        m_high: -6052174189547494102
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 6747647565686816464
+        m_high: -184189987694151173
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 7013328590744237796
+        m_high: -6680873573338967207
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 4338125518614255664
+        m_high: -3144974605743047927
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 2316000614594489450
+        m_high: -8252175857990933382
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 158845586490900528
+        m_high: -2826638098444554664
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: -4705053605235196759
+        m_high: 3839684743615968027
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: -5803868073262946328
+        m_high: -7415391309364875944
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: -2417039674512698554
+        m_high: 89178778879427339
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: -6227344316506688893
+        m_high: -3379030225569343239
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: -2462329525955808880
+        m_high: 8855207782537959419
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: -7925136605045413314
+        m_high: -1371429336051612344
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 2698911275289088165
+        m_high: 3588390137629086328
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 5779295301330180111
+        m_high: 8575297665629767896
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 2982760464607582908
+        m_high: -6907867025806699064
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: -8618591631988511852
+        m_high: 6187067990217139834
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: -9217623434362081756
+        m_high: 7951338735424957979
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: -5911859250400855292
+        m_high: 4459991943052575992
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 3662808910484458955
+        m_high: 6883444900043836633
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: -3079094989706410385
+        m_high: 4661906413280029096
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 8211334458483296781
+        m_high: -8920127730978010407
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 699302030888374524
+        m_high: -4247068742250492888
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 1050713640620283353
+        m_high: -2177964382917970775
+    m_data:
+      rid: -2
+  - m_dataBlockRef:
+      m_address:
+        m_low: 883923647072276105
+        m_high: 2054819270253117400
+    m_data:
+      rid: -2
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }

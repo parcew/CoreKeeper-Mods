@@ -1,0 +1,75 @@
+* {
+    -unity-font-definition: url("project://database/Assets/LootFilter/Art/pixelify.ttf?fileID=12800000&guid=f5dfd62bbcf487a4f86b662de474df63&type=3#pixelify");
+}
+
+.NotificationContainer {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.Notification {
+    flex-direction: row;
+    align-items: center;
+    background-color: rgba(20, 15, 10, 0.95);
+    border-width: 1px;
+    border-color: rgb(215, 175, 105);
+    border-radius: 6px;
+    padding: 12px 22px;
+    opacity: 0;
+    scale: 0.9;
+    transition-property: opacity, scale;
+    transition-duration: 0.25s, 0.25s;
+    transition-timing-function: ease-out, ease-out;
+}
+
+.NotificationVisible {
+    opacity: 1;
+    scale: 1;
+}
+
+.NotificationHidden {
+    opacity: 0;
+    scale: 0.95;
+    transition-property: opacity, scale;
+    transition-duration: 0.3s, 0.3s;
+    transition-timing-function: ease-in, ease-in;
+}
+
+.NotificationItemIcon {
+    width: 32px;
+    height: 32px;
+    margin-right: 10px;
+    -unity-background-scale-mode: scale-to-fit;
+    flex-shrink: 0;
+}
+
+.NotificationLockIcon {
+    width: 28px;
+    height: 28px;
+    margin-right: 10px;
+    background-image: url("project://database/Assets/LootFilter/Art/icons.png?fileID=1895599597&guid=0557f68dea2da4342bd0bc1292a5984f&type=3#icons_0");
+    -unity-background-scale-mode: scale-to-fit;
+    flex-shrink: 0;
+}
+
+.NotificationLockIcon.Green {
+    -unity-background-image-tint-color: rgb(50, 200, 50);
+}
+
+.NotificationLockIcon.Red {
+    -unity-background-image-tint-color: rgb(200, 50, 50);
+}
+
+.NotificationMessage {
+    font-size: 16px;
+    color: rgb(255, 240, 200);
+    -unity-font-style: bold;
+    white-space: nowrap;
+    -unity-font-definition: url("project://database/Assets/LootFilter/Art/Inter.ttf?fileID=12800000&guid=1500aa20b904e1b4e922ddd87143944b&type=3#Inter");
+}

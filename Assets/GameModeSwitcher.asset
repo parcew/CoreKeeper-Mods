@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: GameModeSwitcher
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 2efa3785ad104dff9053d5aa6a8aca71
+    name: GameModeSwitcher
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 0
+    files:
+    - path: Scripts/Systems/GameModeRequestSystem.cs
+      guid: 141e6cf8f167d864e83580acebcec72f
+    - path: Scripts/Patches/SaveManagerPatch.cs
+      guid: b0136e4c578401540a9557255946a88e
+    - path: Scripts/Managers/GameModeManager.cs
+      guid: fbf0df0d277b88c40aead7c0bb0e1290
+    - path: Scripts/GameModeSwitcherMod.cs
+      guid: 5ccb17510bfaa4b4aa585b23bd4d6939
+    - path: Scripts/Components/GameModeChangeRequest.cs
+      guid: 51bb2a83a2a70884ebcb00cdf5203330
+    - path: Scripts/Commands/GameModeCommand.cs
+      guid: 989768388b3c13642ac56ba0d5dcf19e
+    - path: Scripts/Generated/GameModeRequestSystem__System_5602179260.g.cs
+      guid: 
+    - path: Bundles/GameModeSwitcher_Windows.assetbundle
+      guid: 
+    - path: Bundles/GameModeSwitcher_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/GameModeSwitcher_Linux.assetbundle
+      guid: 
+    - path: Bundles/GameModeSwitcher_Linux.assetbundle.manifest
+      guid: 
+    dependencies:
+    - modName: CoreLib
+      required: 1
+  modPath: Assets\GameModeSwitcher
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/GameModeSwitcher/Data/GameModeSwitcher.asset
+    hash: 218D34780E0BFD398C55192CA86B6FA113CBE22B091E395880FC5CBC50A0D5BA:759133f623ad5f821e4906bb918437b1
+  - path: Assets/GameModeSwitcher/description.txt
+    hash: F99D29567DD32E17BFF86ECEB6F6A2965CEB281D493E5DEBED534FECA11241D3:da4e5bbf1809d50e28e0f5a810b3b99a
+  lastBuildLinux: 1

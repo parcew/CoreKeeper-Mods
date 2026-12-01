@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: AutoReel
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 46de860ac9d8442d9d44703e4bb74c91
+    name: AutoReel
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 0
+    files:
+    - path: Scripts/Systems/AutoReelInputSystem.cs
+      guid: 1c32fffa3541c9648b145da5d4305bf5
+    - path: Scripts/AutoReelMod.cs
+      guid: 4a1fff0c89df95640a8db167df6df682
+    - path: Scripts/Generated/AutoReelInputSystem__JobEntity_7147042051.g.cs
+      guid: 
+    - path: Scripts/Generated/AutoReelInputSystem__System_714704200.g.cs
+      guid: 
+    - path: Bundles/AutoReel_Windows.assetbundle
+      guid: 
+    - path: Bundles/AutoReel_Windows.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\AutoReel
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/AutoReel/Data/AutoReel.asset
+    hash: 32A2C1571AB4375BEEBF50820528ED6C15ED8534594CA3A39466DA89336B23E6:affc5c301bf1b12f369871aa370d0cbf
+  lastBuildLinux: 0

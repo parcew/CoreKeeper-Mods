@@ -1,0 +1,154 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: MasterFishing
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 310e12c77dea4867b958ba35578ec5a2
+    name: MasterFishing
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/UI/UIBridge.cs
+      guid: 01aba0f5825b5b34bbf23552eaa0549e
+    - path: Scripts/UI/MenuScript.cs
+      guid: 9c0b5c2ed1c3ce14983a3a4d8baa2551
+    - path: Scripts/Systems/MasterFishingSystem.cs
+      guid: eaf33feace1abf448b115ebe4ba15151
+    - path: Scripts/Systems/DropServerSystem.cs
+      guid: 9a1bf9b624cb97e45b1b3f83bf479677
+    - path: Scripts/SharedUI/ModUICoordinator.cs
+      guid: 4331ae3b4c464ba4e81c9671dd8484ee
+    - path: Scripts/SharedUI/MasterFishingUIListener.cs
+      guid: 86bb37020efb95f4391f67c375399355
+    - path: Scripts/Pooling/MasterFishingPoolable.cs
+      guid: c02ce26993a56004ca3012ab7de757d6
+    - path: Scripts/Patches/HotbarScrollPatch.cs
+      guid: db7bcb4bb2add2e4482cee83d3f0c45b
+    - path: Scripts/Patches/CursorPatch.cs
+      guid: 7da63420a8290fe48a95115c440f2e2e
+    - path: Scripts/Menu/Options.cs
+      guid: 594784c0c570745489a9b99631314617
+    - path: Scripts/Menu/MenuOptionEnableExtraLoot.cs
+      guid: 1015ce5f42e3ca0458c7b4511ffc72f6
+    - path: Scripts/Menu/MenuOptionEnableCombo.cs
+      guid: f442d7892e78fba41809dbef4ca32214
+    - path: Scripts/Menu/MenuOptionEnableBonusXP.cs
+      guid: 760f3bd8cb9f4c345bb334925ab3d9f0
+    - path: Scripts/Menu/MenuAdder.cs
+      guid: 70fccf0892034894ea67ac0cec0dc60c
+    - path: Scripts/Menu/CyclingOption.cs
+      guid: 1a1efd13b5dff7f4494ab26bc2e9c4ea
+    - path: Scripts/MasterFishingMod.cs
+      guid: 95c8443b869efb744a808f35a163297a
+    - path: Scripts/Helpers/FormatHelper.cs
+      guid: e07e24fa933f8274cabb9f8353a45f77
+    - path: Scripts/Helpers/FishingLootHelper.cs
+      guid: 58d9d388a4a43c7488eaa9db082d0173
+    - path: Scripts/Helpers/FishingComboHelper.cs
+      guid: 82ac536b236e4724886d5c1b883b43ee
+    - path: Scripts/Helpers/DropRequestHelper.cs
+      guid: 36352f5d2ad8d01438cb5504e470b938
+    - path: Scripts/Helpers/ColorCycling.cs
+      guid: 944f581aa927ce440b9e7108acb48fe3
+    - path: Scripts/Definitions/FishingDatabase.cs
+      guid: d0b6ce994ee8e134d80b93cfa8161a0f
+    - path: Scripts/Components/MasterFishingSessionCD.cs
+      guid: 929e16352fcaa4940951558ccc8339c7
+    - path: Scripts/Components/DropItemRPC.cs
+      guid: facc1262d02910642ab1081b9fbda490
+    - path: Scripts/Generated/DropServerSystem__System_2528938760.g.cs
+      guid: 
+    - path: Scripts/Generated/MasterFishingSystem__System_3142383040.g.cs
+      guid: 
+    - path: Scripts/Generated/MasterFishing.Components_DropItemRPCCommandSerializer.cs
+      guid: 
+    - path: Bundles/MasterFishing_Linux.assetbundle
+      guid: 
+    - path: Bundles/MasterFishing_Linux.assetbundle.manifest
+      guid: 
+    - path: Bundles/MasterFishing_Windows.assetbundle
+      guid: 
+    - path: Bundles/MasterFishing_Windows.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\MasterFishing
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/MasterFishing/Art/Beryll_Angle_Fish.png
+    hash: B15E40E8D788842B58EDA011575E185879E4CA9965BBB7FF5D350B43B0778125
+  - path: Assets/MasterFishing/Art/cursor.png
+    hash: DECFBF438E07F3186C04A5B7A115D55334EA395EE17CA4B236F48A0A30B4F9B4
+  - path: Assets/MasterFishing/Art/masterfishing_bg.png
+    hash: 560443377ADFD141BAAEA11FC003DE9BB11998EAB9B0530B8EBA4120C04B2E8C
+  - path: Assets/MasterFishing/Art/PressStart2P-Regular.ttf
+    hash: 8D0248E41694FDD875DBCDE859EE1BAE5982ECFDC6C7E5E451B48950D29BA95A
+  - path: Assets/MasterFishing/Art/Roboto-Regular.ttf
+    hash: 15256405ECB0D880678833A582760EFAD538AB2932318B52C8105B267D159459
+  - path: Assets/MasterFishing/Art/sledge.png
+    hash: BCB2873994A3546B3880A90C4B765F9D8F6593E806040B47C5BEA2B42F0409CD
+  - path: Assets/MasterFishing/Data/MasterFishing.asset
+    hash: 3B8ADFB67D5910EA6B1E516190912530FB5C8F74FC150C92F014AF44823E9EAC
+  - path: Assets/MasterFishing/Data/TextDataBlock/MasterFishing/BonusExp.asset
+    hash: A95CE6C20B6BFA34BE53AC3388A6936F8EFE5762E839A797B5F24E80E8D1FF17
+  - path: Assets/MasterFishing/Data/TextDataBlock/MasterFishing/Catches.asset
+    hash: 1011618D6D4D2DDAF210E6D7C52770C7F85B6C8FEE89E2A68E7D2EE7155248A8
+  - path: Assets/MasterFishing/Data/TextDataBlock/MasterFishing/Chance.asset
+    hash: 1B09024CE680D5BD48886CA676D3ACEC0EC679E6624B6FC6C3A4594A738DD30A
+  - path: Assets/MasterFishing/Data/TextDataBlock/MasterFishing/Combo.asset
+    hash: 469D24E3531FEE4124B0018D902C33345BE6DDBE1CB9B7CFE0FF8469585680B8
+  - path: Assets/MasterFishing/Data/TextDataBlock/MasterFishing/EnableBonusXP.asset
+    hash: 9677E3A1F2B3027776A4789DEAF3E22550F0C1BB1CC4B0B7840A543AEB8F073A
+  - path: Assets/MasterFishing/Data/TextDataBlock/MasterFishing/EnableCombo.asset
+    hash: D54C018111FF66EB73A27CE9DD6BF99BD8A446343039A0F71EB3C8A126C2D19E
+  - path: Assets/MasterFishing/Data/TextDataBlock/MasterFishing/EnableExtraLoot.asset
+    hash: B8C4612E2137AA4DA9FB3C90EA6C38E25351AE7CBFF7A6B74EF4F29312FB97F9
+  - path: Assets/MasterFishing/Data/TextDataBlock/MasterFishing/Encyclopedia.asset
+    hash: 62D18BF51710D174CA9E4FD8B5892AA6B44B5C40D2E376E350937D279291C07A
+  - path: Assets/MasterFishing/Data/TextDataBlock/MasterFishing/Events.asset
+    hash: 6517F49BD3400FFC73C35CD1EB6A5989B2528E7D8497F6D8788D41DF9B3A0F71
+  - path: Assets/MasterFishing/Data/TextDataBlock/MasterFishing/ExtraLoot.asset
+    hash: C612C3C0C6312794236FC40ABAFF8556F010498CC9C69A3AD66E48FA089259BB
+  - path: Assets/MasterFishing/Data/TextDataBlock/MasterFishing/Header.asset
+    hash: 7596F0A8A3B9C68C32DDC52D9D8E140902E728275211DBF491D4EFF946801772
+  - path: Assets/MasterFishing/Data/TextDataBlock/MasterFishing/Hide.asset
+    hash: 9EBA826BC8030FC0289FEC7654C023DB2CB881910037F539C3C662BD3FBFA037
+  - path: Assets/MasterFishing/Data/TextDataBlock/MasterFishing/MaxCombo.asset
+    hash: B7B656897F059201E94B0243BE864E17FE47131178E431BDA07C4FF159DFF781
+  - path: Assets/MasterFishing/Data/TextDataBlock/MasterFishing/Name.asset
+    hash: 1AF67B74CBCB5C6655AF2E0E1D75D7F9BC3E461B6DD9961A5265D71FAB7F25B7
+  - path: Assets/MasterFishing/Data/TextDataBlock/MasterFishing/Show.asset
+    hash: 4435EB09B22691527A8DA4635E52BB21F3A123BA72F36869AA88B2C33BAAF0EB
+  - path: Assets/MasterFishing/Data/TextDataBlock/MasterFishing/Time.asset
+    hash: E073DE916099AB891054114F50CBF9CD1A92C81AB7359468EB05FDBB7C339853
+  - path: Assets/MasterFishing/MasterFishing_Steam.asset
+    hash: F9F35C8EF2E82A32D7E69CE2EECEA33AB1C8F5D8B26B2ED43DEED974AD524A43
+  - path: Assets/MasterFishing/UI/ItemTemplate.uxml
+    hash: 4A930D12462192B357894D3E9F83944EE43B89274F28A20D773525382CF793AF
+  - path: Assets/MasterFishing/UI/Menu.prefab
+    hash: B685305024A947B66050706268CF18E33D088F741C416F99F669D649ED6737CD
+  - path: Assets/MasterFishing/UI/MenuOptions.prefab
+    hash: 2D4B625D8A56E2C290586F0ED9F487FEA13CB21BA44779616A3BDA3286CE8D86
+  - path: Assets/MasterFishing/UI/MenuSettings.asset
+    hash: BF18D9599985AAF620A764B96DF1D2BD5EFDD1655AB8BF3C20E40BA806B79E6A
+  - path: Assets/MasterFishing/UI/MenuStyle.uss
+    hash: 312953719E6341CACC0B60AF273F415501F9001D682E1B9B6451FF3AB555E71E
+  - path: Assets/MasterFishing/UI/MenuTemplate.uxml
+    hash: 42B8066845EC54C39ECC3B762E5FA6DDDF4B6C034F1EC738961CB34590A0E1D6
+  lastBuildLinux: 1

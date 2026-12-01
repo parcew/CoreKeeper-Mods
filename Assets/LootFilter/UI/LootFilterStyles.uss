@@ -1,0 +1,721 @@
+* {
+    -unity-font-definition: url("project://database/Assets/LootFilter/Art/pixelify.ttf?fileID=12800000&guid=f5dfd62bbcf487a4f86b662de474df63&type=3#pixelify");
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("project://database/Assets/LootFilter/Art/Inter.ttf?fileID=12800000&guid=1500aa20b904e1b4e922ddd87143944b&type=3#Inter");
+}
+
+.MainContainer {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.82);
+}
+
+.TopContainer {
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-end;
+    width: 650px;
+    height: 64px;
+    margin: 0 0 -4px 250px;
+    flex-shrink: 0;
+}
+
+.BookBody {
+    flex-direction: row;
+    width: 900px;
+    height: 570px;
+    flex-shrink: 0;
+}
+
+.LeftContainer {
+    width: 250px;
+    height: 100%;
+    background-image: url("project://database/Assets/LootFilter/Art/cookbook_ui.png?fileID=449536918&guid=877a705e9c2342a4daf94f3a68467279&type=3#cookbook_ui_1");
+    flex-shrink: 0;
+    -unity-background-scale-mode: stretch-to-fill;
+    -unity-slice-scale: 0.3px;
+}
+
+.SubCategoryStaticContainer {
+    height: 100%;
+    width: 100%;
+    flex-direction: column;
+    justify-content: flex-start;
+    font-size: 14px;
+    overflow: hidden;
+}
+
+.SubCategoryScroll {
+    flex-grow: 1;
+    min-height: 0;
+    height: 100%;
+    width: 100%;
+    margin: 6px 0;
+}
+
+.SubCategoryScroll > .unity-scroll-view__content-viewport {
+    overflow: hidden;
+}
+
+.SubCategoryScroll .unity-scroll-view__content-container {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 8px 4px 8px 8px;
+}
+
+.SubCategoryScroll > .unity-scroll-view__vertical-scrollbar {
+    width: 8px;
+    background-color: rgba(20, 12, 6, 0.4);
+    border-width: 0;
+    margin-left: 2px;
+}
+
+.SubCategoryScroll .unity-scroller {
+    width: 8px;
+    background-color: transparent;
+    border-width: 0;
+    margin: 4px 0;
+}
+
+.SubCategoryScroll .unity-scroller .unity-base-slider__container {
+    flex-grow: 1;
+    width: 100%;
+    background-color: transparent;
+    border-width: 0;
+}
+
+.SubCategoryScroll .unity-scroller .unity-base-slider__tracker {
+    background-color: transparent;
+    border-width: 0;
+}
+
+.SubCategoryScroll .unity-scroller .unity-base-slider__dragger {
+    background-color: rgb(215, 175, 105);
+    border-width: 0;
+    border-radius: 4px;
+}
+
+.SubCategoryScroll .unity-scroller .unity-base-slider__dragger:hover {
+    background-color: rgb(235, 200, 130);
+}
+
+.SubCategoryScroll .unity-scroller .unity-repeat-button {
+    display: none;
+}
+
+.SubCategoryButton {
+    flex-direction: row;
+    align-items: flex-start;
+    min-height: 30px;
+    height: auto;
+    margin-bottom: 4px;
+    padding: 3px 8px 3px 5px;
+    background-color: rgba(20, 12, 6, 0.5);
+    border-width: 1px;
+    border-color: rgba(60, 40, 25, 0.4);
+    border-radius: 0;
+    flex-shrink: 0;
+    -unity-text-align: upper-left;
+    font-size: 14px;
+    scale: 1;
+    transition-property: border-color, scale;
+    transition-duration: 0.15s, 0.1s;
+    transition-timing-function: ease-out, ease-out;
+}
+
+.SubCategoryButton:hover {
+    border-color: rgb(168, 119, 84);
+    background-image: url("project://database/Assets/LootFilter/Art/creative_ui.png?fileID=1103588893&guid=db7364eeea31d2b43bd6a11783975928&type=3#creative_ui_2");
+    -unity-slice-scale: 0.7px;
+}
+
+.SubCategoryButton:active {
+    scale: 0.97;
+}
+
+.SubCategoryButton.SubCategoryActive {
+    background-color: rgba(30, 17, 8, 0.9);
+    border-color: rgb(215, 175, 105);
+    border-width: 1px;
+}
+
+.SubCategoryIcon {
+    width: 36px;
+    height: 36px;
+    margin-right: 6px;
+    flex-shrink: 0;
+}
+
+.SubCategoryName {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    font-size: 14px;
+    color: rgb(210, 185, 150);
+    -unity-text-align: upper-left;
+    white-space: normal;
+    visibility: visible;
+    display: flex;
+    -unity-paragraph-spacing: 2px;
+}
+
+.SubCategoryButton:hover .SubCategoryName {
+    color: rgb(255, 245, 220);
+    -unity-font-style: bold;
+}
+
+.SubCategoryButton.SubCategoryActive .SubCategoryName {
+    color: rgb(255, 220, 120);
+    -unity-font-style: bold;
+    text-shadow: 1px 1px 0 rgb(0, 0, 0);
+}
+
+.RightContainer {
+    width: 650px;
+    height: 100%;
+    background-image: url("project://database/Assets/LootFilter/Art/cookbook_ui.png?fileID=880511361&guid=877a705e9c2342a4daf94f3a68467279&type=3#cookbook_ui_0");
+    flex-shrink: 0;
+    flex-direction: column;
+    padding: 16px 28px 16px 28px;
+    -unity-background-scale-mode: stretch-to-fill;
+    overflow: hidden;
+    -unity-slice-scale: 0.3px;
+}
+
+.TabContent {
+    flex-direction: column;
+    flex-grow: 1;
+    width: 100%;
+    overflow: hidden;
+}
+
+.ExploreTabContent, .SearchTabContent, .BlockedTabContent {
+    align-items: center;
+}
+
+.SettingsContent {
+    justify-content: flex-start;
+}
+
+.GridTitleHeader {
+    font-size: 16px;
+    color: rgb(60, 35, 20);
+    -unity-font-style: bold;
+    margin: 0 0 8px 2px;
+    letter-spacing: 2px;
+    padding-bottom: 4px;
+}
+
+.GridTitleRow {
+    flex-shrink: 0;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+    width: 100%;
+    margin-bottom: 8px;
+    border-bottom-width: 2px;
+    border-bottom-color: rgba(160, 120, 80, 0.6);
+}
+
+.SearchBarRow {
+    flex-shrink: 0;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 12px;
+}
+
+.SearchQueryField {
+    width: 500px;
+    height: 40px;
+    padding: 0 14px;
+    font-size: 14px;
+    background-color: rgba(20, 12, 6, 0.5);
+    border-width: 1px;
+    border-color: rgba(160, 120, 80, 0.6);
+    border-radius: 6px;
+    color: rgb(20, 15, 10);
+}
+
+.SearchQueryField .unity-text-input {
+    background-color: transparent;
+    border-width: 0;
+    color: rgb(20, 15, 10);
+    font-size: 14px;
+    padding: 0 6px;
+}
+
+.SearchQueryField:focus {
+    border-color: rgb(215, 175, 105);
+}
+
+.ExploreCounter {
+    font-size: 15px;
+    color: rgb(60, 35, 20);
+    letter-spacing: 1px;
+    -unity-font-definition: url("project://database/Assets/LootFilter/Art/Inter.ttf?fileID=12800000&guid=1500aa20b904e1b4e922ddd87143944b&type=3#Inter");
+}
+
+.PaginationGroup {
+    flex-direction: row;
+    align-items: center;
+}
+
+.PageButton {
+    width: 30px;
+    height: 30px;
+    background-color: rgba(20, 12, 6, 0.5);
+    border-width: 1px;
+    border-color: rgba(160, 120, 80, 0.6);
+    border-radius: 4px;
+    color: rgb(210, 185, 150);
+    font-size: 14px;
+    padding: 0;
+    scale: 1;
+    transition-property: border-color, color, scale;
+    transition-duration: 0.15s, 0.15s, 0.1s;
+    transition-timing-function: ease-out, ease-out, ease-out;
+}
+
+.PageButton:hover {
+    border-color: rgb(168, 119, 84);
+    color: rgb(255, 245, 220);
+}
+
+.PageButton:active {
+    scale: 0.93;
+}
+
+.PageLabel {
+    font-size: 14px;
+    color: rgb(60, 35, 20);
+    margin: 0 8px;
+    -unity-font-definition: url("project://database/Assets/LootFilter/Art/Inter.ttf?fileID=12800000&guid=1500aa20b904e1b4e922ddd87143944b&type=3#Inter");
+}
+
+.GridContainer {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-content: flex-start;
+    width: 100%;
+    flex-grow: 1;
+    margin: 0;
+    padding: 0;
+}
+
+.ItemSlot {
+    width: 12.5%;
+    height: 73px;
+    flex-shrink: 0;
+    margin: 0;
+    padding: 0;
+    border-radius: 0;
+    border-width: 1px;
+    border-color: rgba(160, 120, 80, 0.5);
+    align-items: center;
+    justify-content: center;
+    background-image: url("project://database/Assets/LootFilter/Art/ui_classic.png?fileID=-1077625897&guid=4fe9e85596615094e9235403b8bc8fe7&type=3#ui_slot_background");
+    -unity-background-scale-mode: stretch-to-fill;
+    overflow: hidden;
+    -unity-slice-scale: 0.3px;
+    opacity: 1;
+    scale: 1;
+    transition-property: opacity, scale;
+    transition-duration: 0.2s, 0.1s;
+    transition-timing-function: ease-out, ease-out;
+}
+
+.BlockedSlot {
+    border-width: 2px;
+    border-color: rgb(196, 62, 48);
+}
+
+.BlockedSlot .SlotIcon {
+    -unity-background-image-tint-color: rgb(150, 150, 150);
+    opacity: 0.8;
+}
+
+.SlotHighlight {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    -unity-background-scale-mode: stretch-to-fill;
+    background-image: url("project://database/Assets/LootFilter/Art/ui_classic.png?fileID=671984917&guid=4fe9e85596615094e9235403b8bc8fe7&type=3#ui_slot_selected_border");
+    -unity-slice-scale: 0.5px;
+    opacity: 0;
+    transition-property: opacity;
+    transition-duration: 0.1s;
+    transition-timing-function: ease-out;
+}
+
+.ItemSlot:hover .SlotHighlight {
+    opacity: 1;
+}
+
+.ItemSlot:active {
+    scale: 0.97;
+}
+
+.SlotIcon {
+    position: absolute;
+    width: 52px;
+    height: 52px;
+    left: 50%;
+    top: 50%;
+    margin-left: -26px;
+    margin-top: -26px;
+    -unity-background-scale-mode: scale-to-fit;
+    opacity: 1;
+}
+
+.RarityBorder {
+    position: absolute;
+    top: 3px;
+    right: 3px;
+    bottom: 3px;
+    left: 3px;
+    background-color: transparent;
+}
+
+.BlockedIndicator {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    right: 2px;
+    top: 2px;
+    border-radius: 10px;
+    background-color: rgba(15, 8, 4, 0.75);
+    border-width: 1px;
+    border-color: rgb(196, 62, 48);
+    opacity: 0;
+    scale: 0.7;
+    transition-property: opacity, scale;
+    transition-duration: 0.2s, 0.2s;
+    transition-timing-function: ease-out, ease-out;
+}
+
+.BlockedIndicator.Active {
+    opacity: 1;
+    scale: 1;
+}
+
+.BlockedIndicatorIcon {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    left: 50%;
+    top: 50%;
+    margin-left: -6px;
+    margin-top: -6px;
+    -unity-background-scale-mode: scale-to-fit;
+    background-image: url("project://database/Assets/LootFilter/Art/icons.png?fileID=1895599597&guid=0557f68dea2da4342bd0bc1292a5984f&type=3#icons_0");
+    -unity-background-image-tint-color: rgb(255, 210, 130);
+}
+
+.TopCategoryTab {
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    height: 64px;
+    width: 64px;
+    padding: 0;
+    margin: 0 6px -4px 0;
+    background-color: transparent;
+    border-width: 0;
+    background-image: url("project://database/Assets/LootFilter/Art/ui_classic.png?fileID=847757023&guid=4fe9e85596615094e9235403b8bc8fe7&type=3#ui_tab");
+    -unity-background-scale-mode: stretch-to-fill;
+    -unity-background-image-tint-color: rgb(140, 140, 140);
+    overflow: hidden;
+    -unity-slice-scale: 0.3px;
+    scale: 1;
+    transition-property: scale;
+    transition-duration: 0.1s;
+    transition-timing-function: ease-out;
+}
+
+.TopCategoryTab:hover {
+    -unity-background-image-tint-color: rgb(200, 200, 200);
+    -unity-slice-scale: 0.3px;
+}
+
+.TopCategoryTab.TabActive {
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+}
+
+.TopCategoryTab:active {
+    scale: 0.94;
+}
+
+.TabIconShadow {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    left: 50%;
+    top: 50%;
+    margin: -20px 0 0 -20px;
+    translate: 2px 2px;
+    -unity-background-scale-mode: stretch-to-fill;
+    -unity-background-image-tint-color: rgb(10, 6, 3);
+}
+
+.TabIcon {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    left: 50%;
+    top: 50%;
+    margin: -20px 0 0 -20px;
+    -unity-background-scale-mode: stretch-to-fill;
+    -unity-background-image-tint-color: rgb(130, 130, 130);
+    transition-property: -unity-background-image-tint-color;
+    transition-duration: 0.15s;
+    transition-timing-function: ease-out;
+}
+
+.TopCategoryTab:hover .TabIcon {
+    -unity-background-image-tint-color: rgb(210, 210, 210);
+}
+
+.TopCategoryTab.TabActive .TabIcon {
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+}
+
+.TabBadge {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    font-size: 12px;
+    color: rgb(255, 220, 120);
+    -unity-font-style: bold;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 2px 6px;
+    border-radius: 8px;
+}
+
+.FilterButtonsGroup {
+    flex-direction: row;
+    align-items: center;
+    margin-left: auto;
+}
+
+.ActionButton {
+    padding: 6px 14px;
+    background-color: rgba(20, 12, 6, 0.5);
+    border-width: 1px;
+    border-color: rgba(160, 120, 80, 0.6);
+    border-radius: 4px;
+    color: rgb(210, 185, 150);
+    font-size: 14px;
+    margin-left: 8px;
+    scale: 1;
+    transition-property: border-color, color, scale;
+    transition-duration: 0.15s, 0.15s, 0.1s;
+    transition-timing-function: ease-out, ease-out, ease-out;
+}
+
+.ActionButton:hover {
+    border-color: rgb(168, 119, 84);
+    color: rgb(255, 245, 220);
+}
+
+.ActionButton:active {
+    scale: 0.95;
+}
+
+.SettingsRow {
+    flex-direction: row;
+    align-items: center;
+    padding: 8px 10px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    transition-property: background-color;
+    transition-duration: 0.15s;
+}
+
+.SettingsRow:hover {
+    background-color: rgba(60, 40, 25, 0.15);
+}
+
+.SettingsToggle {
+    margin-right: 12px;
+}
+
+.SettingsToggle > .unity-toggle__input {
+    margin: 0;
+}
+
+.SettingsToggle .unity-toggle__checkmark {
+    width: 22px;
+    height: 22px;
+    background-color: rgba(20, 12, 6, 0.5);
+    border-width: 1px;
+    border-color: rgba(160, 120, 80, 0.6);
+    border-radius: 4px;
+    background-image: none;
+    transition-property: border-color, background-color;
+    transition-duration: 0.15s, 0.15s;
+    transition-timing-function: ease-out, ease-out;
+}
+
+.SettingsToggle:hover .unity-toggle__checkmark {
+    border-color: rgb(168, 119, 84);
+}
+
+.SettingsToggle:checked .unity-toggle__checkmark {
+    background-color: rgba(30, 17, 8, 0.9);
+    border-color: rgb(215, 175, 105);
+    background-image: url("project://database/Assets/LootFilter/Art/icons.png?fileID=1895599597&guid=0557f68dea2da4342bd0bc1292a5984f&type=3#icons_0");
+    -unity-background-scale-mode: scale-to-fit;
+    -unity-background-image-tint-color: rgb(255, 210, 130);
+}
+
+.SettingsLabel {
+    font-size: 16px;
+    color: rgb(60, 35, 20);
+}
+
+.NotificationContainer {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.Notification {
+    flex-direction: row;
+    align-items: center;
+    background-color: rgba(20, 15, 10, 0.95);
+    border-width: 1px;
+    border-color: rgb(215, 175, 105);
+    border-radius: 6px;
+    padding: 10px 16px;
+    margin-top: 8px;
+    opacity: 0;
+    scale: 0.9;
+    transition-property: opacity, scale;
+    transition-duration: 0.25s, 0.25s;
+    transition-timing-function: ease-out, ease-out;
+}
+
+.NotificationVisible {
+    opacity: 1;
+    scale: 1;
+}
+
+.NotificationHidden {
+    opacity: 0;
+    scale: 0.95;
+    transition-property: opacity, scale;
+    transition-duration: 0.3s, 0.3s;
+    transition-timing-function: ease-in, ease-in;
+}
+
+.NotificationIcon {
+    width: 24px;
+    height: 24px;
+    margin-right: 10px;
+    -unity-background-scale-mode: scale-to-fit;
+    flex-shrink: 0;
+}
+
+.NotificationMessage {
+    font-size: 16px;
+    color: rgb(255, 240, 200);
+    -unity-font-style: bold;
+    white-space: nowrap;
+    -unity-font-definition: url("project://database/Assets/LootFilter/Art/Inter.ttf?fileID=12800000&guid=1500aa20b904e1b4e922ddd87143944b&type=3#Inter");
+}
+
+.TabExplore .TabIcon {
+    background-image: url("project://database/Packages/dev.pugstorm.corekeeper.assets/Sprite/lootsprite_afLargeDestructible.asset?fileID=21300000&guid=4b5f08bcf4e7349469b12b35e43593c1&type=2#lootsprite_afLargeDestructible");
+}
+
+.TabSearch .TabIcon {
+    background-image: url("project://database/Packages/dev.pugstorm.corekeeper.assets/Sprite/icon_search.asset?fileID=21300000&guid=d5c75a94e7b21004a9981cf594bef1b7&type=2#icon_search");
+}
+
+.TabBlocked .TabIcon {
+    background-image: url("project://database/Assets/LootFilter/Art/icons.png?fileID=1895599597&guid=0557f68dea2da4342bd0bc1292a5984f&type=3#icons_0");
+}
+
+.TabSettings .TabIcon {
+    background-image: url("project://database/Packages/dev.pugstorm.corekeeper.assets/Sprite/lootsprites_162.asset?fileID=21300000&guid=274f28dd90b63aa46bfd93f603158714&type=2#lootsprites_162");
+}
+
+.TabExplore .TabIconShadow {
+    background-image: url("project://database/Packages/dev.pugstorm.corekeeper.assets/Sprite/lootsprite_afLargeDestructible.asset?fileID=21300000&guid=4b5f08bcf4e7349469b12b35e43593c1&type=2#lootsprite_afLargeDestructible");
+}
+
+.TabSearch .TabIconShadow {
+    background-image: url("project://database/Packages/dev.pugstorm.corekeeper.assets/Sprite/icon_search.asset?fileID=21300000&guid=d5c75a94e7b21004a9981cf594bef1b7&type=2#icon_search");
+}
+
+.TabBlocked .TabIconShadow {
+    background-image: url("project://database/Assets/LootFilter/Art/icons.png?fileID=1895599597&guid=0557f68dea2da4342bd0bc1292a5984f&type=3#icons_0");
+}
+
+.TabSettings .TabIconShadow {
+    background-image: url("project://database/Packages/dev.pugstorm.corekeeper.assets/Sprite/lootsprites_162.asset?fileID=21300000&guid=274f28dd90b63aa46bfd93f603158714&type=2#lootsprites_162");
+}
+
+.TooltipContainer {
+    position: absolute;
+    background-color: rgba(20, 15, 10, 0.95);
+    border-width: 1px;
+    border-color: rgb(215, 175, 105);
+    border-radius: 4px;
+    padding: 6px 12px;
+    flex-direction: row;
+    align-items: center;
+    opacity: 0;
+    display: none;
+    transition-property: opacity;
+    transition-duration: 0.15s;
+    transition-timing-function: ease-out;
+}
+
+.TooltipContainer.TooltipVisible {
+    opacity: 1;
+    display: flex;
+}
+
+.TooltipLockIcon {
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+    background-image: url("project://database/Assets/LootFilter/Art/icons.png?fileID=1895599597&guid=0557f68dea2da4342bd0bc1292a5984f&type=3#icons_0");
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.TooltipLockIcon.Green {
+    -unity-background-image-tint-color: rgb(50, 200, 50);
+}
+
+.TooltipLockIcon.Red {
+    -unity-background-image-tint-color: rgb(200, 50, 50);
+}
+
+.TooltipLabel {
+    font-size: 16px;
+    color: rgb(255, 240, 200);
+    -unity-font-style: bold;
+    white-space: nowrap;
+    -unity-font-definition: url("project://database/Assets/LootFilter/Art/Inter.ttf?fileID=12800000&guid=1500aa20b904e1b4e922ddd87143944b&type=3#Inter");
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.8);
+}
+
+.SubCategoryIcon.AllIcon {
+    background-image: url("project://database/Packages/dev.pugstorm.corekeeper.assets/Sprite/lootsprite_afLargeDestructible.asset?fileID=21300000&guid=4b5f08bcf4e7349469b12b35e43593c1&type=2#lootsprite_afLargeDestructible");
+}

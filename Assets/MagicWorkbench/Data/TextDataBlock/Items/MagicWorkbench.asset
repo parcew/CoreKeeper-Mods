@@ -1,0 +1,183 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2108018792, guid: e853a5af7d19630282ad0af7b5dabadc, type: 3}
+  m_Name: MagicWorkbench
+  m_EditorClassIdentifier: 
+  m_overload:
+    m_address:
+      m_low: 0
+      m_high: 0
+  m_address:
+    m_low: -7830378920642847700
+    m_high: -4169521200700904902
+  m_dynamicCollections:
+    m_list: []
+  m_localizedTexts:
+    keys:
+    - m_low: 8319415704751845611
+      m_high: -6023042414290333943
+    - m_low: -2957573344710624914
+      m_high: 6297677370195620808
+    - m_low: 681352171529052915
+      m_high: 2314507893210082619
+    - m_low: 6040640903323332866
+      m_high: 4472318406855671320
+    - m_low: 5554070574462901973
+      m_high: -3923471906115629047
+    - m_low: 4644340974835219079
+      m_high: -8672482724880852038
+    - m_low: -7722434995445778156
+      m_high: 2655981564484923289
+    - m_low: -2052239290651699458
+      m_high: -8389256263833660117
+    - m_low: 7851011593462244222
+      m_high: 4794823751170882376
+    - m_low: -998452581336238672
+      m_high: -1236628366252422438
+    - m_low: 555117963105384372
+      m_high: 3194402766475108890
+    - m_low: 7837645069971566515
+      m_high: 4238944138262099067
+    - m_low: 7031320391619404414
+      m_high: 5017443214120506826
+    values:
+    - m_language:
+        m_address:
+          m_low: 8319415704751845611
+          m_high: -6023042414290333943
+      title: "\u9B54\u6CD5\u5DE5\u4F5C\u53F0"
+      description: "\u5965\u672F\u53F0\uFF0C\u6CD5\u5E08\u4EEC\u5728\u6B64\u5F15\u5BFC\u80FD\u91CF\uFF0C\u94F8\u9020\u6CE8\u80FD\u6B66\u5668\u3001\u9644\u9B54\u62A4\u7532\u4E0E\u9B54\u6CD5\u673A\u52A8\u5723\u7269\u3002\u5B83\u80FD\u5C06\u666E\u901A\u6750\u6599\u8F6C\u5316\u4E3A\u4F20\u5947\u795E\u5668\u3002"
+    - m_language:
+        m_address:
+          m_low: -2957573344710624914
+          m_high: 6297677370195620808
+      title: "\u9B54\u6CD5\u5DE5\u4F5C\u81FA"
+      description: "\u5967\u8853\u81FA\uFF0C\u6CD5\u5E2B\u5011\u5728\u6B64\u5F15\u5C0E\u80FD\u91CF\uFF0C\u9444\u9020\u6CE8\u80FD\u6B66\u5668\u3001\u9644\u9B54\u8B77\u7532\u8207\u9B54\u6CD5\u6A5F\u52D5\u8056\u7269\u3002\u5B83\u80FD\u5C07\u666E\u901A\u6750\u6599\u8F49\u5316\u70BA\u50B3\u5947\u795E\u5668\u3002"
+    - m_language:
+        m_address:
+          m_low: 681352171529052915
+          m_high: 2314507893210082619
+      title: Magic Workbench
+      description: Arcane bench where mages channel energy to forge imbued weapons,
+        enchanted armor, and relics of magical mobility. It turns common materials
+        into legendary artifacts.
+    - m_language:
+        m_address:
+          m_low: 6040640903323332866
+          m_high: 4472318406855671320
+      title: "\xC9tabli magique"
+      description: "\xC9tabli arcanique o\xF9 les mages canalisent l'\xE9nergie pour
+        forger des armes impr\xE9gn\xE9es, des armures enchant\xE9es et des reliques
+        de mobilit\xE9 magique. Transforme des mat\xE9riaux communs en artefacts
+        l\xE9gendaires."
+    - m_language:
+        m_address:
+          m_low: 5554070574462901973
+          m_high: -3923471906115629047
+      title: Magische Werkbank
+      description: "Arkane Werkbank, an der Magier Energie kanalisieren, um von Magie
+        erf\xFCllte Waffen, verzauberte R\xFCstungen und Relikte magischer Mobilit\xE4t
+        zu schmieden. Verwandelt gew\xF6hnliche Materialien in legend\xE4re Artefakte."
+    - m_language:
+        m_address:
+          m_low: 4644340974835219079
+          m_high: -8672482724880852038
+      title: Banco Magico
+      description: "Banco arcano dove i maghi incanalano l'energia per forgiare armi
+        intrise di potere, armature incantate e reliquie della mobilit\xE0 magica.
+        Trasforma materiali comuni in artefatti leggendari."
+    - m_language:
+        m_address:
+          m_low: -7722434995445778156
+          m_high: 2655981564484923289
+      title: "\u9B54\u6CD5\u306E\u4F5C\u696D\u53F0"
+      description: "\u9B54\u8853\u5E2B\u304C\u30A8\u30CD\u30EB\u30AE\u30FC\u3092\u6CE8\u304E\u8FBC\u307F\u3001\u9B54\u529B\u3092\u5E2F\u3073\u305F\u6B66\u5668\u3001\u30A8\u30F3\u30C1\u30E3\u30F3\u30C8\u3055\u308C\u305F\u9632\u5177\u3001\u9B54\u6CD5\u306E\u6A5F\u52D5\u529B\u3092\u79D8\u3081\u305F\u30EC\u30EA\u30C3\u30AF\u3092\u935B\u9020\u3059\u308B\u305F\u3081\u306E\u30A2\u30EB\u30B1\u30A4\u30F3\u30D9\u30F3\u30C1\u3002\u3042\u308A\u3075\u308C\u305F\u6750\u6599\u3092\u4F1D\u8AAC\u306E\u30A2\u30FC\u30C6\u30A3\u30D5\u30A1\u30AF\u30C8\u3078\u3068\u5909\u8C8C\u3055\u305B\u308B\u3002"
+    - m_language:
+        m_address:
+          m_low: -2052239290651699458
+          m_high: -8389256263833660117
+      title: "\uB9C8\uBC95 \uC791\uC5C5\uB300"
+      description: "\uB9C8\uBC95\uC0AC\uAC00 \uC5D0\uB108\uC9C0\uB97C \uC9D1\uC911\uC2DC\uCF1C
+        \uB9C8\uB825\uC774 \uAE43\uB4E0 \uBB34\uAE30, \uB9C8\uBC95 \uBD80\uC5EC\uB41C
+        \uBC29\uC5B4\uAD6C, \uB9C8\uBC95 \uAE30\uB3D9\uB825\uC758 \uC720\uBB3C\uC744
+        \uC81C\uC791\uD558\uB294 \uBE44\uC804 \uC791\uC5C5\uB300. \uD3C9\uBC94\uD55C
+        \uC7AC\uB8CC\uB97C \uC804\uC124\uC758 \uC720\uBB3C\uB85C \uBC14\uAFD4\uB0C5\uB2C8\uB2E4."
+    - m_language:
+        m_address:
+          m_low: 7851011593462244222
+          m_high: 4794823751170882376
+      title: "Bancada M\xE1gica"
+      description: "Bancada arcana onde magos canalizam energia para forjar armas
+        imbu\xEDdas, armaduras encantadas e rel\xEDquias de mobilidade m\xE1gica.
+        Transforma materiais comuns em artefatos lend\xE1rios."
+    - m_language:
+        m_address:
+          m_low: -998452581336238672
+          m_high: -1236628366252422438
+      title: "\u041C\u0430\u0433\u0438\u0447\u0435\u0441\u043A\u0438\u0439 \u0432\u0435\u0440\u0441\u0442\u0430\u043A"
+      description: "\u041C\u0430\u0433\u0438\u0447\u0435\u0441\u043A\u0438\u0439
+        \u0432\u0435\u0440\u0441\u0442\u0430\u043A, \u0433\u0434\u0435 \u0432\u043E\u043B\u0448\u0435\u0431\u043D\u0438\u043A\u0438
+        \u043D\u0430\u043F\u0440\u0430\u0432\u043B\u044F\u044E\u0442 \u044D\u043D\u0435\u0440\u0433\u0438\u044E
+        \u0434\u043B\u044F \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u044F \u0437\u0430\u0440\u044F\u0436\u0435\u043D\u043D\u043E\u0433\u043E
+        \u043E\u0440\u0443\u0436\u0438\u044F, \u0437\u0430\u0447\u0430\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u0445
+        \u0434\u043E\u0441\u043F\u0435\u0445\u043E\u0432 \u0438 \u0440\u0435\u043B\u0438\u043A\u0432\u0438\u0439
+        \u043C\u0430\u0433\u0438\u0447\u0435\u0441\u043A\u043E\u0439 \u043C\u043E\u0431\u0438\u043B\u044C\u043D\u043E\u0441\u0442\u0438.
+        \u041F\u0440\u0435\u0432\u0440\u0430\u0449\u0430\u0435\u0442 \u043E\u0431\u044B\u0447\u043D\u044B\u0435
+        \u043C\u0430\u0442\u0435\u0440\u0438\u0430\u043B\u044B \u0432 \u043B\u0435\u0433\u0435\u043D\u0434\u0430\u0440\u043D\u044B\u0435
+        \u0430\u0440\u0442\u0435\u0444\u0430\u043A\u0442\u044B."
+    - m_language:
+        m_address:
+          m_low: 555117963105384372
+          m_high: 3194402766475108890
+      title: "Mesa m\xE1gica"
+      description: "Banco arcano donde los magos canalizan energ\xEDa para forjar
+        armas imbuidas, armaduras encantadas y reliquias de movilidad m\xE1gica.
+        Convierte materiales comunes en artefactos legendarios."
+    - m_language:
+        m_address:
+          m_low: 7837645069971566515
+          m_high: 4238944138262099067
+      title: "\u0E41\u0E17\u0E48\u0E19\u0E40\u0E27\u0E17\u0E21\u0E19\u0E15\u0E23\u0E4C"
+      description: "\u0E41\u0E17\u0E48\u0E19\u0E40\u0E27\u0E17\u0E21\u0E19\u0E15\u0E23\u0E4C\u0E17\u0E35\u0E48\u0E19\u0E31\u0E01\u0E40\u0E27\u0E17\u0E43\u0E0A\u0E49\u0E40\u0E1B\u0E47\u0E19\u0E28\u0E39\u0E19\u0E22\u0E4C\u0E23\u0E27\u0E21\u0E1E\u0E25\u0E31\u0E07\u0E07\u0E32\u0E19\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E2A\u0E23\u0E49\u0E32\u0E07\u0E2D\u0E32\u0E27\u0E38\u0E18\u0E2D\u0E32\u0E1A\u0E40\u0E27\u0E17
+        \u0E0A\u0E38\u0E14\u0E40\u0E01\u0E23\u0E32\u0E30\u0E23\u0E48\u0E32\u0E22\u0E21\u0E19\u0E15\u0E23\u0E4C
+        \u0E41\u0E25\u0E30\u0E27\u0E31\u0E15\u0E16\u0E38\u0E42\u0E1A\u0E23\u0E32\u0E13\u0E41\u0E2B\u0E48\u0E07\u0E01\u0E32\u0E23\u0E40\u0E04\u0E25\u0E37\u0E48\u0E2D\u0E19\u0E44\u0E2B\u0E27\u0E14\u0E49\u0E27\u0E22\u0E40\u0E27\u0E17\u0E21\u0E19\u0E15\u0E23\u0E4C
+        \u0E21\u0E31\u0E19\u0E40\u0E1B\u0E25\u0E35\u0E48\u0E22\u0E19\u0E27\u0E31\u0E2A\u0E14\u0E38\u0E18\u0E23\u0E23\u0E21\u0E14\u0E32\u0E43\u0E2B\u0E49\u0E01\u0E25\u0E32\u0E22\u0E40\u0E1B\u0E47\u0E19\u0E2A\u0E34\u0E48\u0E07\u0E1B\u0E23\u0E30\u0E14\u0E34\u0E29\u0E10\u0E4C\u0E43\u0E19\u0E15\u0E33\u0E19\u0E32\u0E19"
+    - m_language:
+        m_address:
+          m_low: 7031320391619404414
+          m_high: 5017443214120506826
+      title: "\u041C\u0430\u0433\u0456\u0447\u043D\u0438\u0439 \u0432\u0435\u0440\u0441\u0442\u0430\u0442"
+      description: "\u0410\u0440\u043A\u0430\u043D\u043E\u0432\u0438\u0439 \u0432\u0435\u0440\u0441\u0442\u0430\u0442,
+        \u0434\u0435 \u043C\u0430\u0433\u0438 \u0441\u043F\u0440\u044F\u043C\u043E\u0432\u0443\u044E\u0442\u044C
+        \u0435\u043D\u0435\u0440\u0433\u0456\u044E, \u0449\u043E\u0431 \u0441\u0442\u0432\u043E\u0440\u044E\u0432\u0430\u0442\u0438
+        \u043D\u0430\u043F\u043E\u0432\u043D\u0435\u043D\u0443 \u0441\u0438\u043B\u043E\u044E
+        \u0437\u0431\u0440\u043E\u044E, \u0437\u0430\u0447\u0430\u0440\u043E\u0432\u0430\u043D\u0456
+        \u043E\u0431\u043B\u0430\u0434\u0443\u043D\u043A\u0438 \u0442\u0430 \u0440\u0435\u043B\u0456\u043A\u0432\u0456\u0457
+        \u043C\u0430\u0433\u0456\u0447\u043D\u043E\u0457 \u043C\u043E\u0431\u0456\u043B\u044C\u043D\u043E\u0441\u0442\u0456.
+        \u041F\u0435\u0440\u0435\u0442\u0432\u043E\u0440\u044E\u0454 \u0437\u0432\u0438\u0447\u0430\u0439\u043D\u0456
+        \u043C\u0430\u0442\u0435\u0440\u0456\u0430\u043B\u0438 \u043D\u0430 \u043B\u0435\u0433\u0435\u043D\u0434\u0430\u0440\u043D\u0456
+        \u0430\u0440\u0442\u0435\u0444\u0430\u043A\u0442\u0438."
+  m_localizationHint: 
+  m_prevImportPrimaryEntry:
+    m_language:
+      m_address:
+        m_low: 681352171529052915
+        m_high: 2314507893210082619
+    title: Magic Workbench
+    description: Arcane bench where mages channel energy to forge imbued weapons,
+      enchanted armor, and relics of magical mobility. It turns common materials
+      into legendary artifacts.
+  m_shouldBeLocalized: 1
+  m_header: Items
+  references:
+    version: 2
+    RefIds: []

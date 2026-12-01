@@ -1,0 +1,242 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/MasterExperience/UI/MasterExpStyles.uss?fileID=7433441132597879392&amp;guid=55b8560ecd968c145a633fc55404f1c9&amp;type=3#MasterExpStyles" />
+
+    <ui:VisualElement class="MainContainer">
+        <ui:VisualElement class="WindowFrame">
+
+            <ui:Label text="Master Experience" class="Title" />
+
+            <ui:VisualElement class="SettingsRow GlobalRow">
+                <ui:VisualElement class="GlobalLeftGroup">
+                    <ui:Toggle name="GlobalToggle" class="SettingsToggle" />
+                    <ui:Label text="Apply to all skills" name="GlobalLabel" class="SettingsLabel" />
+                </ui:VisualElement>
+                <ui:VisualElement name="GlobalStepper" class="Stepper GlobalStepper">
+                    <ui:Button text="-" class="StepperBtn StepperMinus" />
+                    <ui:Label text="2" class="StepperValue" />
+                    <ui:Button text="+" class="StepperBtn StepperPlus" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement name="SkillsGrid" class="SkillsGrid">
+
+                <ui:VisualElement class="SkillCard mining">
+                    <ui:VisualElement class="SkillSlot">
+                        <ui:VisualElement class="SlotHighlight" />
+                        <ui:VisualElement class="SkillIcon" />
+                        <ui:Label text="99" class="SkillLevelBadge" />
+                        <ui:VisualElement class="SkillMaxStar" />
+                    </ui:VisualElement>
+                    <ui:Label text="Mining" class="SkillName" />
+                    <ui:VisualElement class="SkillControls">
+                        <ui:Toggle class="SettingsToggle SkillToggle" checked="true" />
+                        <ui:VisualElement class="Stepper">
+                            <ui:Button text="-" class="StepperBtn StepperMinus" />
+                            <ui:Label text="5" class="StepperValue" />
+                            <ui:Button text="+" class="StepperBtn StepperPlus" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="SkillCard running">
+                    <ui:VisualElement class="SkillSlot">
+                        <ui:VisualElement class="SlotHighlight" />
+                        <ui:VisualElement class="SkillIcon" />
+                        <ui:Label text="0" class="SkillLevelBadge" />
+                        <ui:VisualElement class="SkillMaxStar" />
+                    </ui:VisualElement>
+                    <ui:Label text="Running" class="SkillName" />
+                    <ui:VisualElement class="SkillControls">
+                        <ui:Toggle class="SettingsToggle SkillToggle" checked="false" />
+                        <ui:VisualElement class="Stepper hidden">
+                            <ui:Button text="-" class="StepperBtn StepperMinus" />
+                            <ui:Label text="2" class="StepperValue" />
+                            <ui:Button text="+" class="StepperBtn StepperPlus" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="SkillCard melee IsMaxLevel">
+                    <ui:VisualElement class="SkillSlot">
+                        <ui:VisualElement class="SlotHighlight" />
+                        <ui:VisualElement class="SkillIcon" />
+                        <ui:Label text="10" class="SkillLevelBadge hidden" />
+                        <ui:VisualElement class="SkillMaxStar" />
+                    </ui:VisualElement>
+                    <ui:Label text="Melee" class="SkillName" />
+                    <ui:VisualElement class="SkillControls">
+                        <ui:Toggle class="SettingsToggle SkillToggle" checked="true" enabled="false" />
+                        <ui:VisualElement class="Stepper" enabled="false">
+                            <ui:Button text="-" class="StepperBtn StepperMinus" />
+                            <ui:Label text="3" class="StepperValue" />
+                            <ui:Button text="+" class="StepperBtn StepperPlus" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="SkillCard vitality">
+                    <ui:VisualElement class="SkillSlot">
+                        <ui:VisualElement class="SlotHighlight" />
+                        <ui:VisualElement class="SkillIcon" />
+                        <ui:Label text="0" class="SkillLevelBadge" />
+                        <ui:VisualElement class="SkillMaxStar" />
+                    </ui:VisualElement>
+                    <ui:Label text="Vitality" class="SkillName" />
+                    <ui:VisualElement class="SkillControls">
+                        <ui:Toggle class="SettingsToggle SkillToggle" checked="true" />
+                        <ui:VisualElement class="Stepper">
+                            <ui:Button text="-" class="StepperBtn StepperMinus" />
+                            <ui:Label text="2" class="StepperValue" />
+                            <ui:Button text="+" class="StepperBtn StepperPlus" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="SkillCard crafting">
+                    <ui:VisualElement class="SkillSlot">
+                        <ui:VisualElement class="SlotHighlight" />
+                        <ui:VisualElement class="SkillIcon" />
+                        <ui:Label text="0" class="SkillLevelBadge" />
+                        <ui:VisualElement class="SkillMaxStar" />
+                    </ui:VisualElement>
+                    <ui:Label text="Crafting" class="SkillName" />
+                    <ui:VisualElement class="SkillControls">
+                        <ui:Toggle class="SettingsToggle SkillToggle" checked="true" />
+                        <ui:VisualElement class="Stepper">
+                            <ui:Button text="-" class="StepperBtn StepperMinus" />
+                            <ui:Label text="2" class="StepperValue" />
+                            <ui:Button text="+" class="StepperBtn StepperPlus" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="SkillCard range">
+                    <ui:VisualElement class="SkillSlot">
+                        <ui:VisualElement class="SlotHighlight" />
+                        <ui:VisualElement class="SkillIcon" />
+                        <ui:Label text="0" class="SkillLevelBadge" />
+                        <ui:VisualElement class="SkillMaxStar" />
+                    </ui:VisualElement>
+                    <ui:Label text="Range" class="SkillName" />
+                    <ui:VisualElement class="SkillControls">
+                        <ui:Toggle class="SettingsToggle SkillToggle" checked="true" />
+                        <ui:VisualElement class="Stepper">
+                            <ui:Button text="-" class="StepperBtn StepperMinus" />
+                            <ui:Label text="2" class="StepperValue" />
+                            <ui:Button text="+" class="StepperBtn StepperPlus" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="SkillCard gardening">
+                    <ui:VisualElement class="SkillSlot">
+                        <ui:VisualElement class="SlotHighlight" />
+                        <ui:VisualElement class="SkillIcon" />
+                        <ui:Label text="0" class="SkillLevelBadge" />
+                        <ui:VisualElement class="SkillMaxStar" />
+                    </ui:VisualElement>
+                    <ui:Label text="Gardening" class="SkillName" />
+                    <ui:VisualElement class="SkillControls">
+                        <ui:Toggle class="SettingsToggle SkillToggle" checked="true" />
+                        <ui:VisualElement class="Stepper">
+                            <ui:Button text="-" class="StepperBtn StepperMinus" />
+                            <ui:Label text="2" class="StepperValue" />
+                            <ui:Button text="+" class="StepperBtn StepperPlus" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="SkillCard fishing">
+                    <ui:VisualElement class="SkillSlot">
+                        <ui:VisualElement class="SlotHighlight" />
+                        <ui:VisualElement class="SkillIcon" />
+                        <ui:Label text="0" class="SkillLevelBadge" />
+                        <ui:VisualElement class="SkillMaxStar" />
+                    </ui:VisualElement>
+                    <ui:Label text="Fishing" class="SkillName" />
+                    <ui:VisualElement class="SkillControls">
+                        <ui:Toggle class="SettingsToggle SkillToggle" checked="true" />
+                        <ui:VisualElement class="Stepper">
+                            <ui:Button text="-" class="StepperBtn StepperMinus" />
+                            <ui:Label text="2" class="StepperValue" />
+                            <ui:Button text="+" class="StepperBtn StepperPlus" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="SkillCard cooking">
+                    <ui:VisualElement class="SkillSlot">
+                        <ui:VisualElement class="SlotHighlight" />
+                        <ui:VisualElement class="SkillIcon" />
+                        <ui:Label text="0" class="SkillLevelBadge" />
+                        <ui:VisualElement class="SkillMaxStar" />
+                    </ui:VisualElement>
+                    <ui:Label text="Cooking" class="SkillName" />
+                    <ui:VisualElement class="SkillControls">
+                        <ui:Toggle class="SettingsToggle SkillToggle" checked="true" />
+                        <ui:VisualElement class="Stepper">
+                            <ui:Button text="-" class="StepperBtn StepperMinus" />
+                            <ui:Label text="2" class="StepperValue" />
+                            <ui:Button text="+" class="StepperBtn StepperPlus" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="SkillCard magic">
+                    <ui:VisualElement class="SkillSlot">
+                        <ui:VisualElement class="SlotHighlight" />
+                        <ui:VisualElement class="SkillIcon" />
+                        <ui:Label text="0" class="SkillLevelBadge" />
+                        <ui:VisualElement class="SkillMaxStar" />
+                    </ui:VisualElement>
+                    <ui:Label text="Magic" class="SkillName" />
+                    <ui:VisualElement class="SkillControls">
+                        <ui:Toggle class="SettingsToggle SkillToggle" checked="true" />
+                        <ui:VisualElement class="Stepper">
+                            <ui:Button text="-" class="StepperBtn StepperMinus" />
+                            <ui:Label text="2" class="StepperValue" />
+                            <ui:Button text="+" class="StepperBtn StepperPlus" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="SkillCard summoning">
+                    <ui:VisualElement class="SkillSlot">
+                        <ui:VisualElement class="SlotHighlight" />
+                        <ui:VisualElement class="SkillIcon" />
+                        <ui:Label text="0" class="SkillLevelBadge" />
+                        <ui:VisualElement class="SkillMaxStar" />
+                    </ui:VisualElement>
+                    <ui:Label text="Summoning" class="SkillName" />
+                    <ui:VisualElement class="SkillControls">
+                        <ui:Toggle class="SettingsToggle SkillToggle" checked="true" />
+                        <ui:VisualElement class="Stepper">
+                            <ui:Button text="-" class="StepperBtn StepperMinus" />
+                            <ui:Label text="2" class="StepperValue" />
+                            <ui:Button text="+" class="StepperBtn StepperPlus" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="SkillCard explosives">
+                    <ui:VisualElement class="SkillSlot">
+                        <ui:VisualElement class="SlotHighlight" />
+                        <ui:VisualElement class="SkillIcon" />
+                        <ui:Label text="3" class="SkillLevelBadge" />
+                        <ui:VisualElement class="SkillMaxStar" />
+                    </ui:VisualElement>
+                    <ui:Label text="Explosives" class="SkillName" />
+                    <ui:VisualElement class="SkillControls">
+                        <ui:Toggle class="SettingsToggle SkillToggle" checked="true" />
+                        <ui:VisualElement class="Stepper">
+                            <ui:Button text="-" class="StepperBtn StepperMinus" />
+                            <ui:Label text="2" class="StepperValue" />
+                            <ui:Button text="+" class="StepperBtn StepperPlus" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

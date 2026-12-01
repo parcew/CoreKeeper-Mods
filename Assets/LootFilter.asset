@@ -1,0 +1,148 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: LootFilter
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 8150813deb2445c99965d02a86e13f0b
+    name: LootFilter
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/UI/LootFilterUI.cs
+      guid: 74cf77e0c74e1f04ab3145f3065dd41d
+    - path: Scripts/UI/LootFilterNotification.cs
+      guid: 2bc01eb6b4b29f44eb39988940f87980
+    - path: Scripts/Systems/LootFilterUIInputSystem.cs
+      guid: e88eb423a277c05459f373f94979871b
+    - path: Scripts/Systems/LootFilterBlockSystem.cs
+      guid: ab10ab13ebfefb24597a884317de8086
+    - path: Scripts/Sounds/LootFilterSounds.cs
+      guid: a14eed2abc7afdb4aba868f555addeca
+    - path: Scripts/SharedUI/ModUICoordinator.cs
+      guid: 58cdcf960685e3d43886a7d3b5459d62
+    - path: Scripts/SharedUI/LootFilterUIListener.cs
+      guid: 7f642524aadfd7b4d9134dc922118722
+    - path: Scripts/Patches/LootFilterUIPatches.cs
+      guid: c9a39895dcb806742b21cf860946d741
+    - path: Scripts/LootFilterMod.cs
+      guid: 755517296847d5c44b3cbcbe0d8b848b
+    - path: Scripts/Helpers/LootFilterUIHelper.cs
+      guid: abe294efcad531f4382b04720b69bf2e
+    - path: Scripts/Helpers/LootFilterTextHelper.cs
+      guid: 792e3c948a45dd945b108519adbf940c
+    - path: Scripts/Definitions/LootFilterCategories.cs
+      guid: f54c4e0763f21cd42914ea720e36f1c3
+    - path: Scripts/Config/FilterListConfig.cs
+      guid: 0b9e6e7b9d6058f4584f412cc7ac84d4
+    - path: Scripts/Commands/LootFilterCommand.cs
+      guid: bc74189e76504294f8737d0b170d14d6
+    - path: Scripts/Generated/LootFilterBlockSystem__System_18659887250.g.cs
+      guid: 
+    - path: Scripts/Generated/LootFilterUIInputSystem__System_14037914720.g.cs
+      guid: 
+    - path: Bundles/LootFilter_Linux.assetbundle
+      guid: 
+    - path: Bundles/LootFilter_Linux.assetbundle.manifest
+      guid: 
+    - path: Bundles/LootFilter_Windows.assetbundle
+      guid: 
+    - path: Bundles/LootFilter_Windows.assetbundle.manifest
+      guid: 
+    dependencies:
+    - modName: CoreLib
+      required: 1
+  modPath: Assets\LootFilter
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 1
+  buildLinux: 1
+  assets:
+  - path: Assets/LootFilter/Art/cookbook_ui.png
+    hash: 4F0E76FDBA175786B241FFF0BEB4B5FF43DCE763594B89D5B178A1E8FA4FC613:fe328468b57a7342a0a0b345b03b4f16
+  - path: Assets/LootFilter/Art/creative_ui.png
+    hash: A75887643896FA8B884D81154F356BE12BB24010C22D51D6821E94CD417ACA96:59031852b138114eeb569df82bded122
+  - path: Assets/LootFilter/Art/cursor.png
+    hash: DECFBF438E07F3186C04A5B7A115D55334EA395EE17CA4B236F48A0A30B4F9B4:c922f0dc92d6ba55b5ccfc13a1e57626
+  - path: Assets/LootFilter/Art/icons.png
+    hash: 6BEC77A1B89254491BAFA0330EC90A7C55BB4230A333F7C3E65ADDBA319C5AC2:f902bc2b20b936c6748848ee3302a944
+  - path: Assets/LootFilter/Art/Inter.ttf
+    hash: 30A5C45EC23A594AF2EFFE8D3B589AD22C2DEDE27441050A1604D00FF82FD0DC:c80a7946a88cdf5c624887f50d43ea04
+  - path: Assets/LootFilter/Art/pixelify.ttf
+    hash: 3B672324DDBA058F20875081E1134197462F547557114809D94839CAFF99B7F8:01c997169aefb3f4d212410df06cb7ac
+  - path: Assets/LootFilter/Art/ui_classic.png
+    hash: 1FB503AC56571F61D815910E4185F274E468AAD3FAA4DD528EF224A0FD644EB0:2d08555a633963600d163309e3f0980b
+  - path: Assets/LootFilter/Data/LootFilter.asset
+    hash: 8A3897FE29E05CF21B6B7AEA3C0C605C84C29B370F6143BE827472CF6F6E075F:7330d979fb4528f0189ab9e84d5b4573
+  - path: Assets/LootFilter/Data/TextDataBlock/CloseModLootFilterPC.asset
+    hash: 513D781A17384DC82461006FC578813668AA330CCC9F624F30D735C5CC2CA2AA:a651fdf00ab32d185d8b4d673e6be5d3
+  - path: Assets/LootFilter/Data/TextDataBlock/ControlMapper/LootFilterCategory.asset
+    hash: 1394637C3DF87D91ACAA6EAA1B5981F3CB15C9637E99AFF4A4BCD6230981C011:ad33af906fe0f8ce649e18cb738b960b
+  - path: Assets/LootFilter/Data/TextDataBlock/ControlMapper/LootFilterDescription.asset
+    hash: D928CA5649007D41CE127F15446C8DCB864F671BE88E248E9D8FA73A04980443:4b2433896de36235490a674b118e3ab4
+  - path: Assets/LootFilter/Data/TextDataBlock/LootFilter/All.asset
+    hash: 1446F350A49574D53B945DB3BF75CD79CC5707A9FB54A0E494134CF204B0B85D:a32f48181d2b3c4d27cc7bc3f3c6f19f
+  - path: Assets/LootFilter/Data/TextDataBlock/LootFilter/AltClickSpawn.asset
+    hash: 1F5053A9A1994B9D299CF16A7B6E9CFDAE4E3CFAA469257CC09F8DBFE9D7C961:c8b0d13aec7ac72213cd9c08465e6316
+  - path: Assets/LootFilter/Data/TextDataBlock/LootFilter/BlockAll.asset
+    hash: 48D661F327381384CAF4913793A6EB5C34D327381698D047D616D22AE8BA18E8:143669943b1cb3fbb869edc1e8d8b384
+  - path: Assets/LootFilter/Data/TextDataBlock/LootFilter/Blocked.asset
+    hash: 33F83B4CD9D575A4B60C25075166AB4C84B92713EFD0A05A34749B9749D1B92C:f44dcb25eb3f0f6b34e5e54910578317
+  - path: Assets/LootFilter/Data/TextDataBlock/LootFilter/BlockedCount.asset
+    hash: BD08778CA7DED5AD1F309858C712AD991B0AA223028C7CA19512B30FA01032B5:813a4a4df4c7d46398f0fa47b02edced
+  - path: Assets/LootFilter/Data/TextDataBlock/LootFilter/BlockedFormat.asset
+    hash: 460730E7D63C23918C81C8010139AFEF5B483A879777FE4275B762100A9AAAC6:bb948e7c6ea14d588f177102a30b39a7
+  - path: Assets/LootFilter/Data/TextDataBlock/LootFilter/ClearAll.asset
+    hash: CB22D3E0A7A72D726B6A3186A3230E18EEBD10F2C30C00C053B15E76B272C263:fa1d20fe74533fcaff4b9f6f038aa6fc
+  - path: Assets/LootFilter/Data/TextDataBlock/LootFilter/Explore.asset
+    hash: 10C8BE044D7E27B75547E6C4D02630F00002313E548D8C8399D53BA2DF3DE9A4:baad0a2dc34b53e3cc009db052f52c15
+  - path: Assets/LootFilter/Data/TextDataBlock/LootFilter/FilterActive.asset
+    hash: 2A7CCA2D81C2455E33D1D47A79A3680A36AB333079788D4B7F7B781DAD7B3879:5527dacfca45e98c81a40412408373c7
+  - path: Assets/LootFilter/Data/TextDataBlock/LootFilter/Search.asset
+    hash: 6DDEEA4BFB7028571E5EC949E5EB0A34CB73799CAB61339AF43B1940AF7A57CB:a13016aaaf22bae6df717dc2e8bf81fa
+  - path: Assets/LootFilter/Data/TextDataBlock/LootFilter/SearchPlaceholder.asset
+    hash: 34D4055407F1EE57F1EBBECE42D21F950AE67BC45260956DC2CE238627FAA24C:229a23f4349efb68ca71f4ff84ab91fe
+  - path: Assets/LootFilter/Data/TextDataBlock/LootFilter/Settings.asset
+    hash: C822E67BF6E590E9C53CE67617529D1CF78910AF5CEA4AFCE8DFFD2711C05987:3ddc3c5a2270d641c59b0a44e6adb70e
+  - path: Assets/LootFilter/Data/TextDataBlock/LootFilter/ShowingBlocked.asset
+    hash: 25AD3770ECAC00E199F908DAB8663F524736CB1F0B92D2892577B73319E8B68B:1ef9230245ee16f372fd9fd3b0adff73
+  - path: Assets/LootFilter/Data/TextDataBlock/LootFilter/ShowingItems.asset
+    hash: 7D77DB98AD0E0C6520355FD242F4DD068DB02341682A1E82F1802AAF043F1403:f307c118e69967ab9d88dae76aa2f22c
+  - path: Assets/LootFilter/Data/TextDataBlock/LootFilter/SpawnedFormat.asset
+    hash: CD884EF43F3D05C20E29A6628332730904992E77FEA950292667DFEF3731ABAA:385f33a70736be0a883183a0735d155e
+  - path: Assets/LootFilter/Data/TextDataBlock/LootFilter/UnblockedFormat.asset
+    hash: 3E2CA4930DC9BC14B8DA8FC5A6ACB12EEE282B2AECD014AFE8B371E7588AD228:a1bbf853340478100263655b93bdfc28
+  - path: Assets/LootFilter/Data/TextDataBlock/OpenModLootFilterPC.asset
+    hash: 59A564A6C18E058372B53504B21A940E3C038A8E7AB14BCE21EF7B79B67E8F45:0e222e16c2b6c59ae4503d8987ba1c40
+  - path: Assets/LootFilter/description.txt
+    hash: B760B3426D38B3E6D3A5CCA60A742549E3FE710EA07A27E1E240F8F8E56A1229:a0f25626cbbe0df297a51f9b19893751
+  - path: Assets/LootFilter/UI/LootFilterNofificationStyles.uss
+    hash: 99F942989C2884FAFCB3561E502BDD2332F3EE4A6295CD979E9D3B03833170C2:942767157ca2684cd6010fda99c2d53d
+  - path: Assets/LootFilter/UI/LootFilterNotification.prefab
+    hash: C35F5E3AD75D3A73A4E64DE7345F7907CE3FE691C0EC9EA1011CD309612387ED:4b72127cbec677ba5d31fbd0006066e5
+  - path: Assets/LootFilter/UI/LootFilterNotification.uxml
+    hash: 11B8AD64C2219BB4E31F8F3DDC9B68D9A16F17DC4C662038E68D541ABF3E4253:6d9ab1dcfa7d0bdec7a6ebc8c6b72f38
+  - path: Assets/LootFilter/UI/LootFilterSettings.asset
+    hash: 54DD5D3EC94642EF02E88B90E23B837271DD609A8600D5F21940607091C746DF:785ad1cc2a7822c7184c454d22d56ef9
+  - path: Assets/LootFilter/UI/LootFilterStyles.uss
+    hash: 3F6A0FA41878A42BF7A15B621631DBE6754A665580DE5DA4B18B9613E6ABCBEA:22a1b52b2a37e443fd928e59078230c4
+  - path: Assets/LootFilter/UI/LootFilterUI.prefab
+    hash: 3B33EE6C538169F1F0603C2FF15FBAF80A8DB74F110ED47D60CFA95F9EDC20BC:6c09a4a02f54fecc1dcd48f9164da6d9
+  - path: Assets/LootFilter/UI/LootFilterUI.uxml
+    hash: 0E97067A47D88071C497221AA9F3155199B9048AD7227B189FC9CE55FCB528D8:62ddbc62186907dd61dfd5da23397b47
+  - path: Assets/LootFilter/UI/UnityDefaultRuntimeTheme.tss
+    hash: E9DC481617C80EC10805DBE4EA8859B321A75A6A7B7E738874B843CD2F843B63:96712c9dffc91dcad0bd246a7654b0ef
+  lastBuildLinux: 1

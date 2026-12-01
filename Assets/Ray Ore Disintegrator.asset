@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: Ray Ore Disintegrator
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 54560c160d3b4cd9880b15b636ea2d9e
+    name: Ray Ore Disintegrator
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Systems/LaserHitSoundSystem.cs
+      guid: 9e79b3c6db36ac341a8c2536ce0547b4
+    - path: Scripts/Systems/LaserBoulderDeathSoundSystem.cs
+      guid: bed72dec086c35a4d9da06066b15a28d
+    - path: Scripts/Systems/LaserBoulderDamageSystem.cs
+      guid: 5dbc52599977af34485334884d43816a
+    - path: Scripts/RayOreDisintegratorMod.cs
+      guid: 9fc18f91c80d7284ea0d108152f47f8d
+    - path: Scripts/Patches/LaserEffectsPatch.cs
+      guid: b664f6da6f6b3fd45afd8090d3f7765c
+    - path: Scripts/Components/LaserHitSoundRequestCD.cs
+      guid: e81b8bc992ba4c34fab853fc29e8ae8f
+    - path: Scripts/Components/LaserDeathSoundPlayedCD.cs
+      guid: 5d308347866218140a6401143ad58c6a
+    - path: Scripts/Components/LaserContributor.cs
+      guid: 873c2937e96255b49b94ca9df954a595
+    - path: Bundles/Ray Ore Disintegrator_Windows.assetbundle
+      guid: 
+    - path: Bundles/Ray Ore Disintegrator_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/Ray Ore Disintegrator_Linux.assetbundle
+      guid: 
+    - path: Bundles/Ray Ore Disintegrator_Linux.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\Ray Ore Disintegrator
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/Ray Ore Disintegrator/Data/Ray Ore Disintegrator.asset
+    hash: 9081A6BDA7FB3144DCF8D20A9F78DBBD2F5D2AADA08AB4CA098F158B246B8CD6
+  - path: Assets/Ray Ore Disintegrator/Ray Ore Disintegrator_Steam.asset
+    hash: 3C8EF7463A793F8C465621A8B10B80CE44E9687443AE54FFA5A735B2296B88B1
+  lastBuildLinux: 1

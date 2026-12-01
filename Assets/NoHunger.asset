@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: NoHunger
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 7c1ba3b6ca294d4f9b1a2ce11f06eb4d
+    name: NoHunger
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Systems/FreezeHungerSystem.cs
+      guid: 781835fbe3bd7fb48b76cb48588c7b1f
+    - path: Scripts/NoHungerMod.cs
+      guid: 9042628cc17e4d64898a0b852762ba90
+    - path: Scripts/Generated/FreezeHungerSystem__System_9538746400.g.cs
+      guid: 
+    - path: Bundles/NoHunger_Linux.assetbundle
+      guid: 
+    - path: Bundles/NoHunger_Linux.assetbundle.manifest
+      guid: 
+    - path: Bundles/NoHunger_Windows.assetbundle
+      guid: 
+    - path: Bundles/NoHunger_Windows.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\NoHunger
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/NoHunger/Data/NoHunger.asset
+    hash: BAFF7E5AF8F0BBC2326D578DB88DA194D38DF7BA22CA3C2078ED4A2363FFC6FE
+  lastBuildLinux: 1

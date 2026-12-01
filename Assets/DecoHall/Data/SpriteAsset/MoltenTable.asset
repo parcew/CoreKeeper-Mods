@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -217761678, guid: 292700ef68995bdb2163e35989fc7eb0, type: 3}
+  m_Name: MoltenTable
+  m_EditorClassIdentifier: 
+  m_overload:
+    m_address:
+      m_low: 0
+      m_high: 0
+  m_address:
+    m_low: -5957030651497775928
+    m_high: 6134143123290726409
+  m_dynamicCollections:
+    m_list: []
+  m_defaultPrimaryGradientMap: {fileID: 0}
+  m_defaultSecondaryGradientMap: {fileID: 0}
+  m_defaultTertiaryGradientMap: {fileID: 0}
+  m_defaultPrimaryGradientMapRef:
+    m_address:
+      m_low: 0
+      m_high: 0
+  m_defaultSecondaryGradientMapRef:
+    m_address:
+      m_low: 9094055765508678261
+      m_high: 6633028105155304634
+  m_defaultTertiaryGradientMapRef:
+    m_address:
+      m_low: 0
+      m_high: 0
+  m_editorHideEmissive: 0
+  m_staticSpriteData:
+    texture: {fileID: 2800000, guid: fe37c0f3b32510f44b5f1a75670b2e51, type: 3}
+    emissiveTexture: {fileID: 0}
+    normalTexture: {fileID: 0}
+    pivot: {x: 0.5, y: 0.0625}
+    positionalData: []
+    inheritPivot: 0
+  m_staticVariants:
+  - texture: {fileID: 2800000, guid: 756bc4b38ccc93047b40cbd1cc06bb44, type: 3}
+    emissiveTexture: {fileID: 0}
+    normalTexture: {fileID: 0}
+    pivot: {x: 0.5, y: 0.05}
+    positionalData: []
+    inheritPivot: 0
+  - texture: {fileID: 2800000, guid: 49671e7f30c0bd448b89aa45b5573692, type: 3}
+    emissiveTexture: {fileID: 0}
+    normalTexture: {fileID: 0}
+    pivot: {x: 0.5, y: 0.0625}
+    positionalData: []
+    inheritPivot: 0
+  - texture: {fileID: 2800000, guid: 490cdb2858f7ea34bbe1178717f8ecda, type: 3}
+    emissiveTexture: {fileID: 0}
+    normalTexture: {fileID: 0}
+    pivot: {x: 0.5, y: 0.05}
+    positionalData: []
+    inheritPivot: 0
+  m_animations: []
+  m_events: []
+  m_positionalData: []
+  references:
+    version: 2
+    RefIds: []

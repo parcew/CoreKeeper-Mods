@@ -1,0 +1,46 @@
+using System.Linq;
+using UnityEngine;
+using CoreLib;
+using CoreLib.Submodule.Command;
+using PugMod;
+
+namespace BoatTurbo
+{
+    public class BoatTurboMod : IMod
+    {
+        public const string Name = "Boat Turbo";
+        public const string Version = "1.0.0";
+
+        private LoadedMod modInfo;
+
+        public static bool IsDedicatedServer => Application.isBatchMode;
+        public static bool IsHost => Manager.ecs?.ClientWorld != null && Manager.ecs?.ServerWorld != null;
+        public static bool IsClient => Manager.ecs?.ClientWorld != null && Manager.ecs?.ServerWorld == null;
+        public static bool CanModifyOptions => IsHost || (!IsDedicatedServer && !IsClient);
+
+        public void EarlyInit()
+        {
+            modInfo = GetModInfo(this);
+            if (modInfo == null)
+            {
+                Debug.Log($"[{Name}]: Failed to load {Name}: mod metadata not found!");
+                return;
+            }
+
+            CoreLibMod.LoadSubmodule(typeof(CommandModule));
+            CommandModule.AddCommands(modInfo.ModId, Name);
+
+            Debug.Log($"{Name} {Version} loaded.");
+        }
+
+        public void Init() { }
+        public void ModObjectLoaded(Object obj) { }
+        public void Update() { }
+        public void Shutdown() { }
+
+        public static LoadedMod GetModInfo(IMod mod)
+        {
+            return API.ModLoader.LoadedMods.FirstOrDefault(modInfo => modInfo.Handlers.Contains(mod));
+        }
+    }
+}

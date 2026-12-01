@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: Quick Incubation
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 1c074cb24bbf4184994cb906966df1ba
+    name: Quick Incubation
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Systems/QuickIncubationSystem.cs
+      guid: a9996edb1c795b14db96d418037dfff6
+    - path: Scripts/QuickIncubationMod.cs
+      guid: b8fba37db472c37488306fb36fab2140
+    - path: Scripts/Patches/QuickIncubationAnimationFix.cs
+      guid: 0027fbad8a3a7a046a8939f6377fbf4d
+    - path: Scripts/Generated/QuickIncubationSystem__System_11236708320.g.cs
+      guid: 
+    - path: Bundles/Quick Incubation_Windows.assetbundle
+      guid: 
+    - path: Bundles/Quick Incubation_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/Quick Incubation_Linux.assetbundle
+      guid: 
+    - path: Bundles/Quick Incubation_Linux.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\Quick Incubation
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/Quick Incubation/Data/Quick Incubation.asset
+    hash: F68FB3A694DF0A499197DFD3ECC1A06AF1F5756EFE97A4ABBB3B337D10C826A6
+  lastBuildLinux: 1

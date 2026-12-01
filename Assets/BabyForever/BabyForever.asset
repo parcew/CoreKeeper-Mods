@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: BabyForever
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: 304c13c7d40c40ad8f27ac0f24256761
+    name: BabyForever
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 3
+    files:
+    - path: Scripts/Systems/BabyForeverSystem.cs
+      guid: bd5cd2695ce72234c8f19c1e1e9e82d1
+    - path: Scripts/BabyForeverMod.cs
+      guid: 098a0b9874f39474b811f9ad6e336ec8
+    - path: Scripts/Generated/BabyForeverSystem__System_14754810560.g.cs
+      guid: 
+    - path: Bundles/BabyForever_Windows.assetbundle
+      guid: 
+    - path: Bundles/BabyForever_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/BabyForever_Linux.assetbundle
+      guid: 
+    - path: Bundles/BabyForever_Linux.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\BabyForever
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/BabyForever/Data/BabyForever.asset
+    hash: BA8D56D920CEB26A75853138E628E15D766087684EDBA0C69046D9B1007E7A95:7de1eced1fe0eb7ec2057c0f34710900
+  lastBuildLinux: 1

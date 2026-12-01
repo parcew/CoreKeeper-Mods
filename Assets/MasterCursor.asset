@@ -1,0 +1,526 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc43e4983a160e543856e5ba0421c9e1, type: 3}
+  m_Name: MasterCursor
+  m_EditorClassIdentifier: 
+  metadata:
+    guid: a16434c839cf4d17bcb944d58437c8b4
+    name: MasterCursor
+    displayName: 
+    skipSafetyChecks: 0
+    disableScripts: 0
+    accessesExtraAssemblies: 1
+    disableHarmonyPatching: 0
+    requiredOn: 0
+    files:
+    - path: Scripts/UI/MasterCursorUI.cs
+      guid: 51f32e8c73311994abb7ca81335b4831
+    - path: Scripts/Systems/MasterCursorUIInputSystem.cs
+      guid: b88803ec300d3ed4a85417e64d248ec6
+    - path: Scripts/SharedUI/ModUICoordinator.cs
+      guid: 8a9513c3825f469469d4ea7e91757cd3
+    - path: Scripts/SharedUI/MasterCursorUIListener.cs
+      guid: 0fac8098215b9e04d856fa2c074f5b9a
+    - path: Scripts/Pooling/MasterCursorPoolable.cs
+      guid: 4f8d1a98d2f39b64a872c16e79fb90ce
+    - path: Scripts/Patches/MasterCursorUIPatches.cs
+      guid: 65238209e7e94ce4492a2c656b7d1782
+    - path: Scripts/MasterCursorMod.cs
+      guid: 64c0bfea252b3434eb9f603a6182d00f
+    - path: Scripts/Definitions/CursorDatabase.cs
+      guid: 63332c454ca8dd8459ce8d5dfb083b9b
+    - path: Scripts/Config/Sounds.cs
+      guid: 106df01186fe8a34d8585811a9f360b4
+    - path: Scripts/Config/CursorConfig.cs
+      guid: 4219c2725a970c24387cbea2a6555401
+    - path: Scripts/Commands/MasterCursorCommand.cs
+      guid: a24a605bf89d552418a676def3d89685
+    - path: Scripts/Generated/MasterCursorUIInputSystem__System_14986555680.g.cs
+      guid: 
+    - path: Bundles/MasterCursor_Windows.assetbundle
+      guid: 
+    - path: Bundles/MasterCursor_Windows.assetbundle.manifest
+      guid: 
+    - path: Bundles/MasterCursor_Linux.assetbundle
+      guid: 
+    - path: Bundles/MasterCursor_Linux.assetbundle.manifest
+      guid: 
+    dependencies: []
+  modPath: Assets\MasterCursor
+  forceReimport: 1
+  buildBundles: 1
+  cacheBundles: 0
+  buildLinux: 1
+  assets:
+  - path: Assets/MasterCursor/Art/aim/aim1.png
+    hash: EEBEE32906C0D6BB7D8F518C768EFB110ED289EBA755013DDD731B247CB9AAFD
+  - path: Assets/MasterCursor/Art/aim/aim2.png
+    hash: 5A1EFCAC502DF7C4B867EF8765673FB9A6CDB1CFCD2E43EF73654C0CF6050CBD
+  - path: Assets/MasterCursor/Art/aim/aim3.png
+    hash: 74F4803CE2DBF75481C90DCB2A2AF116E09A8F22E0C45A2DF9E4E374CF5A4AC6
+  - path: Assets/MasterCursor/Art/aim/aim4.png
+    hash: 35DDAA182E47493E844DD59EE8AE0D1D3CA50A7DF14A7D35D870EDC4FA4D3565
+  - path: Assets/MasterCursor/Art/aim/aim5.png
+    hash: 5D322BDDA9D84BEC0926EFB30783750AB20F4540F7E44C162C4269E8F925AAA9
+  - path: Assets/MasterCursor/Art/aim/aim6.png
+    hash: 403B131CACC5756E973B2BEC5AE85C57CEC125F95D82FDA818DA075E30807999
+  - path: Assets/MasterCursor/Art/aim/aim7.png
+    hash: CACC53CEB93CA66A679D682C7ABE952A21D9E9ECBA5538B8AE39450EF8FD837A
+  - path: Assets/MasterCursor/Art/aim/aim8.png
+    hash: C622EF4C65C904B76D287693D5F7320730662DEAD5D2843F4CAD34B42F4DC91A
+  - path: Assets/MasterCursor/Art/aim/aim9.png
+    hash: 9EB28681B95C3DD06B7333487752C5C65565AF1CDC49EBD473513555423E4667
+  - path: Assets/MasterCursor/Art/aim/aim10.png
+    hash: E23BAA156264D947AFEB36E7CE09DE32968CD1119F900D0925BDB747C5CE3A7B
+  - path: Assets/MasterCursor/Art/aim/aim11.png
+    hash: C8A31700CD63299FFB48FF4A704D7AE8E1E0FF6FFB2C3113A53396DCF320BC21
+  - path: Assets/MasterCursor/Art/aim/aim12.png
+    hash: A2F71E088D13BD40DED4B6D2D9448E967D68376B9EE026A22D5F663FD6C3DFBD
+  - path: Assets/MasterCursor/Art/aim/aim13.png
+    hash: 6353FEE89B2C43CB09224A984D461BFAB885DC4B40E6A63BF4E0582F843AF411
+  - path: Assets/MasterCursor/Art/aim/aim14.png
+    hash: 4429B32367BC94E67AF605ADDC339617741A56CCB852A5D3DCC2CFC9F05AB3DE
+  - path: Assets/MasterCursor/Art/aim/aim15.png
+    hash: 5D899C063B470B8F36503AF5178D98D4AA4ADF35F461C196DF5CB788435AE077
+  - path: Assets/MasterCursor/Art/aim/aim16.png
+    hash: 2405D9F9C02DAADC40B0B3BBD9F09D0E2F83A5E76DF69C8CE90A902AA64B1509
+  - path: Assets/MasterCursor/Art/aim/aim17.png
+    hash: BCB14F10E89668CDC86EC8BDFDA099CDCB107B575C53AF259C6E8FB387AED846
+  - path: Assets/MasterCursor/Art/aim/aim18.png
+    hash: 7D7B097D8CAB09BA9F9460BEF984AAFD99BEB14B0528F26341419C5E2236EC9C
+  - path: Assets/MasterCursor/Art/aim/aim19.png
+    hash: F18D05FF4C8532C5850B0C308B5198EB1B2A6766CBAC0DA8AB7BA44F1474D2BC
+  - path: Assets/MasterCursor/Art/aim/aim20.png
+    hash: 28C91DA6324B158F4387DEE6C8FC28C888C0DDBC9046F6BF18B80EB0893BC519
+  - path: Assets/MasterCursor/Art/aim/aim21.png
+    hash: AB53D272689DBC2659B0471A29507F815BF35D0DA7D1E120BE705ED878BAB634
+  - path: Assets/MasterCursor/Art/aim/aim22.png
+    hash: 2D546FA6BA1F6A1D147C7630E24F94C19E6CDEEED018DB06181E6F96E8FD9C6A
+  - path: Assets/MasterCursor/Art/aim/aim23.png
+    hash: 14ED2708BE0BA11C03483152EC32BD4598B9DF999E917A1361E8BF0D9FE53EB3
+  - path: Assets/MasterCursor/Art/aim/aim24.png
+    hash: 781D5C3AF9C350E9D630367544BD1214BA49B9D40200EF4C31AEC50B082CCCA1
+  - path: Assets/MasterCursor/Art/aim/aim25.png
+    hash: 34B0E1FC19D89623284241E93486E9ABAE98479D7410703508FD90E702CFAAA0
+  - path: Assets/MasterCursor/Art/aim/aim26.png
+    hash: 1E97EEB519033E06426E2D55FA11D6C2873ABB5D1732744C94327AA47017C704
+  - path: Assets/MasterCursor/Art/aim/aim27.png
+    hash: 635148EE312A303C0D7710434595129324780D29878A76C21FB32D342EA9AAA3
+  - path: Assets/MasterCursor/Art/aim/aim28.png
+    hash: 4459FB2340573EC2D32916951C638228B8914A6BD240E779BB1D778E36A3A372
+  - path: Assets/MasterCursor/Art/aim/aim29.png
+    hash: D5630AB4E42D05D76C73E3F1A6F755255242643F26B4292F77C01E1FE947591D
+  - path: Assets/MasterCursor/Art/aim/aim30.png
+    hash: DF1E5B65AE51854406014160AA4DC8C9FF9FDAA56A49384EF602D2789328D8ED
+  - path: Assets/MasterCursor/Art/aim/aim31.png
+    hash: 3BBCEF9A426CFE22C41C802B7CD1B871878B40238E67859AE02736B5A71ADD3F
+  - path: Assets/MasterCursor/Art/aim/aim32.png
+    hash: 690B81A5AAA3EEBF96293FCA8D9CC4FD7F9E8461AEC5198779DE3BE68C360D22
+  - path: Assets/MasterCursor/Art/aim/aim33.png
+    hash: E7ABB4C06A3221ACA5FD19004A96BB16D19424252BB539953A7F0F45FD7EB4D0
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim1.png
+    hash: E3F3B7A74E495E1E67A43CA158D1BA4868DA5B00936203BC6E82C664F3223006
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim2.png
+    hash: CD936AE31554D35912BF14DBEEA3E4DF50E2AB978B49FFA406FF5E0336E62767
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim3.png
+    hash: 471B5388614F0F2E2408831CB0D9057EBCF2A2205C9CC44F66348DFD9E38CC00
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim4.png
+    hash: 82DCC860DD99C1038A819728B5B3B8A7EDDFD4FD6A3D35E03920347E3CB9250D
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim5.png
+    hash: AB27F188733E84D00096673115D91495D66AD6D6A5BA386C7099B5C36A62A678
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim6.png
+    hash: 5C56235DA670E21750701383F11FB368A3109DE6C606216FA40E7A2EB3EFAE4E
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim7.png
+    hash: 04863FC9F3EC6D523141D7E50BC58437A2BF7EDFCA2273296C6EF42C92C98D92
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim8.png
+    hash: FE97C61FC5C11D3DD6769F0226B98A692338E0409280C7137FC4A14DFCC6B428
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim9.png
+    hash: 7CDD7CA6BD9A16F281319B18822F803020EDCFB082CB1D9DBD41B744236F2C91
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim10.png
+    hash: D0E7E675AD6EC2F1C9541190199798CA37CF0C3889F3F9DA41433F1B813A5F14
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim11.png
+    hash: 2C538B7AC3578CFA4F92FCD51781920A9F68C5FD69482BD94D6327DB91D9B29E
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim12.png
+    hash: EF2A5EE5F40C3B223F215E49F6D31DC18A1669744E2C2ED44E0303256614D803
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim13.png
+    hash: DE247761811D1636199B8B602C954B44352620667A5CCEB8DC6FF970C9432B34
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim14.png
+    hash: 75C96F422380106FFA2B43E080E7AE6D58C3FD935E2FAC303140645B487A7C78
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim15.png
+    hash: 7ABCB56DE7DBA1A4722C6BE6FA38E6EC15922214AE51D427379F5807AD559F3C
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim16.png
+    hash: 672F8457159374E07B363CCA590F24FE0550AF009DFEB087AAC996DC7C177E7C
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim17.png
+    hash: A94BFA4497A1E690109780E31BA4A0375D4BECF8553F720BDCC8B9000A7A23A0
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim18.png
+    hash: 1BF9D4CF79317C2C6FF14724C894396429602A4F7997CEA596F581502D160F45
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim19.png
+    hash: A468470A92E1E2824E22FA1F757C913E2E2E0E030D1EEAA1BDD1C1790EF9506F
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim20.png
+    hash: 7291B0FD1A85ADBCE044B458EB044AE5703BE5F52A0142FF4FFAC3B3AE5F0243
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim21.png
+    hash: 34311DB51182AE57C93AACC80BCC31DC21735C7372A23419F1736D28C112C458
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim22.png
+    hash: 250F0919BC59698B96F2ABD335736FC375B41A67D64C4182F86DB46D81917C64
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim23.png
+    hash: 343BBEFA6589357D9714053DA85FEE75A9102079E21013EEA07E312D3B59F211
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim24.png
+    hash: 0E1807BC2331B90401BEA59DF5414BD2214F1E242F3E0E3DA2D91475CD78D6D6
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim25.png
+    hash: 2B0265EDD87CE90AB5CC77E52A4F482BB4F8B227D5F1FCDE7066E285673A3382
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim26.png
+    hash: 75AB19EA8895986FB2959EA67B4C98DCA589C7910253E4A55F4E1D47ABB23FB1
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim27.png
+    hash: B620FEEC1EEFDD419F399A590B21B6A877C31D066067429C2EAB3F2EBA0C9A28
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim28.png
+    hash: 314082D1CA9A50BE680CDB490AA8C77CF0D89DEC308034AB25FF3F41C6F8D362
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim29.png
+    hash: DE351D1386573BAC7DA8E5D40F66638E17A176677E32AF1A774CA25940060C9E
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim30.png
+    hash: 7AAEB3766CA987C037A4C55815610BF3710655A9685DE04EBCB9B46CA2EAD79A
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim31.png
+    hash: 1B8DD002ABBC780E8E488BE2ABCADDB80D60BCCF5A3561DBEC4933F296058657
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim32.png
+    hash: 20CCDCB43A1D2F59F33514D92AACEC4A553AA3049139A4082B0182715F9FC353
+  - path: Assets/MasterCursor/Art/aim/Grayscale/aim33.png
+    hash: 5AB8BC71550D0B25D17671873EC395FE98E696B548C2563F5A86DB21332AA136
+  - path: Assets/MasterCursor/Art/crafting_ui_hand.png
+    hash: CAB2C21112F90DEDFF8A89E5D296C7BA08EB312C9994A49716D93178EB3546FC
+  - path: Assets/MasterCursor/Art/cursor/cursor1.png
+    hash: DECFBF438E07F3186C04A5B7A115D55334EA395EE17CA4B236F48A0A30B4F9B4
+  - path: Assets/MasterCursor/Art/cursor/cursor2.png
+    hash: 46BC462538E0106417B393027AFB54EAC862AD7FF32BD96F796DCAC977AFEEB4
+  - path: Assets/MasterCursor/Art/cursor/cursor3.png
+    hash: 9D11EC7355342AFE50029F207D25581EB9619CBFE3807406380B002AB29181F6
+  - path: Assets/MasterCursor/Art/cursor/cursor4.png
+    hash: 885ABC68DBB3FDFD3A64DC955B8F1BE047656ACBC60615AAB55243F6C4BA1BF3
+  - path: Assets/MasterCursor/Art/cursor/cursor5.png
+    hash: 0DB6F0E9080FC35FEDBAE2E743EBC08C3FCA53DEC926DEA135252D285234C874
+  - path: Assets/MasterCursor/Art/cursor/cursor6.png
+    hash: 8B08EC516D4AF5F178AFADF401A14C4CCD8EEFF38F99CE8B8C1F8517255F9D3A
+  - path: Assets/MasterCursor/Art/cursor/cursor7.png
+    hash: 506861C90ADB199D6FB059335C759C76E044864393A4DB9D9BF56D72B0716E4A
+  - path: Assets/MasterCursor/Art/cursor/cursor8.png
+    hash: C36B86CD23D5ECC7A3528CD31B56E4D4117242DA84C696C7D3C9B9968323ED6F
+  - path: Assets/MasterCursor/Art/cursor/cursor9.png
+    hash: AD6455CE41DE0CFC5026E5FDF2475E0FAFF4929C8988A116E331B8E5BCD8D6D0
+  - path: Assets/MasterCursor/Art/cursor/cursor10.png
+    hash: 71B5AA20559103B3626DF70D60245C4F87C2F56A48EA6FC817B3364C4F8EA1D0
+  - path: Assets/MasterCursor/Art/cursor/cursor11.png
+    hash: 712E2CC7834A4C7C9F89B16ECC238B6C84A358E97AD98AE3007B09D72F10065C
+  - path: Assets/MasterCursor/Art/cursor/cursor12.png
+    hash: 70EBD31D17CA968ECF86881CE344BB85C22C817A1A149B7DDAFD6DE62008C495
+  - path: Assets/MasterCursor/Art/cursor/cursor13.png
+    hash: CF03AE62413574743D05A6C73CD986C7185CBDD148B58A30E17F79FB6126151C
+  - path: Assets/MasterCursor/Art/cursor/cursor14.png
+    hash: FDE2F31DBB07DB43A656F1850AE4601B0E1958AE53D342C49690EA026CA6B645
+  - path: Assets/MasterCursor/Art/cursor/cursor15.png
+    hash: 6080C987D8B4604A2824121C4CDCE3C9BD55B8A8B9ED4C33F49D8911145C8325
+  - path: Assets/MasterCursor/Art/cursor/cursor16.png
+    hash: 33AC5C4F52503187E864CF836FD01DA20ABAFBDAB25E2BF0324FB7889123FCD8
+  - path: Assets/MasterCursor/Art/cursor/cursor17.png
+    hash: 18D55E0DF213CBA0C08B2B8D111B43826BD4073DE952A1664B020184FF8F726D
+  - path: Assets/MasterCursor/Art/cursor/Grayscale/cursor1.png
+    hash: D75CD68960D0EFEAB2EF324895F181FCC0C1265BA312B4BEF96A9585D8B418D3
+  - path: Assets/MasterCursor/Art/cursor/Grayscale/cursor2.png
+    hash: 3DF5DD63CF951959AC33F2BB946F7CA7B87C2E70A5BC6F516FB11C36BBA86468
+  - path: Assets/MasterCursor/Art/cursor/Grayscale/cursor3.png
+    hash: 18992267503E3EDD91F9C37B5B7ED08A4EEB44498B32711AD33B4853BC2EC2F3
+  - path: Assets/MasterCursor/Art/cursor/Grayscale/cursor4.png
+    hash: 58C68CE38836D927E6C2C8916001DCD2CC1C2F128D89BF0C2F0E4302491E41D1
+  - path: Assets/MasterCursor/Art/cursor/Grayscale/cursor5.png
+    hash: 924B658A5AAE508B39FEED9BEEEF1B2CBD4E814AF5BB337B5AE6F09700BC5082
+  - path: Assets/MasterCursor/Art/cursor/Grayscale/cursor6.png
+    hash: 3BC72D9C790C81F20A86AB55A4DB36ABECE071C2C63B5E107A59ACEEA5795180
+  - path: Assets/MasterCursor/Art/cursor/Grayscale/cursor7.png
+    hash: 30E3E234EE0C8A416E476B1D7B14D45B4C78E8063428F0D3B93BBBDCEDFCF290
+  - path: Assets/MasterCursor/Art/cursor/Grayscale/cursor8.png
+    hash: 52DE199D6F0F5FC479842C745A2AF72B3440BAE5932F109729EBB657CB746317
+  - path: Assets/MasterCursor/Art/cursor/Grayscale/cursor9.png
+    hash: 84EA3BA02BFAAC312B1068431FE459A4B2B39714F4FE592A7076EABC1320677E
+  - path: Assets/MasterCursor/Art/cursor/Grayscale/cursor10.png
+    hash: B1FCF63704C65656AD399BB22F33BAB4852DF0DBA87B6BB37545B4F2E6D9B65C
+  - path: Assets/MasterCursor/Art/cursor/Grayscale/cursor11.png
+    hash: B7DB3ACFA2AD9401E01D344950E9B67C71BEF865D8B5D9A11416C75FB755175C
+  - path: Assets/MasterCursor/Art/cursor/Grayscale/cursor12.png
+    hash: 74DEE4D139FE5DE2A928D76ED891AC87DA3DADE6B41D00FD8FBB3203EBE30F92
+  - path: Assets/MasterCursor/Art/cursor/Grayscale/cursor13.png
+    hash: 2659043ECE7D40C81F899AF803F71832CCDDB8EB574CF163DFC700686F58992C
+  - path: Assets/MasterCursor/Art/cursor/Grayscale/cursor14.png
+    hash: 609A2F1B3E9DC8EC712FCD9F3414BC59CF700369F567D46F0DBD8013A181B67B
+  - path: Assets/MasterCursor/Art/cursor/Grayscale/cursor15.png
+    hash: AD917C2C0321B3D15093B3594D2120406893C6BC40D199337B59F3983CBD2B55
+  - path: Assets/MasterCursor/Art/cursor/Grayscale/cursor16.png
+    hash: A4E4B6234CA92919FDED596E005DE67C6B89587E493BEBB739F6ED1CC0B5A936
+  - path: Assets/MasterCursor/Art/cursor/Grayscale/cursor17.png
+    hash: 9A970E735568F2AE30FE6C815FA1C33465691C8AECD1817DF12BDF97ADB09955
+  - path: Assets/MasterCursor/Art/cursor.png
+    hash: DECFBF438E07F3186C04A5B7A115D55334EA395EE17CA4B236F48A0A30B4F9B4
+  - path: Assets/MasterCursor/Art/pixelify.ttf
+    hash: 3B672324DDBA058F20875081E1134197462F547557114809D94839CAFF99B7F8
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_amber.asset
+    hash: 54534F51861408E742FC18457CED78744C1AF1CFC361897D4ECD35B956E2F0D7
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_blue.asset
+    hash: 87E30C6E68E68AA24A6CFF23789AD8852238D1E1D347DA9AAF8B3E36ADE501AF
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_brown.asset
+    hash: 9B0286E2117F695FAF531A5D25475E155E6C3F000CBD29402EA024AFED1EC3E1
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_charcoal.asset
+    hash: 926DAC83E49684CC49EF865B864411D0A5D9284AC6170F88433476E3E948895E
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_chartreuse.asset
+    hash: 596E1243D5F589D262B89142ED086F021DB0508B65E0FA504D297EE637FE43F6
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_coral.asset
+    hash: E8A74926B2DAB5A5381D25A31338587A0203E2503056FC3C95B436F1C56BAADB
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_crimson.asset
+    hash: 0B36476A9A12A6D8736047067658EE2DEAEFFB7CC97745F3C36E5D94D20A7A31
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_cyan.asset
+    hash: 4E99188319F6FEBA2D555B817B37298EDE737618001F09A0D56707F18107E5A3
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_forest.asset
+    hash: 689D3BD0816907F6976CE35883B4A06DF3653206025C3DBAE447A1561F278DEE
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_gold.asset
+    hash: F4345BAA33B0E739DF328C4CBA9DE08EFFFA071E933E3257631772BB23093966
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_green.asset
+    hash: BE230F90DB9383B2B7221B0D2896303928BCB0DC3C0D6EB7733BCFF7BB753AD6
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_indigo.asset
+    hash: 866807AEA9F4E575E5034AF10BD768073D03EB373D0E4C8258877C8F73D73FC2
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_lavender.asset
+    hash: 4BD716A1230C07D118A6A641BE935BB4A399706A47B06071817AC0F2E59E5984
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_lime.asset
+    hash: 8FC9B2197A51242501A3513219926D3DAE581D50106D1F08F107F5C724D394BC
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_magenta.asset
+    hash: C67F110351B76C550F7E6C4D8649F2B97F21F8769CF60A94730C4C6595678D68
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_maroon.asset
+    hash: D99983D1C7DF3C48496A2AEF5D2ADE9ABAC933A90CF8AD4F0FC2C99F8A64C75A
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_mint.asset
+    hash: A2F6A883F2F46B9A1FCBA54D724F677E920B77300C5EF9FE24A35888081E253F
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_olive.asset
+    hash: 797AE42C1C3D2F3931B8DA6F7EB416DEABD0A84DB0B22781B1E323BF58B397EC
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_orange.asset
+    hash: 2800242FC068320CC630AB176E53915F631CDFA8A730FEEC562BCCA7F2C3EB47
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_peach.asset
+    hash: 3157C5AAD0BC8B0521A38A67F04EC9DE8CD5DD3B1A47BB92266BDCE167822E89
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_pink.asset
+    hash: 171F1B63E31A34B8D8300053246C4A026FE9D7382050FADEA6042AD43BBDFC58
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_purple.asset
+    hash: 56959472E0FEF5C7F34F5F96329CFE0350EAF2F8C62BFCAFBA50570DDEEE9208
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_red.asset
+    hash: A8AA355568CADE0725A65E115B8729F8F03D1D3F87EC99673BAF3B478DCC1B76
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_rose.asset
+    hash: 45974FA7F7DE4EC5415BD687D24DF613D62B8910CCF00B859CC56D59A4C73866
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_sky.asset
+    hash: 2821B80F60070FB00D8150C27C072F0F7F1017D0BA85F638186A73FFCCE0B47B
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_slate.asset
+    hash: 1876CB980B618862DEDB1BAEB5D5E865767B02E7B405712EF08E6E8010D90A3F
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_steel.asset
+    hash: 0CC4363EB819141F20BC4A87DAD08C0CA70FBCA9A35637622582AEACC36C17DC
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_teal.asset
+    hash: B54B4336F1A9C1048511998D404146EEC7D8790EA99D80585A8F5AB47AB30864
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_turquoise.asset
+    hash: E8C1B92824C0634C046D1B9A7B8B7D65E71EA68002CDB367808E9CD462E51BC0
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_violet.asset
+    hash: 87A7D9755FD92AD3DDEC04C921A711885AA4F5DF84B5AF38B9F75971B2901ECB
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_wine.asset
+    hash: 894B7216223D995F598D4EB433DA9AC726B6D8278D553BEFB7007B6DD5FA43ED
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursor/main_yellow.asset
+    hash: AEBAB63D4D7A31E45508557581F5C3736BE77C39F82D839D7627DB0C0D269348
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_amber.asset
+    hash: 6E25D16B05373ED653F9577E6E9350FF96DC2ED20A585E3786DED98233BAF527
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_blue.asset
+    hash: 4EB84423EF3D989C070728E5538641C396A3A34061034894A964D78F663245B9
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_brown.asset
+    hash: 659B4844DACD7AC9C3166C9132C8973BC1B15771331EC3D36B80BCDD1B90970C
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_charcoal.asset
+    hash: 843A30AF8643B52DE5D457465F2DCA356F7A8378FFCF20BE092340C8286E1FBC
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_chartreuse.asset
+    hash: 998DE22CD82C773FE1767A4109EDEE07271D83B8938E94DDA0DF63F388D6B330
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_coral.asset
+    hash: 01648A04B7D383367EAC20DA0C1427BC80912DEAC9C15266754875BAF0D1786F
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_crimson.asset
+    hash: 3FF3A8E866201EE27133162A973160E41B40BBE951E32723DB11DEDDFED1177D
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_cyan.asset
+    hash: 23D2DEE48C2154B96FED6E9ADF650339449EB097F7BE2A2F130D0CFBCDF3593A
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_forest.asset
+    hash: CE5ED23A25307F4F185066AAD48105B4686E2F6FB8BAB91C10AF3BC12CB25852
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_gold.asset
+    hash: 6AB9A5E243EBEEA99F90DECCBE565F845620971113A38750D16FA22858BBC941
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_green.asset
+    hash: D542EAE585ACADE947B92D9F9902DADD247AC166614449F1C2B19560D11EEA3C
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_indigo.asset
+    hash: 4036596E7BD2EFDE12E9439BDB55E6B53D92AA2C62C0180F0168E5386B321A9C
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_lavender.asset
+    hash: B3C8F406F46C4B194AD99FE6CFDAAFA08B3E7FBA3967A19FB158270F9C87257E
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_lime.asset
+    hash: 29915381880C0F475EE9E14F7A54A8B13315C97874B7D80501C9B53F8B646113
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_magenta.asset
+    hash: 380C4109C7F3398A0737D61D8BE10589D1D604B1EC593348B5C48648FBACB1D8
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_maroon.asset
+    hash: A1D80D1BE05DC8D3C1BA192C1940C5A9CDB1113451B4E08FD97647F68A7AAE3F
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_mint.asset
+    hash: 573D7EF813E435D8B4BC9AFA1EA4B6351D015F16DD2C423A3E0245298A705DA4
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_olive.asset
+    hash: 8D676085BBA8F31F06558074CD95C3F8E95662164E4FDAFF60E1EBBDB14A860C
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_orange.asset
+    hash: 57DBB123B3CD4949B4ECC72B5DC535FB1D9749B06C3B7EF951C4934B31737048
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_peach.asset
+    hash: 19727B11E9F0450B083E38BD4DB3DF2C48C5AFD5D1A6D732439016E0BFF023C3
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_pink.asset
+    hash: 68B777AFF15360D9AB0FD675D733C71D939610F0A480A08CB3A2B1B272F4BA74
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_purple.asset
+    hash: 48A62D9B1F2CB841519938CE0A1CF67F5E23B8637517D373FA2D497C97624F8B
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_red.asset
+    hash: D0B1439360AB80702D42E073392D37DBA9FA2A49819F552B0B9E98B87C23F243
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_rose.asset
+    hash: 7075B1B29891BC83D384614B40B7C6ADE24D0E1DB40FD12CF6FB162D5365CCBE
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_sky.asset
+    hash: E9D049CFD6FD70AAEE02BB79F5C6ADFDF397BD2F9F9B27963F2C3FD980CEF329
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_slate.asset
+    hash: 6E8DFD113F9271AF94E538B5EA104F621B5022FA76D767F91066FE1E6B41F58E
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_steel.asset
+    hash: AA2350C894FFF54A64F740A75A2D83398DBFA3F40EF1FEA9EE81C743E2B1F9DA
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_teal.asset
+    hash: 4A5C06175C691037ED7C69C87E097E5268C3067CC56D124DD86BBFDEE5AAED83
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_turquoise.asset
+    hash: BE6FC8AA8AB7DFAD38BFD4811AE4E1E51271E0D850E65EC94E84518A27191B36
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_violet.asset
+    hash: CB897580F732299C15C09F84218BCE8175263F5F38AA49C9CE4A233FD256FAAE
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_wine.asset
+    hash: B28A5A268BD78CFBA230B8F212FC5F540BB2F992B4A1E7B8817F76B5BA38D5DD
+  - path: Assets/MasterCursor/Data/GradientMapDataBlock/Cursorbase/base_yellow.asset
+    hash: 5700312DF218A657309F7FC57B4D824626F107FBD9E2066C4B8F1EF56237B43F
+  - path: Assets/MasterCursor/Data/MasterCursor.asset
+    hash: A8956E999CB24BE2176B4AE43C22BB587E5B0D247B8ADEB67BFC382BD5DA1147
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle1.asset
+    hash: 4D1E689052991473D731114EA6F03E3D5E8747B551852548A8129221914B1568
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle2.asset
+    hash: E6EF5B79B67141F3E600F88B626D99E2978FD1DAFD39DD6AA003579A8AF63825
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle3.asset
+    hash: B95EC54ABF831DD5C840D1AD9B81CB271F801764AC04BBD4BD1159C55C4F9C79
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle4.asset
+    hash: D5D7B718E31FF90C50A8635AEB0679B82424985472AB2CC7AA8DE9EF12F14619
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle5.asset
+    hash: 07BE24A27D65382C5F16ADFFC33B14C2AAD0092E86F368FB1997A3E0E5087430
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle6.asset
+    hash: 4EA53AD5E802D128BD3003B2BB38FF81FB7F183D53570A442BB44183EA16263E
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle7.asset
+    hash: 509CC8EF703493F05C48318867D22BEAE7EE2C5FE170B9BC49EB28633AC37660
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle8.asset
+    hash: AA0D97A9C2124865A5107DE6803288580A26A6653203B5482E1CEFBEF7811E9E
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle9.asset
+    hash: 0D7502065778F38D2DF765A85B2375C793B7145AF7BAA0A536E13241B5C0EBAA
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle10.asset
+    hash: 9147D8A3EE472E119B687B83F0A27DD207E2E2A770B9E600AD624EE7C1E59AFD
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle11.asset
+    hash: A84F9CA9F1D2E80F0F4A14CBC32AF13E7C93F01ED6E67C962BDCC532AB06F72B
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle12.asset
+    hash: B04214A6A59D9E97B200260B1CEF2001A404D8AE27A6AD9F362AE0C9D70F1127
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle13.asset
+    hash: A137E3E21EC1BF79A7D361D62214CA6E9A90B3B733ACF5474C4BE635D0BCCF21
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle14.asset
+    hash: D49B937A1BE51E8BD57E7EF8C61A2D7367F8AE7A62F07C78E824E19CEBCD8491
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle15.asset
+    hash: 510173E95461797A098C0FCD2B0B1D747E4DD37BB73B0568EF7DAF06B1B3FBC3
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle16.asset
+    hash: 867F9AD5B4CD8E37416BFD015B860C795AF5BC9CA3E8664D032425945E778646
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle17.asset
+    hash: 217AD1BC921B5D681C527461703BCADEB1FC0ADC22CD0E334AC185149AA390FC
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle18.asset
+    hash: 1456AD252BCB8E909257CB42D54785273828B6A1537EAFA2691617882B5211E6
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle19.asset
+    hash: 5E07931D442928517006312456ABAD25C1E0D7545DD439C7507988823DED7A39
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle20.asset
+    hash: 1E65180D82C505E2D615B450E49113E0DE6620BB45AC994423C6BF6A5D50876A
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle21.asset
+    hash: 6ACA22FD200B6D580BFABF8E00F81B014729EE550E510E1E20A6AFA10ACC7A2B
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle22.asset
+    hash: 7F00DB75A3EFAD33E80503363D63F2532DC95261A8562A8FF2CFE744AF6F9CCE
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle23.asset
+    hash: FE7ADBAE1179DA0F78451E8BA98422D2BEB1DE659BB692F1E8766EAD02C8563B
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle24.asset
+    hash: ED9456240ADB4DC03711D3766B17E2F9F051A03CAFC113D57D19C033A1C1A053
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle25.asset
+    hash: D0D4CDDD67C9A9FF9ED5A74121174C84C6AA4701223D8F8ABDC4F8CD9BEF0CA3
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle26.asset
+    hash: 71EB9A9489D9F619ACBEB1F7B94CCE1434A172B9F4AA6D01A89827A3E2BC6C1F
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle27.asset
+    hash: B91F456B6157D41B045AF4CA30DD34273140676D5F1D3B4CF9473E9E57544756
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle28.asset
+    hash: 65CC76C38CE9E8D5105A0DFAC7AADF745818453DD2E88B115B995FA040F5C24E
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle29.asset
+    hash: 54A86CCDD90BE527D4DD8BB2FBD942189E5FF369CFC8CB8B35C380C022EBB1B8
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle30.asset
+    hash: D10080B8B0301D9CB19A5A33CD71FA843F082570E04A01DE15060CFA3D59857A
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle31.asset
+    hash: 2CA412A96DC38F7A2941F537FC304E35210A6884AD5C1DF19BF0AAABB4D7E06B
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle32.asset
+    hash: 0C354D6EBA6949A4AF2AD02C5978B9DBD82620A95F6CEE9C833572211CB87032
+  - path: Assets/MasterCursor/Data/SpriteAsset/aim/aimstyle33.asset
+    hash: 803BCB3775A10BA44C9CFC186A24DD84991986E72CF942DBF906BDE079B8B983
+  - path: Assets/MasterCursor/Data/SpriteAsset/normal/invstyle1.asset
+    hash: D3AD42401E6399A7E3E3E5E46C84EE9395D0D685ECC381E5390DE7E48D660B0D
+  - path: Assets/MasterCursor/Data/SpriteAsset/normal/invstyle2.asset
+    hash: EB691471E3B3D2CCBD9026A97105C1DE9DEE4D052C01C7DAF31350F358A1D686
+  - path: Assets/MasterCursor/Data/SpriteAsset/normal/invstyle3.asset
+    hash: 79C5B03230D02ADC9F8C7AA1D8E8BA76BFD6FDEA07E149846F753844CA394063
+  - path: Assets/MasterCursor/Data/SpriteAsset/normal/invstyle4.asset
+    hash: 8A092BB2F9205F16194DE291ECB88ABB5A91E4D3C2D62301FBE16CE1E099B435
+  - path: Assets/MasterCursor/Data/SpriteAsset/normal/invstyle5.asset
+    hash: 554D0F14C8DC7EFD8D3E6A1B50D7CDCABA8E0305AB8D3F8B97ACEC01B88026C6
+  - path: Assets/MasterCursor/Data/SpriteAsset/normal/invstyle6.asset
+    hash: 2970A86E8B3FE7A1369EEF9123B65D11E8A3C86AC30C6D68FC3FD8765F63A901
+  - path: Assets/MasterCursor/Data/SpriteAsset/normal/invstyle7.asset
+    hash: E22EF6351F8E9E3EDDBFCBA41B4006CB59FE3BE89BD1BE0C1365E3F724DB89D8
+  - path: Assets/MasterCursor/Data/SpriteAsset/normal/invstyle8.asset
+    hash: 6F10CB34FB96B0B5CC485C2238B6B1958A2CB899A72F9C4BCEDAA3AAAA0B7280
+  - path: Assets/MasterCursor/Data/SpriteAsset/normal/invstyle9.asset
+    hash: C019F4E85C1FD3D75DE11C76E223F6AE83A9611D554FFC401BC1E7B1D45ADAC4
+  - path: Assets/MasterCursor/Data/SpriteAsset/normal/invstyle10.asset
+    hash: A14CFABD07BBC6F5B1438F8859D4C31B6A9F20FAAF296BB73609D44A374645BD
+  - path: Assets/MasterCursor/Data/SpriteAsset/normal/invstyle11.asset
+    hash: 0ABA924F06336078C6A3707E3F992CFD1323F90251E0434A03DF7CBA6F9394ED
+  - path: Assets/MasterCursor/Data/SpriteAsset/normal/invstyle12.asset
+    hash: 7817338112C1516D9E84F6D1136467CD239ADF9F9C262015E6CB0C1B17E5A52C
+  - path: Assets/MasterCursor/Data/SpriteAsset/normal/invstyle13.asset
+    hash: 921F2682683852EEFF45433648F60A85850FFD546A553AAAD2C52065A7430DA1
+  - path: Assets/MasterCursor/Data/SpriteAsset/normal/invstyle14.asset
+    hash: 2CD85893A0F8D1CAAFA4458A54653C80D0B98CC6698BC2BDB0EAA7CCBF8BDCA9
+  - path: Assets/MasterCursor/Data/SpriteAsset/normal/invstyle15.asset
+    hash: DC6AEFDF8F3E8521DD4289B34428C4D20B9C8E426263C4DC2F5035B3DC63666F
+  - path: Assets/MasterCursor/Data/SpriteAsset/normal/invstyle16.asset
+    hash: 55D3E29B686D07F39B5B04E161D67AC67198F334C8E0B21FB8C10C4C2468BCA5
+  - path: Assets/MasterCursor/Data/SpriteAsset/normal/invstyle17.asset
+    hash: FA701D4F9688A63F371D9F0AFEB0AB5065EE52E4DA76D37321B889D9AF3F3AF6
+  - path: Assets/MasterCursor/Data/TextDataBlock/ControlMapper/MasterCursorCategory.asset
+    hash: DC5E707C4D2EF55D9CFACEB205898C8F086C442C410F0347ECFDFD02B167423C
+  - path: Assets/MasterCursor/Data/TextDataBlock/ControlMapper/MasterCursorDescription.asset
+    hash: 074F7446A83B38404E344D8B9911C69971A70ABE86654F3592CD03D59C9CDBA6
+  - path: Assets/MasterCursor/Data/TextDataBlock/MasterCursor/Apply.asset
+    hash: 56CF4E61E6327D6A9DCFFBD32371E7563CB2B3073856707D7986F40BD64FBF32
+  - path: Assets/MasterCursor/Data/TextDataBlock/MasterCursor/Crosshair.asset
+    hash: E20535D5B4809C90BED6EE0124C87A7C2BB2CA441775D6B3AB6846060043C0D1
+  - path: Assets/MasterCursor/Data/TextDataBlock/MasterCursor/CrosshairColor.asset
+    hash: 1819293240BE589D011E614FEE829AA5C0D1CFAA797CBD33B1856DC9D728EB91
+  - path: Assets/MasterCursor/Data/TextDataBlock/MasterCursor/Cursor.asset
+    hash: 8DC6CE21EB570B6A800943FE31ED5BFC84D8ECB604A89E357906C7F0A6B89B4F
+  - path: Assets/MasterCursor/Data/TextDataBlock/MasterCursor/CursorColor.asset
+    hash: 7432FA54455ACB2D4530238E2796191B9B0A3D06F4301D7EB2FD3FDFE78DDDCE
+  - path: Assets/MasterCursor/Data/TextDataBlock/OpenModMasterCursorPC.asset
+    hash: 67294EFF3DD21929A0C4D268E7315E44829E4D659ECF5C3E12D4AB4CB3B11548
+  - path: Assets/MasterCursor/UI/MasterCursorSettings.asset
+    hash: 9C5851E9DB196AD080F8A2524B92E62E03C250534D242DE2B3A2CC1597F1D5BE
+  - path: Assets/MasterCursor/UI/MasterCursorStyles.uss
+    hash: E145A0407AF4B9EA98BB221DE439CBC7182DDD9AC199536EDB849D33AB1E00F4
+  - path: Assets/MasterCursor/UI/MasterCursorUI.prefab
+    hash: D7F604069A3735A44F6DA93135BC5DF5F9B4863F2180F8A0CB0E75DD4F7D64EF
+  - path: Assets/MasterCursor/UI/MasterCursorUI.uxml
+    hash: 8275340D9333CBB6E23C06437E18B33BA51270C6DFF7A2715E5F21F74749E0F1
+  - path: Assets/MasterCursor/UI/UnityDefaultRuntimeTheme.tss
+    hash: E9DC481617C80EC10805DBE4EA8859B321A75A6A7B7E738874B843CD2F843B63
+  lastBuildLinux: 1
